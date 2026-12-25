@@ -1,0 +1,106 @@
+---
+title: "What a system is"
+subtitle: "The system 1"
+description: >-
+  Parts, the ways they affect each other, and an edge that you choose.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- A plain definition you can use in a meeting.
+- Why the connections matter more than the parts.
+- How to decide what is inside your system and what is not.
+:::
+
+## The list that did not help
+
+A team that wants to improve school attendance makes a list. Buses. Asthma. Bullying. Work schedules.
+Rent. It is a good list, and it takes up a whole wall. Nobody knows where to start.
+
+A list has parts. A system has parts that do things to each other. When rent goes up, a family moves.
+When they move, the bus route no longer fits. When the bus does not fit, a parent drives, and is late to
+work. The second version of the wall has arrows on it, and now you can see where to look.
+
+HPM 797 uses this definition. A system is a collection of parts that interact to form a whole. Three
+things follow from it.
+
+## The arrows matter more than the parts
+
+You can swap a part and see no change, because the same connections pull the new part into line. A
+talented new director joins, and within a year is doing what the last one did. The reverse is true as
+well. You can keep every part, change one connection, and get a different result.
+
+So when something keeps happening whoever is in the job, stop looking at the job.
+
+## The whole does something
+
+Systems take things in, change them, and put things out. A clinic takes in time, money and worry. It puts
+out care, and also bills, waiting and rumors. All of those are results of the system, including the ones
+nobody asked for.
+
+A line you will hear is that every system is perfectly designed to get the results it gets. It is often
+credited to the wrong person. The Institute for Healthcare Improvement
+[credits Paul Batalden](https://www.ihi.org/insights/magic-every-system-perfectly-designed), who was building
+on Arthur Jones. It is a useful thing to say to yourself. It is a harsh thing to say to someone who works
+sixty hours a week inside one.
+
+## You choose the edge
+
+Nobody can study everything, so every system has a boundary, and somebody drew it. USAID's guide to
+[the Five Rs](../system/05-the-five-rs.qmd) offers a way to do it on purpose. Pick one result you care about. Then ask what
+is needed to produce that result. What is needed is inside. Everything else is the surroundings.
+
+The guide adds that this is a judgment call, and that you should check it with people in the system. A
+small boundary is easier to work with and leaves things out. A large one is more honest and can stop you
+from starting.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 300" role="img" aria-labelledby="ss-t ss-d">
+<title id="ss-t">A system with a boundary you choose</title>
+<desc id="ss-d">Five circles joined by lines sit inside a dashed outline labeled the edge you chose. An arrow labeled goes in enters from the left. An arrow labeled comes out leaves to the right. Two circles outside the outline are labeled the surroundings.</desc>
+<defs><marker id="ssm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<rect x="76" y="34" width="228" height="190" rx="90" fill="none" stroke="var(--ok-vermil)" stroke-width="2.5" stroke-dasharray="7 5"/>
+<g stroke="var(--ok-blue)" stroke-width="2"><path d="M130 100L200 76M130 100L150 170M200 76L250 128M150 170L250 128M150 170L200 76M250 128L215 190M150 170L215 190"/></g>
+<g fill="var(--ok-blue)"><circle cx="130" cy="100" r="13"/><circle cx="200" cy="76" r="13"/><circle cx="150" cy="170" r="13"/><circle cx="250" cy="128" r="13"/><circle cx="215" cy="190" r="13"/></g>
+<g fill="none" stroke="var(--fig-rule)" stroke-width="2"><circle cx="36" cy="46" r="11"/><circle cx="350" cy="216" r="11"/></g>
+<path d="M8 130H72" stroke="currentColor" stroke-width="2.2" marker-end="url(#ssm)"/><path d="M308 130H372" stroke="currentColor" stroke-width="2.2" marker-end="url(#ssm)"/>
+<g style="font-size:14.5px"><text x="4" y="156">goes in</text><text x="376" y="156" text-anchor="end">comes out</text><text x="190" y="22" text-anchor="middle">the edge you chose</text><text x="190" y="262" text-anchor="middle">outside: the surroundings, which still affect it</text></g>
+</svg>
+```
+
+Parts, connections, and a dashed line that someone decided to draw.
+:::
+
+## Where it breaks
+
+Almost anything can be called a system, and then the word stops helping. If you say "it is systemic" and
+cannot name two parts and an arrow, you have not said anything yet.
+
+The edge can also be drawn to protect someone. If your organization is outside its own map, look again.
+
+::: {.prompts}
+## To write or talk about
+
+- What keeps happening in your organization no matter who holds the job? Name two parts and the connection between them.
+- What does your program put out that nobody asked for? Who receives it?
+- Think of the last time someone said a cause was "outside our control". Who drew that line, and what did it leave out?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 sessions 1 and 12, UNC Chapel Hill, 2024.
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, pp. 3 to 5 and 9.
+- Institute for Healthcare Improvement, [Like magic? "Every system is perfectly designed…"](https://www.ihi.org/insights/magic-every-system-perfectly-designed).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 2: The iceberg](../system/02-the-iceberg.qmd). How to look underneath what a system puts out.
+- [The system 5: The Five Rs](../system/05-the-five-rs.qmd). Five questions that describe any system.
+- [The Five Rs 1: Choose the result and the boundary](../five-rs/01-choose-the-result.qmd). Drawing the edge, step by step.
+- [The problem 1: What makes a problem hard](../problem/01-what-makes-a-problem-hard.qmd). Why the arrows make a problem hard.
+:::

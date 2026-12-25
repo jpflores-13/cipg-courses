@@ -1,0 +1,73 @@
+---
+title: "References"
+description: Every published source the pages draw on, and the lectures behind them.
+---
+
+Each page lists its own sources, with slides or page numbers where there are any. When a page knows a paper only through a lecture
+slide, it says so.
+
+## Lectures
+
+- Kristen Hassmiller Lich and Isabella Guynn, HPM 797, UNC Chapel Hill, 2024. Systems thinking and collective impact.
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748, *Design Thinking for the Public Good*, UNC Chapel Hill, 2023.
+- Teshanee Williams, PUBA 756, *Nonprofit Management*, UNC Chapel Hill, 2025.
+
+## Published work
+
+- Bahri M (2020), Analysis of the water, energy, food and land nexus using the system archetypes: a case study in the Jatiluhur reservoir, West Java, Indonesia. *Science of the Total Environment* 716:137025, [doi 10.1016/j.scitotenv.2020.137025](https://doi.org/10.1016/j.scitotenv.2020.137025).
+- Benninger E, Donley G, Schmidt-Sane M, and others (2021), Fixes that fail: a system archetype for examining racialized structures within the food system. *American Journal of Community Psychology*, [doi 10.1002/ajcp.12534](https://doi.org/10.1002/ajcp.12534).
+- C4 Innovations with the Georgia Health Policy Center, *A Toolkit for Community Assessment: Community Asset Mapping*, for grantees of the Federal Office of Rural Health Policy.
+- Calancie L, Margolis L, Chall SA, Mullenix A, Chaudhry A, Hassmiller Lich K (2020), System Support Mapping: a novel systems thinking tool. *Journal of Public Health Management and Practice* 26(4), E42–E53, [doi 10.1097/PHH.0000000000000941](https://doi.org/10.1097/PHH.0000000000000941).
+- Calancie L, Frerichs L, Davis MM, and others (2021), Consolidated Framework for Collaboration Research derived from a systematic review of theories, models, frameworks and principles for cross-sector collaboration. *PLOS ONE* 16(1): e0244501, [doi 10.1371/journal.pone.0244501](https://doi.org/10.1371/journal.pone.0244501).
+- Chavez-Ugalde Y, Toumpakari Z, White M, De Vocht F, Jago R (2022), Using group model building to frame the commercial determinants of dietary behaviour in adolescence: proposed methods for online system mapping workshops. *BMC Medical Research Methodology* 22:84, [doi 10.1186/s12874-022-01576-y](https://doi.org/10.1186/s12874-022-01576-y).
+- Chee G, Pielemeier N, Lion A, Connor C (2013), Why differentiating between health system support and health system strengthening is needed. *International Journal of Health Planning and Management* 28(1), 85–94, [doi 10.1002/hpm.2122](https://doi.org/10.1002/hpm.2122).
+- Creative Reaction Lab (2018), Table of Collaboration, from the [Equity-Centered Community Design Field Guide](https://openlab.citytech.cuny.edu/bassjrcomd3701spr2021ol75/files/2020/09/ECCDFIELDGUIDEFINAL-2018DOWNLOAD.pdf).
+- Crutchfield LR, Grant HM (2008), *Forces for Good: The Six Practices of High-Impact Nonprofits*. Jossey-Bass.
+- Equity Meets Design, [*The Problem with Problems*](https://shop.equitymeetsdesign.com/products/problem-with-problems-workbook).
+- equityXdesign (2016), [Racism and inequity are products of design. They can be redesigned](https://medium.com/@equityXdesign/racism-and-inequity-are-products-of-design-they-can-be-redesigned-12188363cc6a).
+- Glickman NJ, Servon LJ (1998), [More than bricks and sticks: five components of community development corporation capacity](https://cupr.rutgers.edu/?p=6875). *Housing Policy Debate* 9(3), 497–539.
+- Government Office for Science (2022), [*Systems thinking: an introductory toolkit for civil servants*](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1079384/GO-Science_Systems_Thinking_Toolkit_2022_v1.0.pdf).
+- Gregory AG, Howard D (2009), [The nonprofit starvation cycle](https://www.bridgespan.org/insights/the-nonprofit-starvation-cycle). *Stanford Social Innovation Review*, fall 2009.
+- Hanleybrown F, Kania J, Kramer M (2012), [Channeling change: making collective impact work](https://ssir.org/articles/entry/channeling_change_making_collective_impact_work). *Stanford Social Innovation Review*.
+- IDEO.org (2015), *The Field Guide to Human-Centered Design*.
+- Igene OO, Johnson CW, Long J (2022), An evaluation of the formalised AcciMap approach for accident analysis in healthcare. *Cognition, Technology & Work* 24, 161–181, [doi 10.1007/s10111-021-00669-w](https://doi.org/10.1007/s10111-021-00669-w).
+- isee systems, *Applying Systems Thinking and Common Archetypes to Organizational Issues*, module 6, "Systems Archetypes".
+- Kania J, Kramer M (2011), Collective impact. *Stanford Social Innovation Review*, winter 2011.
+- Kania J, Kramer M (2013), Embracing emergence: how collective impact addresses complexity. *Stanford Social Innovation Review*.
+- Kim DH (2000), [*Systems Archetypes I*](https://thesystemsthinker.com/wp-content/uploads/2016/03/Systems-Archetypes-I-TRSA01_pk.pdf). Pegasus Communications.
+- Kotter JP (1995), Leading change: why transformation efforts fail. *Harvard Business Review* 73(2), 59–67.
+- Kumar V, *101 Design Methods*, introduction.
+- Lafley AG, Martin RL (2013), *Playing to Win: How Strategy Really Works*. Harvard Business Review Press.
+- Lasker RD, Weiss ES, Miller R (2001), Partnership synergy: a practical framework for studying and strengthening the collaborative advantage. *Milbank Quarterly* 79(2), 179–205.
+- Liedtka J, Chen E, Foley N, Kester D (2024), *The Experimentation Field Book: A Step-by-Step Project Guide*. Columbia Business School Publishing.
+- Meadows D (1999), [*Leverage points: places to intervene in a system*](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/). Sustainability Institute.
+- Mehrotra S (2022), [The designer's gaze](https://uxmag.com/articles/the-designers-gaze). *UX Magazine*.
+- Minnesota Department of Health, [*Mapping Care Coordination for Children in Minnesota: Statewide Report*](https://health.mn.gov/docs/people/childrenyouth/cyshn/ccmapstate.pdf).
+- Mitchell GE, Calabrese TD (2019), Proverbs of nonprofit financial management. *American Review of Public Administration* 49(6), 649–661, [doi 10.1177/0275074018770458](https://doi.org/10.1177/0275074018770458).
+- Mohammadi A, Tavakolan M, Khosravi Y (2018), Developing safety archetypes of construction industry at project level using system dynamics. *Journal of Safety Research* 67, 17–26, [doi 10.1016/j.jsr.2018.09.010](https://doi.org/10.1016/j.jsr.2018.09.010).
+- Naumann RB, Kuhlberg J, Sandt L, and others (2020), Integrating complex systems science into road safety research and practice, part 1. *Injury Prevention* 26, 177–183, [doi 10.1136/injuryprev-2019-043315](https://doi.org/10.1136/injuryprev-2019-043315).
+- Naumann RB, Kuhlberg J, Sandt L, and others (2020), Integrating complex systems science into road safety research and practice, part 2: applying systems tools to the problem of increasing pedestrian death rates. *Injury Prevention* 26, 424–431, [doi 10.1136/injuryprev-2019-043316](https://doi.org/10.1136/injuryprev-2019-043316).
+- Onyeagoziri OJ, Shaw C, Ryan T (2021), A system dynamics approach for understanding community resilience to disaster risk. *Jàmbá: Journal of Disaster Risk Studies* 13(1), a1037, [doi 10.4102/jamba.v13i1.1037](https://doi.org/10.4102/jamba.v13i1.1037).
+- Provan KG, Veazie MA, Staten LK, Teufel-Shone NI (2005), The use of network analysis to strengthen community partnerships. *Public Administration Review* 65(5), 603–613.
+- Schwarz R (2013), [*Eight Behaviors for Smarter Teams*](https://www.csu.edu.au/__data/assets/pdf_file/0008/917018/Eight-Behaviors-for-Smarter-Teams-2.pdf). Roger Schwarz & Associates.
+- Sharken Simon J, with Donovan JT (2001), *The Five Life Stages of Nonprofit Organizations*. Amherst H. Wilder Foundation.
+- Skywark ER, Chen E, Jagannathan V (2022), Using the design thinking process to co-create a new, interdisciplinary design thinking course. *Frontiers in Public Health* 9:777869, [doi 10.3389/fpubh.2021.777869](https://doi.org/10.3389/fpubh.2021.777869).
+- Snowden DJ, Boone ME (2007), A leader's framework for decision making. *Harvard Business Review*.
+- Sterman JD (2006), Learning from evidence in a complex world. *American Journal of Public Health* 96(3), 505–514, [doi 10.2105/AJPH.2005.066043](https://doi.org/10.2105/AJPH.2005.066043).
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1.
+- van Beurden EK, Kia AM, Zask A, Dietrich U, Rose L (2013), Making sense in a complex landscape. *Health Promotion International* 28(1), 73–83.
+- Young I, [A new way to listen](https://alistapart.com/article/a-new-way-to-listen). *A List Apart*, from her book *Practical Empathy*.
+
+## Law and tax
+
+Checked in December 2026. These change, so go to the source.
+
+- Internal Revenue Service: [exemption requirements](https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations), [unrelated business income tax](https://www.irs.gov/charities-non-profits/unrelated-business-income-tax), [lobbying](https://www.irs.gov/charities-non-profits/lobbying), [expenditure test](https://www.irs.gov/charities-non-profits/measuring-lobbying-activity-expenditure-test), [political campaigns](https://www.irs.gov/charities-non-profits/charitable-organizations/restriction-of-political-campaign-intervention-by-section-501c3-tax-exempt-organizations), and [Revenue Ruling 2007-41](https://www.irs.gov/pub/irs-tege/rr2007-41.pdf).
+- [26 U.S.C. 4911](https://uscode.house.gov/us/usc/119-118/t26/s4911/), tax on excess lobbying.
+
+## Other pages linked
+
+- IDEO.org, [Design Kit methods](https://www.designkit.org/methods.html).
+- Daniel Kim, [Palette of systems thinking tools](https://thesystemsthinker.com/palette-of-systems-thinking-tools/), and other articles at [The Systems Thinker](https://thesystemsthinker.com/).
+- Institute for Healthcare Improvement, [Like magic?](https://www.ihi.org/insights/magic-every-system-perfectly-designed)
+- Habitat for Humanity, [Celebrating 30 years of Habitat ReStore](https://www.habitat.org/stories/celebrating-30-years-habitat-restore).

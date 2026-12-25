@@ -1,0 +1,100 @@
+---
+title: "Which map, when"
+subtitle: "The maps 7"
+description: >-
+  Match the question you have to the picture that answers it.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- One table to choose from.
+- Why the Five Whys can stop too soon.
+- A map that goes up through the levels when something goes wrong.
+:::
+
+## Start with the question
+
+People fall for a method and then look for somewhere to use it. Go the other way. Say what you cannot see.
+
+| If you are asking | Draw |
+|---|---|
+| What is this whole area of work, and who is in it? | [Five Rs](../system/05-the-five-rs.qmd) |
+| How has it changed, and where is it heading? | [Trend](../system/03-draw-the-trend.qmd) |
+| Why does it keep coming back? | [Loop diagram](../system/04-draw-the-loop.qmd) |
+| What does it take to do this job? | [Support map](../maps/02-system-support-map.qmd) |
+| What is it like to use our service? | [Journey map](../maps/01-journey-map.qmd) |
+| What programs exist? | [Whole system map](../maps/03-whole-system-map.qmd) |
+| Where does the work slow down? | [Process flow](../maps/04-process-flow.qmd) |
+| Who is connected? | [Network map](../maps/06-network-map.qmd) |
+| What does this place already have? | [Asset map](../maps/05-asset-map.qmd) |
+| Why would a partner stay? | [Balance of petals](../together/05-balance-of-petals.qmd) |
+| How did this one terrible thing happen? | AcciMap, below |
+
+Most of the table follows the toolbox slide in HPM 797. The journey map, the asset map and the last row are my
+additions.
+
+## Two is better than one
+
+Any single map will flatter the person who picked it. Managers like process flows and find delays. Coalition
+staff like network maps and find missing relationships. Do a second one, of a different kind, and pay attention
+to where they disagree.
+
+## When something goes wrong
+
+After a serious mistake, many organizations ask why five times. The nurse gave the wrong dose. Why? She misread
+the label. Why? The labels look alike. It is quick, and it gets you past the first answer.
+
+It also follows a single thread, and the thread often ends near the person who was standing there.
+
+An AcciMap keeps going up. Oseghale Osezua Igene and colleagues used it on harm to patients in hospitals. It has levels,
+from the event at the bottom to government at the top, and every level has several causes with arrows between.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 330" role="img" aria-labelledby="ac-t ac-d">
+<title id="ac-t">Five Whys beside an AcciMap</title>
+<desc id="ac-d">On the left, five boxes in a single line lead up from what happened. On the right, four levels, outcome, people and equipment, organization, outside, hold several boxes joined by many arrows.</desc>
+<g fill="none" stroke="var(--fig-rule)" stroke-dasharray="5 4"><path d="M120 86H378M120 166H378M120 246H378"/></g>
+<g fill="var(--fig-panel)" stroke="currentColor" stroke-width="1.4"><rect x="26" y="280" width="44" height="26"/><rect x="26" y="230" width="44" height="26"/><rect x="26" y="180" width="44" height="26"/><rect x="26" y="130" width="44" height="26"/><rect x="26" y="80" width="44" height="26"/>
+<rect x="226" y="276" width="56" height="30" stroke="var(--ok-vermil)" stroke-width="2.4"/><rect x="160" y="196" width="50" height="26"/><rect x="230" y="196" width="50" height="26"/><rect x="300" y="196" width="50" height="26"/><rect x="180" y="116" width="50" height="26"/><rect x="286" y="116" width="50" height="26"/><rect x="166" y="38" width="50" height="26"/><rect x="250" y="38" width="50" height="26"/><rect x="322" y="38" width="50" height="26"/></g>
+<g stroke="currentColor" stroke-width="1.7"><path d="M48 280V256M48 230V206M48 180V156M48 130V106M185 222L244 276M255 222V276M325 222L268 276M205 142L188 196M205 142L250 196M311 142L262 196M311 142L325 196M191 64L202 116M275 64L215 116M275 64L306 116M347 64L316 116"/></g>
+<g style="font-size:14px"><text x="48" y="26" text-anchor="middle" style="font-weight:700">Five Whys</text><text x="250" y="20" text-anchor="middle" style="font-weight:700">AcciMap</text><text x="122" y="80">outside</text><text x="122" y="162">organization</text><text x="122" y="242">people, tools</text><text x="122" y="322">what happened</text></g>
+</svg>
+```
+
+One thread or a web. After Igene and colleagues, as taught in HPM 797, session 8.
+:::
+
+The steps, briefly. Write down what happened. List what contributed. Put each cause at its level. Draw the
+arrows. Fill in what is missing. Check it. Then write recommendations, and you will have some for every level.
+
+You do not need a disaster. Try it on a grant that fell apart.
+
+## Where it breaks
+
+A cause high up on the map is easy to name and hard to act on. "Government funding" at the top can become a way
+to say that nothing can be done. Keep at least one recommendation at a level your people can reach.
+
+::: {.prompts}
+## To write or talk about
+
+- What is the question behind the last map or chart your team made? Did it answer that question?
+- Think of a mistake where the review ended with a person. What was one level above them?
+- Which kind of map do you reach for first? What does it help you not to see?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 12, slide 75, and session 8, slides 11 to 17, UNC Chapel Hill, 2024. Session 8 presents the next paper.
+- Igene OO, Johnson CW, Long J (2022), An evaluation of the formalised AcciMap approach for accident analysis in healthcare. *Cognition, Technology & Work* 24, 161–181, [doi 10.1007/s10111-021-00669-w](https://doi.org/10.1007/s10111-021-00669-w).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 12: The systems methods table](../system/12-systems-methods.qmd). The longer list.
+- [The maps 8: Build a causal loop diagram, step by step](../maps/08-build-a-loop-diagram.qmd). How to make the hardest one.
+- [The system 2: The iceberg](../system/02-the-iceberg.qmd). Another way to go up, or down, from an event.
+:::

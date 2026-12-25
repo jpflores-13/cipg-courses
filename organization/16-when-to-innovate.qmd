@@ -1,0 +1,107 @@
+---
+title: "When to innovate, and when not to"
+subtitle: "The organization 16"
+description: >-
+  Sometimes the bravest thing is to do the old thing better.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What makes something social entrepreneurship and not just a new nonprofit.
+- What helps new ideas inside an old organization.
+- Three reasons to leave well alone.
+:::
+
+## Everyone wants new
+
+The grant is for innovation. You have a program that has worked for eleven years. So you rename it, add an app, and
+describe it as a pilot.
+
+You have learned to perform newness. It would be better to know when you need it.
+
+## What the word means
+
+PUBA 756 draws the line at change. Starting a nonprofit is not entrepreneurship, if it repeats a model that
+exists. Nonprofits provide services. Social entrepreneurs try to change the conditions that made the service
+necessary.
+
+And there are two terms that get mixed up. Social *entrepreneurship* is how you go about it. A social *enterprise*
+is a thing you build, usually one that earns money for the mission.
+
+You do not have to leave and start something. An **intrapreneur** does it from inside. In 1991, five volunteers in
+Winnipeg opened the first Habitat for Humanity ReStore, to sell donated building materials and use the money to
+build homes. The next opened in Austin, Texas, a year later. There are now many hundreds. The new idea came from
+people already in the organization, and it became one of the ways it pays for itself.
+
+## Making room
+
+What helps an organization have new ideas and use them? The class's list, shortened:
+
+- Tie new ideas to the strategy, or they will be hobbies.
+- Listen to people at the edges. The best idea may come from the front desk.
+- Give someone the job, with hours in it.
+- Work with outsiders.
+- Fewer layers between an idea and a yes.
+- Let things fail, out loud, with no one punished.
+
+The last is the one that people say and do not do. Try this at your next meeting. The most senior person describes
+something of theirs that did not work and what it taught them. Then wait and see how long it takes for somebody else
+to do the same.
+
+## Practices that travel
+
+Leslie Crutchfield and Heather McLeod Grant studied twelve nonprofits with unusual reach and found six habits. They
+serve people and push for policy. They work with markets and not only against them. They turn supporters into people
+who recruit others. They help other nonprofits, even rivals. They keep adapting. And they share leadership.
+
+Look at how little of that is about having new ideas. Most of it is about how you treat people outside your walls.
+
+## When not to
+
+The class is frank about the other side.
+
+**You may not need it.** Improving a program that works is often better value and less risk.
+
+**It may fail.** New things use up money and attention, and those come out of what already works.
+
+**Nobody has a recipe.** There is no agreed theory of how to become an innovative organization. Be careful of anyone
+selling one.
+
+So ask three questions before you start. Is the problem that nothing works, or that what works is not reaching
+people? Have we done the current thing properly, with enough money and staff? What will we stop in order to do this?
+
+If the honest answer to the second is no, you do not have an innovation problem.
+
+## Where it breaks
+
+"Social entrepreneur" is a flattering story about one person. Look behind it, and there are usually five
+volunteers.
+
+Caution can hide in this page too. "Let us improve what we have" is also what people say when they do not want to
+look at whether it works. [Look](../organization/06-what-changed.qmd). Then decide.
+
+::: {.prompts}
+## To write or talk about
+
+- What have you renamed in order to get it funded? What was wrong with the old name?
+- What do you do well that nobody will pay you to keep doing? How could you make the case for it?
+- When did someone in your organization last describe a failure and get thanked?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 14, UNC Chapel Hill, 2025, slides 8 to 32.
+- Crutchfield LR, Grant HM (2008), *Forces for Good: The Six Practices of High-Impact Nonprofits*. Jossey-Bass. The slides teach the six practices without naming the book.
+- Habitat for Humanity, [Celebrating 30 years of Habitat ReStore](https://www.habitat.org/stories/celebrating-30-years-habitat-restore). From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Trying things 1: Prototype early](../trying/01-prototype-early.qmd). A cheap way to find out if new is better.
+- [The system 9: Drifting goals, and escalation](../system/09-drifting-goals.qmd). Newness as an arms race.
+- [The organization 7: Strategy before the plan](../organization/07-strategy-before-the-plan.qmd). Choosing on purpose.
+- [The people 1: What design thinking is](../people/01-what-design-thinking-is.qmd). Back to where the ideas come from.
+:::

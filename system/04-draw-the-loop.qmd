@@ -1,0 +1,116 @@
+---
+title: "Draw the loop"
+subtitle: "The system 4"
+description: >-
+  Two kinds of loop, one kind of delay, and how to draw all three.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to read an arrow with a plus or a minus on it.
+- The two loops behind growth, collapse and getting stuck.
+- Why a delay makes sensible people overreact.
+:::
+
+## More visitors, more photographs
+
+Someone goes to Iceland and posts a photograph. A friend sees it and books a flight. The friend posts a
+photograph.
+
+You have drawn this kind of picture in your head many times. On paper it is a causal loop diagram. It has
+only a few pieces, and with them you can draw most of what makes a problem stubborn.
+
+## Arrows
+
+An arrow means "affects". A sign on the arrow says how.
+
+A plus means the two move the same way. More photographs, more interest. Fewer photographs, less interest.
+A minus means they move in opposite ways. More visitors at a site, less of the feeling that you found
+somewhere special.
+
+A plus does not mean good. It means "same direction". You will also see S and O, for same and opposite,
+and HPM 797 uses those.
+
+## Two loops
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 330" role="img" aria-labelledby="lp-t lp-d">
+<title id="lp-t">A reinforcing loop and a balancing loop sharing one part</title>
+<desc id="lp-d">Visitors to Iceland sits in the center. On the right, more visitors lead to more photographs shared, which lead to more interest, which leads to more visitors. This is a reinforcing loop. On the left, more visitors lead to more crowded sites, and crowding lowers interest. This is a balancing loop.</desc>
+<defs><marker id="lpb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-blue)"/></marker><marker id="lpv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<style>.lb{fill:var(--fig-panel);stroke:currentColor;stroke-width:1.4}.lt{font-size:15px;text-anchor:middle}.lg{font-size:20px;font-weight:700;text-anchor:middle}</style>
+<rect class="lb" x="125" y="8" width="130" height="48" rx="6"/><text class="lt" x="190" y="37">Visitors</text>
+<rect class="lb" x="125" y="274" width="130" height="48" rx="6"/><text class="lt" x="190" y="303">Interest in going</text>
+<rect class="lb" x="252" y="140" width="124" height="50" rx="6"/><text class="lt" x="314" y="161">Photographs</text><text class="lt" x="314" y="180">shared</text>
+<rect class="lb" x="4" y="140" width="124" height="50" rx="6"/><text class="lt" x="66" y="161">Crowding</text><text class="lt" x="66" y="180">at sites</text>
+<g fill="none" stroke-width="2.5"><path d="M258 38C300 54 316 90 316 136" stroke="var(--ok-vermil)" marker-end="url(#lpv)"/><path d="M316 194C316 240 300 276 259 292" stroke="var(--ok-vermil)" marker-end="url(#lpv)"/><path d="M190 270V60" stroke="currentColor"/><path d="M122 38C80 54 64 90 64 136" stroke="var(--ok-blue)" marker-end="url(#lpb)"/><path d="M64 194C64 240 80 276 121 292" stroke="var(--ok-blue)" marker-end="url(#lpb)"/></g><path d="M184 70L190 58L196 70Z" fill="currentColor"/>
+<text class="lg" x="318" y="76">+</text><text class="lg" x="318" y="262">+</text><text class="lg" x="206" y="92">+</text><text class="lg" x="62" y="76">+</text><text class="lg" x="62" y="264">&#8722;</text>
+<text class="lt" x="152" y="170" style="font-weight:700" fill="var(--ok-blue)">B</text><text class="lt" x="228" y="170" style="font-weight:700" fill="var(--ok-vermil)">R</text>
+</svg>
+```
+
+R is a reinforcing loop. B is a balancing loop. Simplified from Kristen Hassmiller Lich and Jill Kuhlberg, HPM 797, session 5.
+:::
+
+The loop on the right is reinforcing. Follow it around, and more leads to more. It makes booms. It also
+makes crashes, because less leads to less. "Vicious circle" and "virtuous circle" are the same loop, turned
+in different directions.
+
+The loop on the left is balancing. More visitors mean more crowding, which makes the place less special,
+which brings interest back down. Balancing loops hold things near a level. A thermostat is one. So is a
+waiting list that puts people off.
+
+To tell which you have, count the minus signs around the loop. None, or an even number, and it is
+reinforcing. An odd number, and it is balancing.
+
+## Which one is winning
+
+Most situations have both. Early on, the photographs win and numbers climb. Later the crowding wins, and
+they level off. Nothing new was added. The balance between the loops shifted.
+
+That helps when a program that grew easily for three years suddenly stalls. The team may not be doing
+anything worse.
+
+## Delays
+
+Two short lines across an arrow mean it takes a while. A trail is worn down over years. By the time anyone
+sees the damage, the people who caused it have gone home and the next group has booked.
+
+Delays make sensible people overdo things. You turn the shower up, nothing happens, you turn it up again,
+and then you are scalded. Funding works like this. So does hiring.
+
+## Where it breaks
+
+A loop is a claim. Drawing it does not make it true, and a confident diagram can quiet a room that ought
+to be arguing. Naumann's team describes their own loops as hypotheses, and that is a good word to write in
+the corner of the page.
+
+A diagram also has no sizes. It will not tell you whether the photographs matter ten times as much as the
+crowding. That takes data, or a computer model.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of something in your work that has been growing by itself, good or bad. What feeds it?
+- What stops it from growing forever? If you cannot name anything, when do you expect to find out?
+- Where did you last turn the shower up twice? How long was the delay, in hindsight?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 5, UNC Chapel Hill, 2024, slides 39 to 51. Content developed with Jill Kuhlberg.
+- Naumann RB, and others (2020), Integrating complex systems science into road safety research and practice, part 1. *Injury Prevention* 26, 177–183, [doi 10.1136/injuryprev-2019-043315](https://doi.org/10.1136/injuryprev-2019-043315).
+- Kim DH (2000), [*Systems Archetypes I*](https://thesystemsthinker.com/wp-content/uploads/2016/03/Systems-Archetypes-I-TRSA01_pk.pdf). Pegasus Communications, pp. 10 to 11, on balancing loops with delay. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 6: Fixes that fail](../system/06-fixes-that-fail.qmd). Two loops at two speeds, and the trouble they cause.
+- [The maps 8: Build a causal loop diagram, step by step](../maps/08-build-a-loop-diagram.qmd). The full method, from blank page to finished diagram.
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). A reinforcing loop with money in it.
+- [The system 3: Draw the trend](../system/03-draw-the-trend.qmd). If you have not drawn the trend yet, start there.
+:::

@@ -1,0 +1,102 @@
+---
+title: "Balance of petals"
+subtitle: "Working together 5"
+description: >-
+  For each partner, draw what you need from them and what they get. Then look at the two sizes.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to draw it in half an hour.
+- How to spot the partner who is about to leave.
+- Why people outside the partnership need a petal too.
+:::
+
+## She stopped coming
+
+She ran a housing agency, and for a year she came to every meeting. She sent data. She found a room. Then she
+missed one, and then three, and then her deputy came and did not speak.
+
+Nobody had done anything wrong. If someone had asked what she was getting out of it, though, there would have
+been a pause.
+
+Partnerships last when each partner feels that what they get is worth what it costs them. The cost may be money.
+It is more often time, or favors, or risk to their name.
+
+## Draw it
+
+The balance of petals is a drawing for this. Kristen Hassmiller Lich teaches it in HPM 797 and also calls it the
+flower diagram.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 320" role="img" aria-labelledby="bp-t bp-d">
+<title id="bp-t">Balance of petals</title>
+<desc id="bp-d">Your initiative is in the center. Four partners are around it: schools, housing agency, parents, clinic. Each is joined to the center by two curved arrows. One shows what you need from them and the other shows what they get. For the housing agency, the arrow for what they get is missing and drawn as a dotted line.</desc>
+<defs><marker id="bpo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-orange)"/></marker><marker id="bpp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-purple)"/></marker></defs>
+<circle cx="190" cy="142" r="42" fill="var(--fig-panel)" stroke="currentColor" stroke-width="1.6"/><text x="190" y="138" text-anchor="middle" style="font-size:15px;font-weight:700">Your</text><text x="190" y="156" text-anchor="middle" style="font-size:15px;font-weight:700">initiative</text>
+<g fill="none" stroke-width="3"><path d="M176 36C158 52 158 84 170 98" stroke="var(--ok-orange)" marker-end="url(#bpo)"/><path d="M208 98C222 84 222 52 206 38" stroke="var(--ok-purple)" marker-end="url(#bpp)"/><path d="M296 124C280 106 250 108 234 124" stroke="var(--ok-orange)" marker-end="url(#bpo)"/><path d="M234 160C250 178 280 178 296 160" stroke="var(--ok-purple)" stroke-dasharray="3 6"/><path d="M206 246C222 232 222 202 210 188" stroke="var(--ok-orange)" marker-end="url(#bpo)"/><path d="M172 188C158 202 158 232 172 246" stroke="var(--ok-purple)" marker-end="url(#bpp)"/><path d="M84 160C100 178 130 178 146 160" stroke="var(--ok-orange)" marker-end="url(#bpo)"/><path d="M146 124C130 106 100 106 84 124" stroke="var(--ok-purple)" marker-end="url(#bpp)"/></g>
+<g style="font-size:15px" text-anchor="middle"><text x="190" y="26">schools</text><text x="190" y="266">parents</text><text x="44" y="147">clinic</text><text x="334" y="138">housing</text><text x="334" y="156">agency</text></g>
+<path d="M20 296H52" stroke="var(--ok-orange)" stroke-width="3"/><text x="60" y="301" style="font-size:14px">what you need</text><path d="M206 296H238" stroke="var(--ok-purple)" stroke-width="3"/><text x="246" y="301" style="font-size:14px">what they get</text>
+</svg>
+```
+
+Each partner is a petal. The housing agency gives and gets nothing back. Redrawn from Kristen Hassmiller Lich, HPM 797, sessions 11 and 12, with example partners.
+:::
+
+1. Put your initiative in the middle, in a few words.
+2. Put each partner around it.
+3. On one side of each petal, write what you need from them. Be exact. "Support" is not a need. "Forty names by
+   March" is.
+4. On the other side, write what they get. Write it from their chair, in words they would use.
+5. Look at the two sides.
+
+Step four is where people cheat. "They get to be part of something important" is what we say when we have no
+answer.
+
+## Outsiders have petals too
+
+HPM 797 adds a point that is easy to skip. Some people are not in your partnership and can still sink it. The
+principal who was never told. The neighbor who reads about it in the paper. Give them petals. What you need may
+only be that they do not object. What they get may only be a phone call before everyone else.
+
+## When a petal is lopsided
+
+You have three moves. Ask for less. Give more. Or tell them the truth and let them decide.
+
+Giving more is often cheap. Send the report with their logo on it. Speak for their budget at a council meeting.
+Take a dull job off their hands.
+
+This is the [design habit](../people/06-learning-from-people.qmd) of asking what someone values, used on an organization.
+
+## Where it breaks
+
+It is your guess about someone else's reasons. Show it to them. "This is what I think you get from us. Am I
+close?" People are rarely offended, and they are often surprised that you asked.
+
+It treats relationships as an exchange, and not all of them are. Some people come because it is right. They
+still get tired.
+
+::: {.prompts}
+## To write or talk about
+
+- Pick the partner who stopped coming. Write what you needed from them, then what they got. Which list was shorter?
+- What do you give your most important partner that they could not get elsewhere?
+- Who could stop your current project without being part of it? What do they know about it today?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 11, slides 34 and 75 to 76, and session 12, slides 5 and 75, UNC Chapel Hill, 2024.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 6: Goal and action alignment](../together/06-goal-and-action-alignment.qmd). Finding out what partners care about, by asking them.
+- [The maps 2: System support map](../maps/02-system-support-map.qmd). The same question for one person's job.
+- [The organization 7: Strategy before the plan](../organization/07-strategy-before-the-plan.qmd). A stakeholder map, for planning.
+- [The system 5: The Five Rs](../system/05-the-five-rs.qmd). Why results have to be valued by someone.
+:::

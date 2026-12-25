@@ -1,0 +1,108 @@
+---
+title: "Tourism in Iceland"
+subtitle: "The case atlas"
+description: >-
+  More visitors, more photographs, more visitors. Then the waterfalls wore out.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- One story taken down through all four levels of the iceberg.
+- How three loops explain a boom that turns on itself.
+- Five places to push, compared on the same problem.
+:::
+
+::: {.card-section}
+## The situation
+
+For most of the last century, few people went to Iceland for a holiday. Then the number climbed to around 1.8
+million a year, in a country with fewer than half a million people.
+
+The complaints came with them. Party tourism. Natural sites trampled. Hotels taking over the capital. Prices
+going up. Places that used to be free to enter now charging a fee.
+:::
+
+::: {.card-section}
+## Who was in the room
+
+No one from Iceland was. This is a teaching case. Kristen Hassmiller Lich and Jill Kuhlberg built it at UNC Chapel
+Hill to walk a class through systems thinking, and I learned it there.
+
+They do ask who values what. People in the capital want homes they can afford and a city that feels like theirs.
+People elsewhere want a strong economy, and peace. Business owners want visitors. Visitors want somewhere
+beautiful that does not feel crowded, and to be welcome.
+:::
+
+::: {.card-section}
+## The tool
+
+The [iceberg](../system/02-the-iceberg.qmd), one level at a time.
+
+**Events.** The five complaints above.
+
+**Patterns.** The [trend](../system/03-draw-the-trend.qmd). Visitors are up. So are visitors per site, and damage. Unspoiled places and
+local goodwill are down.
+
+**Structure.** Three [loops](../system/04-draw-the-loop.qmd).
+
+| Loop | What happens | Kind |
+|---|---|---|
+| Word of mouth | Visitors share photographs, and more people come | Reinforcing |
+| Losing exclusivity | Sites get crowded and feel less special | Balancing |
+| Nowhere to visit | Crowds wear out sites, so everyone goes to the ones left | Leads to crowding and, in time, fewer visitors |
+
+**Beliefs.** That more visitors is better.
+:::
+
+::: {.card-section .card-results}
+## What it showed
+
+The boom carries its own end inside it. What draws people is the feeling of having found somewhere, and every
+visitor uses a little of that up. No one has to do anything wrong.
+
+The industry and the residents also want different futures. One hopes the line keeps rising. The other hopes it
+levels off. Both are afraid of a crash, which is somewhere to begin a conversation.
+:::
+
+::: {.card-section .card-results}
+## What changed
+
+In the class, the loops were used to look for [places to push](../system/11-where-to-push.qmd). The ideas ran from easy to deep. Start
+craft businesses. Change what gets shared online. Limit visits and let sites rest. Change what tourism is for. Let
+go of the idea that more is better.
+
+Whether Iceland has done any of these is not in my notes, so it is not claimed here.
+:::
+
+::: {.card-section .card-limits}
+## What it cannot tell you
+
+The loops are the teachers' best guess. No Icelander checked them, and no numbers were put on them.
+
+The line on the graph is drawn to teach. Treat 1.8 million as the size of the thing, and look up a current figure
+if you need one.
+:::
+
+::: {.prompts}
+## To write or talk about
+
+- What in your work is popular because it is small? What happens to it when it grows?
+- Which of the three loops would your organization talk about, and which would it leave off the page?
+- Who values what, in the problem you work on? Write four lines like the ones above.
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich and Jill Kuhlberg, HPM 797 session 5, UNC Chapel Hill, 2024, slides 17 to 61.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 2: The iceberg](../system/02-the-iceberg.qmd). The iceberg, explained.
+- [The system 4: Draw the loop](../system/04-draw-the-loop.qmd). How to read the loops.
+- [The system 8: Limits to growth, and success to the successful](../system/08-limits-to-growth.qmd). The general story of growth that meets a limit.
+- [The system 10: Tragedy of the commons, and growth and underinvestment](../system/10-tragedy-of-the-commons.qmd). Many people using up one thing.
+:::

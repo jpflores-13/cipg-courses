@@ -1,0 +1,101 @@
+---
+title: "Five kinds of capacity"
+subtitle: "The organization 8"
+description: >-
+  "Build capacity" means nothing until you say which one.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Five kinds of capacity.
+- How to find the one that is holding you back.
+- Why the right answer changes as you grow.
+:::
+
+## The training did not help
+
+The funder offered capacity building, and it was a workshop on boards. Your board is fine. What you lack is anyone
+who can get a call returned from the county.
+
+Capacity is what an organization can draw on to do its work. The word gets used as if there were one kind. There
+are at least five. They were set out in 1998 by Norman Glickman and Lisa Servon, who studied community development
+groups. PUBA 756 uses the same five.
+
+| Capacity | In plain words | You are short of it if |
+|---|---|---|
+| Resource | Money, and skill with money | One late payment is a crisis |
+| Organizational | People, roles, systems, a working board | Everything stops when one person is ill |
+| Programmatic | You do the work well | Results vary with who is on shift |
+| Network | People return your calls | You hear about things afterward |
+| Political | You can speak for your people and be heard | Decisions about you are made without you |
+
+The last column is mine.
+
+## Find the limit
+
+Do not try to build all five. [Growth has a brake](../system/08-limits-to-growth.qmd), and it is usually one thing. If you had twice the
+money tomorrow, what would stop you from serving twice the people? Whatever you said, that is the one. If you said
+"we could not hire fast enough", more fundraising will make it worse.
+
+## It depends on your age
+
+The class adapts a set of stages from Judith Sharken Simon. Organizations emerge, grow, mature, and sometimes
+decline or become something new. What you need is different at each one.
+
+**Emerging.** Get the mission clear and some money in. Learn the basic skills.
+
+**Growing.** Add more than one source of money. Get systems, before you need them. Choose your partners on
+purpose.
+
+**Mature.** Find out if it works. Try new things, share what you know, and help others.
+
+**Declining.** Go back to the start. Look at the mission, the plan and who you serve, and be honest.
+
+**Evolving.** Line up what you do with what the community needs now.
+
+A common mistake is getting help meant for another stage. A two-year-old organization does not need an impact
+evaluation. A thirty-year-old one does not need another mission retreat. It might need to ask whether to go on.
+
+## How to build one
+
+Money for a training is the usual offer, and it is the weakest. Skills leave when people do. Try these too: pay
+for a role and not a workshop. Swap a day a month with an organization that is good at it. Write down how one
+thing is done, each month. Put it in the job description.
+
+Then check. Pick a sign for the capacity you chose, such as how many days you could run with no income, and look
+at it twice a year.
+
+## Where it breaks
+
+Capacity can become a polite word for "not ready to be funded". Small groups led by people from the community are
+told they lack it, and what they lack is the money that builds it. That is
+[success to the successful](../system/08-limits-to-growth.qmd).
+
+You can also build capacity you do not need. A group of volunteers who run one good festival a year may have
+exactly enough.
+
+::: {.prompts}
+## To write or talk about
+
+- If your income doubled tomorrow, what would break first?
+- Which of the five do funders offer to help with? Which do you need?
+- What stage is your organization in? What are you still doing from the stage before?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 2, slides 55 to 57, and week 7, slides 33 to 36, UNC Chapel Hill, 2025.
+- Glickman NJ, Servon LJ (1998), [More than bricks and sticks: five components of community development corporation capacity](https://cupr.rutgers.edu/?p=6875). *Housing Policy Debate* 9(3), 497–539. From outside the coursework.
+- Sharken Simon J, with Donovan JT (2001), *The Five Life Stages of Nonprofit Organizations*. Amherst H. Wilder Foundation, as adapted in week 7.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 8: Limits to growth, and success to the successful](../system/08-limits-to-growth.qmd). Finding the brake.
+- [The organization 13: Staff and volunteers](../organization/13-staff-and-volunteers.qmd). The people side.
+- [The maps 6: Network map](../maps/06-network-map.qmd). Seeing your network capacity.
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). Why nobody pays for this.
+:::

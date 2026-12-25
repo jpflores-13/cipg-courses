@@ -1,0 +1,56 @@
+---
+title: "About"
+description: Who wrote this, where it comes from, what it leaves out, and how to reuse it.
+---
+
+I'm **JP Flores**. I made this from the notes and readings of a graduate certificate in innovation for the public
+good at UNC Chapel Hill. It is a sibling of my courses on
+[Snakemake](https://jpflores-13.github.io/snakemake-course) and on
+[machine learning in genomics](https://jpflores-13.github.io/ml-dl-course).
+
+## The people who taught it
+
+- HPM 797, 2024. Kristen Hassmiller Lich and Isabella Guynn. Systems thinking and collective impact.
+- HBEH 748, 2023. Lauren Fidelak, Liz Chen and Cristina Leos. Design thinking for the public good.
+- PUBA 756, 2025. Teshanee Williams. Nonprofit management.
+
+The good ideas are theirs, or belong to the authors they teach. The mistakes are mine.
+
+## How claims are handled
+
+Every framework, number and case on these pages traces to a lecture, a reading, or an outside source with a link. The
+full list, claim by claim, is in
+[SOURCES.md](https://github.com/jpflores-13/cipg-courses/blob/main/SOURCES.md).
+
+Some things are my own: short examples, a few connections between fields, and most of what is under "Where it breaks".
+The pages say so where it could be mistaken for somebody's finding. Small scenes that open a page, such as a meeting
+or a clinic visit, are illustrations and not reports of real events, unless a source is named.
+
+Every diagram was drawn for this site.
+
+## What it leaves out
+
+- Nothing here is legal, tax or accounting advice. Three pages touch on US tax law and give the date they were
+  checked.
+- Some class sessions are not covered, because I do not have the materials. Interviewing is thin for that reason.
+- Employment law, and running a nonprofit across borders, are not here.
+- Classmates' work is not here either.
+
+## Reuse {#license}
+
+The text and drawings are under
+[Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). You may copy, change and teach from
+them if you give credit and link to the license. That covers my words and drawings only. The lectures, papers and
+toolkits described here belong to their authors.
+
+The code that builds the site is under the MIT license.
+
+A line like this is enough:
+
+> Adapted from *Innovation for the public good* by JP Flores, CC BY 4.0.
+
+## Corrections
+
+If a page gets something wrong, or credits the wrong person, please
+[open an issue](https://github.com/jpflores-13/cipg-courses/issues). If you are one of the people named here and would
+like something changed, tell me and I will change it.

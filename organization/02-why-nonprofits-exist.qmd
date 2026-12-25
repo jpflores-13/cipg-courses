@@ -1,0 +1,99 @@
+---
+title: "Why nonprofits exist"
+subtitle: "The organization 2"
+description: >-
+  They fill gaps that markets and governments leave. That is one answer, and it is not the only one.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Three kinds of failure that nonprofits step into.
+- Why people trust a nonprofit with things they cannot check.
+- Three ways to stand next to government.
+:::
+
+## Why is it you doing this?
+
+A child care center, a food bank, a symphony and a hospice are all nonprofits. A business could run any of
+them. So could a city. Why is it neither?
+
+It is a good question to ask about your own organization, because the answer tells you who your real
+alternatives are.
+
+## Markets leave gaps
+
+Businesses are good at selling things that one person buys and uses. A sofa. A phone. They are bad at things
+that everyone gets whether they pay or not. Clean air, fewer infections, public radio. If you can enjoy it for
+free, why pay? Economists call you a free rider.
+
+So some things that everyone wants are not for sale, because no one could make money selling them.
+
+## Governments leave gaps
+
+A government can tax us and buy those things. But it answers to a majority, and people want different things. If
+most voters want a little arts funding and a few want a lot, the few will go without. If a service is needed and
+unpopular, it may not be offered at all.
+
+Nonprofits fill in for groups whose needs are too particular, or too controversial, for a vote.
+
+## Some things you cannot check
+
+You choose a nursing home for your father. You visit twice. You will not be there at three in the morning, and he
+may not be able to tell you. The seller knows far more than you do.
+
+This is called contract failure. It is part of why people prefer a nonprofit here. If no one can pocket the money
+saved by cutting corners, there is one less reason to cut them. [The rule about surplus](../organization/01-what-makes-it-a-nonprofit.qmd) is
+doing its work.
+
+## Gaps are not the whole story
+
+If you stop there, nonprofits sound like a repair crew. The class goes on to other fields.
+
+Sociologists point out that joining things is how people learn values and form a community. Political scientists
+notice that nonprofits let a society try out ideas, and make room for difference, without waiting for
+permission. People also start them because of faith, or grief, or joy. No theory of failure explains a barbershop
+choir.
+
+## Standing next to government
+
+| Relationship | What it looks like |
+|---|---|
+| Supplementary | You do what government does not |
+| Complementary | You work together, often with their money |
+| Adversarial | You push them to change |
+
+Most organizations do more than one of these, and sometimes to the same agency in the same month. It is worth
+knowing which one a meeting is about before you walk in.
+
+## Where it breaks
+
+"We fill a gap" can become a comfortable place to stay. If the gap is there because of a decision, then filling
+it well may make the decision easier to live with. That is [shifting the burden](../system/07-shifting-the-burden.qmd). Ask now and then
+whether you would like the gap to close, and what you are doing about it.
+
+Trust is also borrowed. People assume a nonprofit is honest because of its form. You did not earn that, and you
+can lose it for everyone.
+
+::: {.prompts}
+## To write or talk about
+
+- If your organization closed, who would do the work? A business, a public agency, or nobody?
+- Which people do you serve because a majority would not vote for it? Do you say so?
+- Which of the three relationships do you have with your city or county? Which one do they think it is?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 2, UNC Chapel Hill, 2025, slides 32 to 48. The slides cite Lee and Lee (2016) for the three relationships and name Lohmann's theory of the commons.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The organization 1: What makes it a nonprofit](../organization/01-what-makes-it-a-nonprofit.qmd). The form that makes the trust possible.
+- [The system 10: Tragedy of the commons, and growth and underinvestment](../system/10-tragedy-of-the-commons.qmd). Another problem with things that belong to everyone.
+- [The organization 11: What each dollar asks for](../organization/11-what-each-dollar-asks.qmd). What happens when government pays.
+- [Trying things 4: Support or strengthen](../trying/04-support-or-strengthen.qmd). Filling the gap or closing it.
+:::

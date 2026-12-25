@@ -1,0 +1,106 @@
+---
+title: "Match the response to the problem"
+subtitle: "The problem 3"
+description: >-
+  Cynefin sorts problems into four kinds, and each kind asks you to do something different first.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Four kinds of situation and the first move that suits each.
+- The mistake people tend to make in each one.
+- A project that moved through three of the four.
+:::
+
+## The wrong first move
+
+A checklist is a fine thing in an operating room and a poor thing in a riot. Most of us have one
+favorite way of starting. Some people call an expert. Some call a meeting. Some just begin. Each of
+these is right some of the time.
+
+Dave Snowden's Cynefin framework (say "kuh-NEV-in") is a way to choose. It asks one question first. How
+clear is the link between cause and effect here?
+
+## Four kinds of situation
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 330" role="img" aria-labelledby="cy-t cy-d">
+<title id="cy-t">The four Cynefin domains and the first move for each</title>
+<desc id="cy-d">A two by two grid. Top left, complex: probe first. Top right, complicated: sense, then analyze. Bottom left, chaotic: act first. Bottom right, simple: use the known answer. In the middle, a circle reads: not sure yet.</desc>
+<style>.cq{fill:var(--fig-panel);stroke:var(--fig-rule)}.ch{font-size:18px;font-weight:700;text-anchor:middle}.cp{font-size:15px;text-anchor:middle}</style>
+<rect class="cq" x="4" y="4" width="182" height="156" rx="6"/><rect class="cq" x="194" y="4" width="182" height="156" rx="6"/><rect class="cq" x="4" y="168" width="182" height="156" rx="6"/><rect class="cq" x="194" y="168" width="182" height="156" rx="6"/>
+<text class="ch" x="88" y="44">Complex</text><text class="cp" x="88" y="70">Try something</text><text class="cp" x="88" y="90">small and watch</text>
+<text class="ch" x="292" y="44">Complicated</text><text class="cp" x="292" y="70">Study it, with</text><text class="cp" x="292" y="90">expert help</text>
+<text class="ch" x="88" y="248">Chaotic</text><text class="cp" x="88" y="274">Act now, then</text><text class="cp" x="88" y="294">look around</text>
+<text class="ch" x="292" y="248">Simple</text><text class="cp" x="292" y="274">Use the answer</text><text class="cp" x="292" y="294">that is known</text>
+<circle cx="190" cy="164" r="46" fill="var(--bs-body-bg,#fff)" stroke="var(--ok-vermil)" stroke-width="2.5"/><text class="cp" x="190" y="161">Not sure</text><text class="cp" x="190" y="180">yet</text>
+</svg>
+```
+
+The Cynefin domains, with first moves in my words. After Snowden and Boone (2007).
+:::
+
+In a simple situation, cause and effect are clear and there is a right answer. Use it, and tell people.
+The danger is getting comfortable. You stop checking whether the situation has changed.
+
+In a complicated one, cause and effect can be found, but it takes expertise, and there may be more than
+one good answer. Look, analyze, then act. The danger is analysis that never ends, or trusting the
+experts so much that nobody else is heard.
+
+In a complex one, there is no right answer to find in advance. Patterns show up as people act. So you
+try something small, watch what happens, and respond. The danger is reaching for control, or wanting it
+settled faster than it can be.
+
+In a chaotic one, cause and effect shift too fast to work out. Act first to bring some order, then look
+around. The danger is that people keep leaning on one strong leader after the emergency has passed.
+
+In the middle is the place where you do not yet know which one you are in. That is a real place, and it
+helps to say so out loud.
+
+## One project, three kinds
+
+Eric van Beurden and his colleagues used Cynefin to look back at a project in Australia to get more
+people walking and cycling.
+
+It began as a loose partnership on climate change, with no fixed plan. That was complex. Out of it came
+an idea to pool data on how staff at local organizations got to work. Running that survey was
+complicated, and needed people who knew how. Sending the results to local councils was simple. Then a
+workshop had to work out what to do about the results, and that was complex again. The decisions that
+came out of it were handed back to people who could carry them out.
+
+Nobody had to pick one box for the whole project. The first move changed as the work moved.
+
+## Where it breaks
+
+The four boxes look like facts about the world. They are closer to a judgment, and two people in the
+same meeting can put the same problem in different boxes. When that happens, the disagreement is the
+useful part. Ask each person what they think causes what.
+
+Labels also carry status. "Complex" can sound more important than "simple". If a known answer exists,
+the respectful thing is to use it.
+
+::: {.prompts}
+## To write or talk about
+
+- Name a problem your team met with a plan when it needed a small trial, or the other way around. What did the first month cost you?
+- When something goes wrong at work, what is your own first move? In which of the four situations does that serve people badly?
+- Think of a project that ran for more than a year. Mark the point where it changed kind. Did the way you ran it change too?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 4, UNC Chapel Hill, 2024, slides 47 to 53.
+- Snowden DJ, Boone ME (2007), A leader's framework for decision making. *Harvard Business Review*, as shown in session 4.
+- van Beurden EK, Kia AM, Zask A, Dietrich U, Rose L (2013), Making sense in a complex landscape. *Health Promotion International* 28(1), 73–83, as shown in session 4.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Trying things 1: Prototype early](../trying/01-prototype-early.qmd). In a complex situation, a prototype is how you try something small.
+- [The problem 1: What makes a problem hard](../problem/01-what-makes-a-problem-hard.qmd). What makes the link between cause and effect hard to see.
+- [Trying things 6: Act, then listen again](../trying/06-act-then-listen.qmd). Watching and responding, as a habit.
+:::

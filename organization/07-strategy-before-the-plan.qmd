@@ -1,0 +1,107 @@
+---
+title: "Strategy before the plan"
+subtitle: "The organization 7"
+description: >-
+  A plan is a list of things you control. A strategy is a bet about things you do not.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Five questions that make a strategy.
+- Three ways organizations plan.
+- A quick look around, with a real example.
+:::
+
+## Forty-one action items
+
+The plan has four goals, eleven objectives and 41 action items. It took nine months. It has a color for each goal.
+It says that you will hire, launch, expand and strengthen.
+
+It does not say why any of that should work.
+
+Roger Martin has argued for years that a plan is not a strategy. A plan lists what you will do, and doing it is up
+to you. A strategy says why people out there will respond, and that is not up to you. So a plan feels safe and a
+strategy feels like a risk. The risk was there all along.
+
+## Five questions
+
+Martin and A. G. Lafley set out five. They were written for companies. I have put them in our words.
+
+1. What would winning be? For whom?
+2. Where will you work, and where will you not?
+3. Why will people choose you, trust you, or change because of you?
+4. What do you have to be very good at?
+5. What has to be in place to stay good at it?
+
+Two and three are the strategy. If your answer to two is "anyone in need", you have not answered.
+
+## Three ways to plan
+
+Kevin Kearns describes how organizations go about it.
+
+**From the vision.** Begin with a picture of the future and work back. This suits a strong leader and a big change.
+
+**A step at a time.** Decide, learn, decide again. This suits an uncertain place.
+
+**By analysis.** Study yourself and your surroundings, and look for a fit.
+
+Most formal planning is the third kind, and most real change is the second. It is fine to use more than one. Be
+clear about which one you are in, or half the room will be dreaming while the other half fills in a table.
+
+## Look around
+
+A SWOT has four boxes: strengths and weaknesses inside you, opportunities and threats outside. It is easy to do
+badly. PUBA 756 has a good one for a city theater.
+
+| | Helps | Hurts |
+|---|---|---|
+| Inside | Good shows, a good director, a good place | A small old building, no fundraiser, one big donor |
+| Outside | People and restaurants moving in, a planned arts district | Competition, losing that donor, a director who may leave |
+
+Read across it. The neighborhood is filling up with the very people who go to plays. The building cannot hold
+them. The whole thing leans on one donor. That is a strategic question, and you would not have seen it in four
+separate lists.
+
+For each person or group who matters, ask what they care about, what you need from them, and how they could stop
+you. The class sorts them by power and interest. That map shows the people you thought of. The
+[Table of Collaboration](../people/04-who-is-at-the-table.qmd) asks about those you did not. Do both. The pairing is mine.
+
+## Then plan
+
+Now write the plan. Goals, who does what, by when, with what money. If it does not change the budget, it was not a
+decision.
+
+An annual plan covers one year and what you have promised. A strategic plan covers three to five years and where
+you are heading. The money for the second has to turn up in the first.
+
+## Where it breaks
+
+"Winning" can sit badly in this work. If your strategy is to beat the organization down the street, see
+[escalation](../system/09-drifting-goals.qmd). A better word may be "matter". Where will we matter most?
+
+Strategy also needs someone to say no. If every program survives the process, it was a planning exercise.
+
+::: {.prompts}
+## To write or talk about
+
+- What did your last strategic plan stop? If nothing, what should it have stopped?
+- Finish this sentence for your organization: "People will come to us and not somewhere else because…" Do your staff agree?
+- What are you betting on that is not in your control?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 7, UNC Chapel Hill, 2025, slides 7 to 31. The slides cite Bryson (2016), Allison and Kaye (2015), Kearns (2000) and Martin (2021).
+- Lafley AG, Martin RL (2013), *Playing to Win: How Strategy Really Works*. Harvard Business Review Press. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The organization 8: Five kinds of capacity](../organization/08-five-kinds-of-capacity.qmd). Question four, in detail.
+- [The people 4: Who is at the table](../people/04-who-is-at-the-table.qmd). Who is not on your stakeholder map.
+- [The system 11: Where to push](../system/11-where-to-push.qmd). Choosing how deep to work.
+- [Trying things 3: From assumption to evidence](../trying/03-assumption-to-evidence.qmd). A bet you can check.
+:::

@@ -1,0 +1,102 @@
+---
+title: "What changed because of you"
+subtitle: "The organization 6"
+description: >-
+  Outputs are what you did. Outcomes are what became different for someone.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to tell an output from an outcome in one question.
+- A logic model that fits on half a page.
+- Four kinds of evaluation, and what each can say.
+:::
+
+## 1,200 meals
+
+"We served 1,200 meals." Good. Were people less hungry? For how long? Would they have eaten anyway?
+
+The first is an output. It says what you did. The others are about outcomes, which are what changed for people.
+To tell them apart, ask "so that what?" We held 40 classes. So that what? So that people could read their lease.
+Now you are at an outcome.
+
+Outputs are not shameful. You need them to run the place. They are just not the point.
+
+## A logic model
+
+It is a row of boxes that says how you think it works. PUBA 756 uses a mentoring program.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 350" role="img" aria-labelledby="lm-t lm-d">
+<title id="lm-t">A logic model for a mentoring program</title>
+<desc id="lm-d">Four boxes from top to bottom joined by arrows. Inputs: mentors, training, a coordinator. Activities: an hour a week together. Outputs: number of students, hours of mentoring. Outcomes: better attendance, passing grades, graduation. Each arrow has a question mark.</desc>
+<defs><marker id="lmm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<g fill="var(--fig-panel)" stroke="currentColor" stroke-width="1.4"><rect x="4" y="4" width="372" height="56" rx="6"/><rect x="4" y="98" width="372" height="56" rx="6"/><rect x="4" y="192" width="372" height="56" rx="6"/><rect x="4" y="286" width="372" height="60" rx="6" stroke="var(--ok-green)" stroke-width="2.4"/></g>
+<g stroke="var(--ok-vermil)" stroke-width="2.6"><path d="M190 62V94" marker-end="url(#lmm)"/><path d="M190 156V188" marker-end="url(#lmm)"/><path d="M190 250V282" marker-end="url(#lmm)"/></g>
+<g style="font-size:15.5px;font-weight:700"><text x="14" y="37">Inputs</text><text x="14" y="131">Activities</text><text x="14" y="225">Outputs</text><text x="14" y="321">Outcomes</text></g>
+<g style="font-size:15px"><text x="112" y="28">mentors, training,</text><text x="112" y="47">a coordinator</text><text x="112" y="131">an hour a week together</text><text x="112" y="216">students matched,</text><text x="112" y="235">hours of mentoring</text><text x="112" y="311">better attendance, passing</text><text x="112" y="330">grades, graduation</text></g>
+<g style="font-size:20px;font-weight:700" fill="var(--ok-vermil)"><text x="206" y="85">?</text><text x="206" y="179">?</text><text x="206" y="273">?</text></g>
+</svg>
+```
+
+Simplified from the example in PUBA 756, week 6. The question marks are mine.
+:::
+
+Read the arrows. Each one says "leads to", and each is a guess. The last is usually the biggest. Does an hour a
+week lead to better attendance? If the reason a student is absent is that she looks after a brother, it may not.
+
+[Find the weakest arrow and test it](../trying/03-assumption-to-evidence.qmd), before you spend three years counting the boxes.
+
+## Four kinds of evaluation
+
+| Kind | It asks | When |
+|---|---|---|
+| Formative | How can we improve this? | Early |
+| Process | Are we doing what we said? | During |
+| Outcome | Did the results we wanted happen? | After |
+| Impact | Did we cause them? | After, with a comparison |
+
+People mix up the last two, and it matters. Attendance went up. That is an outcome. Attendance went up in every
+school in the county, because the flu was mild. Now what is your impact?
+
+Most nonprofits cannot show impact, and most should not claim it. You can say "attendance rose among our students,
+and here is why we think we helped". That is honest, and a good funder will respect it.
+
+## Plan the evaluation on one page
+
+For each question, write down what you need to know, where it is, how you will get it, what you will do with it,
+and what it will not be able to tell you. The class puts that last one in the matrix. Fill it in first. It
+prevents a great deal of disappointment.
+
+## Where it breaks
+
+A logic model goes in one direction. Life does not. Better attendance might bring in more mentors, and so on
+around. When you suspect that, draw a [loop](../system/04-draw-the-loop.qmd).
+
+What gets counted gets attention. If the number is "students served", you will find that the program serves the
+students who are easiest to serve. Choose a number you would be glad to see people chase.
+
+::: {.prompts}
+## To write or talk about
+
+- Take a sentence from your last annual report and ask "so that what?" three times. Where did you end up?
+- Which arrow in your program have you never checked?
+- What have you claimed that you caused? What else happened that year?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 6, UNC Chapel Hill, 2025, slides 22 to 36.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Trying things 3: From assumption to evidence](../trying/03-assumption-to-evidence.qmd). Testing one arrow.
+- [The organization 5: Accountable to whom](../organization/05-accountable-to-whom.qmd). Who is asking for the numbers.
+- [The Five Rs 4: Use it to watch for change](../five-rs/04-watch-for-change.qmd). Noticing change in a system and not only a program.
+- [The system 3: Draw the trend](../system/03-draw-the-trend.qmd). Showing the trend, with the years before you arrived.
+:::

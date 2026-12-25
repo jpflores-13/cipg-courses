@@ -1,0 +1,99 @@
+---
+title: "The designer’s gaze"
+subtitle: "The people 5"
+description: >-
+  Looking at people in order to solve them is different from looking in order to understand them.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What the designer's gaze is, and how to notice it in yourself.
+- How a tool meant to build empathy can make people seem stranger.
+- A question to ask before you add one more thing.
+:::
+
+## You were already solving it
+
+A woman is telling you about her week. She mentions that she missed her appointment because the bus was
+late. Some part of you has already started designing a bus app.
+
+You stopped listening at "bus". She was going to say that she misses it most weeks, and that she has come
+to like the walk home, because it is the only hour nobody needs her.
+
+The writer Srishti Mehrotra has a name for this. She calls it the designer's gaze. It is looking at the
+world, she writes, "with the intention to solve", where the aim should be to understand.
+
+She borrows the word from writing on the male gaze and the tourist's gaze. The point is the same in all
+three. The one who looks holds the power, and the one looked at gets turned into something simpler.
+
+## You do not need to be a designer
+
+HBEH 748 puts this to students who will be nurses, planners, lawyers and program managers. Each of those
+jobs has its own version. A caseworker looks for eligibility. A teacher looks for the grade. A fundraiser
+looks for the story. After enough years, you may not see anything else.
+
+None of this makes you a bad person. It makes you quick. Being quick is useful until the thing you
+stopped noticing is the thing that matters.
+
+## When empathy goes wrong
+
+Mehrotra is hard on some of the usual tools. A persona is meant to help a team care about its users. It
+can do the opposite. "Meet Denise, 34, struggles with technology" can make Denise sound like a species.
+
+She calls this otherisation. The person in the research report becomes someone unlike us, whom we have
+studied. A test for your own notes is to picture the person reading them. Would she recognize herself?
+Would you be comfortable sitting there while she read?
+
+## Fixes add up
+
+The article makes one more point that fits the social sector closely. Solutions tend to add things. Each
+one changes how people live, beyond the problem it was built for. Her examples come from technology. Food
+delivery changes what people eat. Ride-hailing filled gaps in public transport, and brought insecure work
+with it.
+
+In our sector the additions are smaller, and there are many of them. One more form. One more meeting. One
+more app to report into. She suggests asking what could be taken away. It is a good question for a
+program that has grown for ten years.
+
+## Ways to step out of it
+
+Go once with nothing to ask. Sit in the waiting room. Do not take notes.
+
+When you catch yourself with an idea, write it on a separate page and go back to listening. The idea will
+keep.
+
+After a conversation, write down one thing that did not fit any plan you have. If there is nothing, you
+may have heard only what you came for.
+
+## Where it breaks
+
+You cannot stop having a point of view, and at some point you do have to solve something. People who are
+short of money do not need to be endlessly understood. The skill is in the order. Understand first, for
+longer than is comfortable, and then act.
+
+This page rests on one essay, with its examples from commercial technology. The steps above are my own
+suggestions.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of the last person you interviewed or helped. What did they talk about that you did not write down?
+- What does your job train you to look for first? Name one thing it has probably trained you to miss.
+- Look at something your organization has written about the people it serves. How would you feel reading it aloud to one of them?
+:::
+
+::: {.sources}
+## Sources
+
+- Mehrotra S (2022), [The designer's gaze](https://uxmag.com/articles/the-designers-gaze). *UX Magazine*.
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 2, UNC Chapel Hill, 2023, slides 43 and 44.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). Ways of listening that make this easier.
+- [The system 6: Fixes that fail](../system/06-fixes-that-fail.qmd). What happens when a quick answer comes back around.
+- [The organization 16: When to innovate, and when not to](../organization/16-when-to-innovate.qmd). When improving, or removing, beats adding something new.
+:::

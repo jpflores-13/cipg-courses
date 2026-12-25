@@ -1,0 +1,101 @@
+---
+title: "The Jatiluhur reservoir"
+subtitle: "The case atlas"
+description: >-
+  One reservoir, four kinds of user, and a warning nobody could afford to hear.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Two archetypes at work in the same place.
+- What it looks like when growth uses up the thing it depends on.
+- How a simple diagram brings farmers, factories and power engineers into one conversation.
+:::
+
+::: {.card-section}
+## The situation
+
+Jatiluhur, in West Java, is the largest reservoir in Indonesia. It waters about 242,000 hectares of rice. It
+supplies drinking water to Jakarta. Its turbines make around a billion kilowatt-hours of electricity a year. And
+since 1988, people have farmed fish in floating cages on it.
+
+Each of those grew. The cages multiplied. Fish production went from about 7,000 tonnes to 15,000. The oxygen in the
+water fell from 5.4 milligrams per liter in 1977 to 0.4 in 2015.
+
+Then the fish began to die. About 2,000 tonnes in 1996. About 900 in 1999. Another 2,000 in 2010.
+:::
+
+::: {.card-section}
+## Who was in the room
+
+Muhamad Bahri talked with people in workshops and interviews and drew on earlier studies and official reports. The
+users were rice farmers, fish farmers, industry, households and the agencies that run the water and the power.
+:::
+
+::: {.card-section}
+## The tool
+
+The [iceberg](../system/02-the-iceberg.qmd) to get from events to structure, and then [two archetypes](../system/08-limits-to-growth.qmd).
+:::
+
+::: {.card-section .card-results}
+## What it showed
+
+**Limits to growth, for the fish.** Cages brought income, so there were more cages. Leftover feed sank and fed a
+spread of water hyacinth. Oxygen dropped. Fish died. The engine ran until it hit the brake.
+
+**Limits to growth, for the rice.** More harvest led to more fields, and more fields needed more water than there
+was.
+
+**Success to the successful, for the power.** Homes and factories both draw on the same turbines. What goes to one
+does not go to the other.
+
+It also showed how these touch. Poor water from the cages corroded the turbines. Land cleared for homes and
+factories sends silt into the reservoir and shortens its life. A problem in the fishery turns up in the electricity.
+:::
+
+::: {.card-section .card-results}
+## What changed
+
+The local government limited new cages. Milkfish have been released too, because they eat the hyacinth
+and the leftover feed.
+
+Bahri suggests more: water-saving irrigation, protected land upstream, and sharing out resources by agreement and
+not by who gets there first.
+:::
+
+::: {.card-section .card-limits}
+## What it cannot tell you
+
+The author says plainly that the diagrams are simplified and have no numbers behind them. He offers them as a
+starting point.
+
+The study does not say whether the limits on cages have worked.
+
+It uses two archetypes. A reader of this site might see a third. Every cage paid its owner, and all the cages
+together used up the water they shared. That is [the tragedy of the commons](../system/10-tragedy-of-the-commons.qmd), and the reading is mine.
+:::
+
+::: {.prompts}
+## To write or talk about
+
+- What do several groups in your area all draw from? What would be your version of the oxygen level?
+- A warning was given and not heeded. What would it have cost a fish farmer to listen?
+- Which problem in your work first shows up as a problem in somebody else's?
+:::
+
+::: {.sources}
+## Sources
+
+- Bahri M (2020), Analysis of the water, energy, food and land nexus using the system archetypes: a case study in the Jatiluhur reservoir, West Java, Indonesia. *Science of the Total Environment* 716:137025, [doi 10.1016/j.scitotenv.2020.137025](https://doi.org/10.1016/j.scitotenv.2020.137025).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 8: Limits to growth, and success to the successful](../system/08-limits-to-growth.qmd). Both patterns, explained.
+- [The system 2: The iceberg](../system/02-the-iceberg.qmd). The same story, level by level.
+- [The system 10: Tragedy of the commons, and growth and underinvestment](../system/10-tragedy-of-the-commons.qmd). When everyone's gain is everyone's loss.
+- [The Five Rs 1: Choose the result and the boundary](../five-rs/01-choose-the-result.qmd). Choosing which result to look at first.
+:::

@@ -1,0 +1,96 @@
+---
+title: "Make the idea testable"
+subtitle: "Trying things 2"
+description: >-
+  Turn "we have lots of ideas" into one idea clear enough to be wrong.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Five blanks that make an idea specific.
+- Four checks before you spend time on a test.
+- An emergency department, worked through.
+:::
+
+## The gap between the idea and the pilot
+
+Teams are good at having ideas. They are also good at announcing pilots. What happens between the two is a
+mystery, and it usually comes down to somebody senior liking one of them.
+
+In 2021, Liz Chen and colleagues went to managers who had done this well and asked how. They interviewed them,
+read hundreds of pages of their records, and found five steps. Jeanne Liedtka, Chen, Natalie Foley and David
+Kester published them in *The Experimentation Field Book* (2024). HBEH 748 teaches the first two in detail, and so does this site. This page is the
+first.
+
+## A hospital in Arizona
+
+Whiteriver Hospital serves the Fort Apache Indian Reservation. Waits in its emergency department were so long
+that a quarter of the people who came in left without being seen. Many returned later, and sicker.
+
+Someone suggested an electronic kiosk where people could sign in.
+
+"Let's get a kiosk" cannot be tested. You could only buy it and see. So the idea is written out in five parts.
+
+| Blank | For the kiosk |
+|---|---|
+| Who is it for? | People who come to the hospital |
+| What do they need? | A shorter wait in the emergency department |
+| What are you offering? | An electronic kiosk to sign in on arrival |
+| How does it help them? | Intake goes faster, so they are seen sooner |
+| How does it work? | It shares what the person needs with staff, and saves paperwork |
+
+This is called a concept snapshot. It takes ten minutes. The fourth and fifth blanks are where weak ideas come
+apart, because you have to say how the thing does what you hope.
+
+## Four checks
+
+Liedtka and colleagues say an idea is worth testing when it is
+
+1. testable. You could find out if you were wrong.
+2. specific. Two people reading it would picture the same thing.
+3. not obvious. If everyone already knows the answer, skip it.
+4. worth the trouble. If it worked, it would matter.
+
+Most ideas fail the second one. "A more welcoming front desk" is a hope. "A person who stands up and says your
+name" is an idea.
+
+They suggest a storyboard to flesh it out. Draw a few frames of one person using it. If you cannot draw the third
+frame, you have found the hole.
+
+## Do several
+
+Write snapshots for two or three ideas, including one that nobody is fond of. It keeps the group from falling
+for the first one. When they are side by side, you can also see that two of them rest on the same belief, and a
+single test will tell you about both.
+
+## Where it breaks
+
+A snapshot is only as good as the need in the second blank. If you got that from your own head, go back to
+[people](../people/06-learning-from-people.qmd). A clear, specific, testable answer to the wrong need is still wrong.
+
+It is also from the side of the person making the offer. Read it aloud to someone it is for. See if they
+recognize themselves in line one.
+
+::: {.prompts}
+## To write or talk about
+
+- Fill in the five blanks for something your organization is about to launch. Which one took the longest?
+- Which idea on your list has survived because nobody made it specific?
+- Who chose your last pilot, and on what grounds?
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 10, UNC Chapel Hill, 2023, slides 13 to 20.
+- Liedtka J, Chen E, Foley N, Kester D (2024), *The Experimentation Field Book: A Step-by-Step Project Guide*. Columbia Business School Publishing.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Trying things 3: From assumption to evidence](../trying/03-assumption-to-evidence.qmd). The second step: what would prove it wrong.
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). Getting the need right first.
+- [The people 7: From what you heard to a principle](../people/07-from-what-you-heard.qmd). Where good ideas come from.
+:::

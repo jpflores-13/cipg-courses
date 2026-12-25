@@ -1,0 +1,294 @@
+---
+title: "Glossary"
+description: Every term these pages use, in a sentence or two, with a link to the page that teaches it.
+---
+
+Terms are grouped by the part of the site where they first matter.
+
+::: {.glossary}
+
+## The problem
+
+Adaptive challenge
+: A problem where people disagree about the cause and no expert can solve it for you. Its opposite is a routine problem, which has a known answer. [Wicked, messy, adaptive](problem/02-wicked-messy-adaptive.qmd)
+
+Cynefin
+: Dave Snowden's framework for matching your first move to the kind of situation you are in: simple, complicated, complex or chaotic. [Match the response to the problem](problem/03-match-the-response.qmd)
+
+Isolated impact
+: Each organization works alone and is judged alone, on the hope that the results will add up. Its opposite is collective impact. [Why good programs do not add up](problem/04-why-good-programs-do-not-add-up.qmd)
+
+Messy problem
+: A problem made of smaller problems that cannot be solved one at a time. [Wicked, messy, adaptive](problem/02-wicked-messy-adaptive.qmd)
+
+Policy resistance
+: When a system pushes back against a well-meant change and cancels it. [What makes a problem hard](problem/01-what-makes-a-problem-hard.qmd)
+
+Problem statement
+: A short account of who is affected, what they need and what is in the way, with no solution hidden in it. [Write the problem down](problem/05-write-the-problem-down.qmd)
+
+Wicked problem
+: A problem where people do not agree on what the problem is, or whether there is one. [Wicked, messy, adaptive](problem/02-wicked-messy-adaptive.qmd)
+
+## The people
+
+Analogous inspiration
+: Learning from a different setting that feels the same to the person in it. [Learning from people](people/06-learning-from-people.qmd)
+
+Convergent and divergent thinking
+: Diverging means making more options. Converging means choosing among them. Do one at a time. [What design thinking is](people/01-what-design-thinking-is.qmd)
+
+Design challenge
+: The question a team agrees to work on, often starting with "how might we". [Write the problem down](problem/05-write-the-problem-down.qmd)
+
+Design principle
+: A short rule the solution must follow, drawn from what people told you. [From what you heard to a principle](people/07-from-what-you-heard.qmd)
+
+Design thinking
+: A way of solving problems that begins with the people who have them and learns by trying things. [What design thinking is](people/01-what-design-thinking-is.qmd)
+
+Designer's gaze
+: What you fail to see because of who you are when you look. [The designer’s gaze](people/05-the-designers-gaze.qmd)
+
+Equity-centered community design
+: Creative Reaction Lab's approach, which adds history, power and healing to the design process. [Whose design](people/03-whose-design.qmd)
+
+Insight
+: A sentence that says something true and surprising about people, and that you can design from. [From what you heard to a principle](people/07-from-what-you-heard.qmd)
+
+Table of Collaboration
+: A tool from Creative Reaction Lab for seeing who holds power in a design and who is missing. [Who is at the table](people/04-who-is-at-the-table.qmd)
+
+## The system
+
+Archetype
+: A story that many systems repeat, such as a fix that makes things worse. [Fixes that fail](system/06-fixes-that-fail.qmd)
+
+Balancing loop
+: A loop that pulls things back toward a level, as a thermostat does. [Draw the loop](system/04-draw-the-loop.qmd)
+
+Behavior over time graph
+: A line showing how something has changed, and may change, over years. Naumann and colleagues call it a graph over time. [Draw the trend](system/03-draw-the-trend.qmd)
+
+Boundary
+: The edge you draw around a system. Someone always chooses it. [What a system is](system/01-what-a-system-is.qmd)
+
+Causal loop diagram
+: Arrows with plus and minus signs that show what feeds back on what. [Draw the loop](system/04-draw-the-loop.qmd)
+
+Delay
+: The time between a cause and its effect. It makes sensible people overreact. [Draw the loop](system/04-draw-the-loop.qmd)
+
+Drifting goals
+: When a standard slides down to meet results. Also called eroding goals. [Drifting goals, and escalation](system/09-drifting-goals.qmd)
+
+Escalation
+: Two sides, each answering the other, until both are worse off. [Drifting goals, and escalation](system/09-drifting-goals.qmd)
+
+Five Rs
+: Results, roles, relationships, rules and resources. USAID's five questions for describing a system. [The Five Rs](system/05-the-five-rs.qmd)
+
+Fixes that fail
+: A quick answer that relieves the symptom and feeds the cause. Also called fixes that backfire. [Fixes that fail](system/06-fixes-that-fail.qmd)
+
+Focal result
+: The one result you choose, which decides what is inside your system. [Choose the result and the boundary](five-rs/01-choose-the-result.qmd)
+
+Growth and underinvestment
+: Growth stalls because no one built capacity, and the stall is used as a reason not to. [Tragedy of the commons, and growth and underinvestment](system/10-tragedy-of-the-commons.qmd)
+
+Iceberg
+: Four levels: events, patterns, structure, and beliefs and goals. [The iceberg](system/02-the-iceberg.qmd)
+
+Leverage point
+: A place in a system where a small change can shift a lot. [Where to push](system/11-where-to-push.qmd)
+
+Limits to growth
+: An engine of growth meets a brake. Also called limits to success. [Limits to growth, and success to the successful](system/08-limits-to-growth.qmd)
+
+Mental model
+: What someone takes for granted about how things work. [The iceberg](system/02-the-iceberg.qmd)
+
+Reinforcing loop
+: A loop in which more leads to more, or less to less. [Draw the loop](system/04-draw-the-loop.qmd)
+
+Shifting the burden
+: Relief that works, and leaves you less able to deal with the cause. [Shifting the burden](system/07-shifting-the-burden.qmd)
+
+Stock and flow
+: A stock is what piles up. A flow is what fills or drains it. Tiredness is a stock. [The systems methods table](system/12-systems-methods.qmd)
+
+Success to the successful
+: An early lead brings a bigger share, which brings a bigger lead. Also called relative achievement. [Limits to growth, and success to the successful](system/08-limits-to-growth.qmd)
+
+System
+: Parts that affect each other and make up a whole. [What a system is](system/01-what-a-system-is.qmd)
+
+Tragedy of the commons
+: Each person gains by using something shared, until it is gone. [Tragedy of the commons, and growth and underinvestment](system/10-tragedy-of-the-commons.qmd)
+
+## The maps
+
+AcciMap
+: A picture of how causes at many levels, from the front desk to government, led to one bad event. [Which map, when](maps/07-which-map-when.qmd)
+
+Asset map
+: A record of what a community already has, beginning with its people. [Community asset map](maps/05-asset-map.qmd)
+
+Broker
+: A person who links groups that would not meet otherwise. [Network map](maps/06-network-map.qmd)
+
+Centrality
+: How much of a network runs through one person. [Network map](maps/06-network-map.qmd)
+
+Density
+: How many of the possible connections in a network exist. [Network map](maps/06-network-map.qmd)
+
+Journey map
+: One person's experience of a service, from before it begins until after it ends. [Journey map](maps/01-journey-map.qmd)
+
+Process flow diagram
+: The steps of the work as they really happen, with waits and decisions marked. [Process flow diagram](maps/04-process-flow.qmd)
+
+System support map
+: Rings around one person that show their responsibilities, needs, resources and wishes. [System support map](maps/02-system-support-map.qmd)
+
+Whole system map
+: A table of every program for one group of people. [Whole system map](maps/03-whole-system-map.qmd)
+
+## Working together
+
+Backbone
+: The staff who hold a collective impact effort together. [Collective impact](together/02-collective-impact.qmd)
+
+Balance of petals
+: A drawing of what you need from each partner and what each one gets. Also called the flower diagram. [Balance of petals](together/05-balance-of-petals.qmd)
+
+Collective impact
+: Many organizations working on one result, with a common agenda, shared measures, activities that fit, constant communication and a backbone. [Collective impact](together/02-collective-impact.qmd)
+
+Fiscal sponsorship
+: One organization holding money for another that is not set up to do it. [Agree, contract, partner or merge](together/08-agree-contract-partner-merge.qmd)
+
+Goal and action alignment
+: Starting from a partner's goals and worries to find where your work already touches theirs. [Goal and action alignment](together/06-goal-and-action-alignment.qmd)
+
+Group model building
+: Drawing a system together, with the people who are in it. [Group model building](together/07-group-model-building.qmd)
+
+Partnership synergy
+: Making something together that no partner could have made alone. [Why collaborate](together/01-why-collaborate.qmd)
+
+Script
+: A tested exercise for one part of a group session. Scriptapedia collects them. [Group model building](together/07-group-model-building.qmd)
+
+Social capital
+: What members of a group gain from knowing and trusting each other. [What a working collaboration has](together/03-what-a-collaboration-has.qmd)
+
+## Trying things
+
+Aspiration
+: The result you hope to reach in the end. [From assumption to evidence](trying/03-assumption-to-evidence.qmd)
+
+Assumption
+: Something that has to be true for your idea to work. [From assumption to evidence](trying/03-assumption-to-evidence.qmd)
+
+Concept snapshot
+: An idea written in five parts, clear enough to be wrong. [Make the idea testable](trying/02-make-the-idea-testable.qmd)
+
+Plan-Do-Study-Act
+: Try a small change, study what happened, act on it and go round again. [Act, then listen again](trying/06-act-then-listen.qmd)
+
+Prototype
+: A piece of an idea that people can see, touch or try. [Prototype early](trying/01-prototype-early.qmd)
+
+Support and strengthening
+: Support adds to what a system has. Strengthening changes how it works. [Support or strengthen](trying/04-support-or-strengthen.qmd)
+
+System steward
+: Someone trusted by all sides who helps a change along and wants nothing for themselves. [As it is, as it should be](trying/05-as-it-is.qmd)
+
+Threshold
+: The least you would accept in order to go on. [From assumption to evidence](trying/03-assumption-to-evidence.qmd)
+
+## The organization
+
+501(c)(3)
+: The part of US tax law that covers charities. Gifts to them are generally deductible, and lobbying is limited. [What makes it a nonprofit](organization/01-what-makes-it-a-nonprofit.qmd)
+
+501(h) election
+: A choice a public charity can make to have its lobbying measured in dollars. [Advocacy and lobbying](organization/15-advocacy-and-lobbying.qmd)
+
+Capacity
+: What an organization can draw on to do its work. There are at least five kinds. [Five kinds of capacity](organization/08-five-kinds-of-capacity.qmd)
+
+Contract failure
+: When a buyer cannot tell what they are getting, and so looks for a seller they can trust. [Why nonprofits exist](organization/02-why-nonprofits-exist.qmd)
+
+Direct and grassroots lobbying
+: Direct means contacting lawmakers yourself. Grassroots means asking the public to. [Advocacy and lobbying](organization/15-advocacy-and-lobbying.qmd)
+
+Duties of care, loyalty and obedience
+: What board members owe: attention, honesty about conflicts, and faithfulness to the mission and the law. [Who governs and who manages](organization/03-who-governs.qmd)
+
+Formative evaluation
+: Finding out early how to make a program better. [What changed because of you](organization/06-what-changed.qmd)
+
+Founder's syndrome
+: One person holding far too large a share of the decisions. [Who governs and who manages](organization/03-who-governs.qmd)
+
+Free rider
+: Someone who enjoys a thing that others pay for. [Why nonprofits exist](organization/02-why-nonprofits-exist.qmd)
+
+Goal displacement
+: When pleasing the source of the money becomes the goal. [What each dollar asks for](organization/11-what-each-dollar-asks.qmd)
+
+Government failure and market failure
+: The gaps left when something is unprofitable to sell, or not wanted by enough voters. [Why nonprofits exist](organization/02-why-nonprofits-exist.qmd)
+
+Impact evaluation
+: Finding out whether a program caused a change. It needs a comparison. [What changed because of you](organization/06-what-changed.qmd)
+
+Intrapreneur
+: Someone who builds something new from inside an organization. [When to innovate, and when not to](organization/16-when-to-innovate.qmd)
+
+Isomorphism
+: Organizations in the same field growing alike. [What each dollar asks for](organization/11-what-each-dollar-asks.qmd)
+
+Logic model
+: Inputs, activities, outputs and outcomes, in a row. Every arrow is a guess. [What changed because of you](organization/06-what-changed.qmd)
+
+Nondistribution
+: A nonprofit may make a surplus. It may not hand it to insiders. [What makes it a nonprofit](organization/01-what-makes-it-a-nonprofit.qmd)
+
+Outcome
+: What became different for someone. [What changed because of you](organization/06-what-changed.qmd)
+
+Output
+: What you did, counted. [What changed because of you](organization/06-what-changed.qmd)
+
+Overhead
+: The cost of running the place, as opposed to one program. [The starvation cycle](organization/10-the-starvation-cycle.qmd)
+
+Resource dependence
+: Whoever supplies what you cannot do without has power over you. [What each dollar asks for](organization/11-what-each-dollar-asks.qmd)
+
+Restricted funds
+: Money that can be used only for what the donor said. [Read a budget](organization/09-read-a-budget.qmd)
+
+Social enterprise
+: A business built to serve a mission. [When to innovate, and when not to](organization/16-when-to-innovate.qmd)
+
+Starvation cycle
+: Low overhead is praised, so it is underreported, so it is expected to be lower. [The starvation cycle](organization/10-the-starvation-cycle.qmd)
+
+Stewardship
+: What you do for a donor after the gift. [Ask for money](organization/12-ask-for-money.qmd)
+
+SWOT
+: Strengths and weaknesses inside, opportunities and threats outside. [Strategy before the plan](organization/07-strategy-before-the-plan.qmd)
+
+Unrelated business income
+: Money from a regular business that has little to do with your purpose. It can be taxed. [What makes it a nonprofit](organization/01-what-makes-it-a-nonprofit.qmd)
+
+:::

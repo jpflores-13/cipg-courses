@@ -1,0 +1,103 @@
+---
+title: "Where to push"
+subtitle: "The system 11"
+description: >-
+  Five places to push on a system, from the easiest to the strongest.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What a leverage point is, and why the obvious ones are weak.
+- Five levels, each with an example from the same problem.
+- How to choose a level you can really reach.
+:::
+
+## Everyone pushes on the same thing
+
+A leverage point is a place in a system where a small change can shift a lot. Donella Meadows made the idea
+well known. She also warned that people often find the right place and then push the wrong way.
+
+HPM 797 uses a short version with five levels, and works it through with the [Iceland](../cases/iceland.qmd)
+problem. Too many visitors are wearing out the places they came to see.
+
+## Five levels
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 300" role="img" aria-labelledby="lv-t lv-d">
+<title id="lv-t">Five levels to push on, weakest at the top</title>
+<desc id="lv-d">Five bars, each longer than the one above. Variables, loops, rules, goals, mindset. An arrow down the side reads: does more, takes longer.</desc>
+<defs><marker id="lvm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g fill="var(--ok-blue)"><rect x="4" y="8" width="112" height="46" rx="5" fill-opacity=".15"/><rect x="4" y="64" width="154" height="46" rx="5" fill-opacity=".24"/><rect x="4" y="120" width="196" height="46" rx="5" fill-opacity=".34"/><rect x="4" y="176" width="238" height="46" rx="5" fill-opacity=".44"/><rect x="4" y="232" width="280" height="46" rx="5" fill-opacity=".54"/></g>
+<g style="font-size:17px;font-weight:700"><text x="16" y="37">Variables</text><text x="16" y="93">Loops</text><text x="16" y="149">Rules</text><text x="16" y="205">Goals</text><text x="16" y="261">Mindset</text></g>
+<path d="M322 14V272" stroke="currentColor" stroke-width="2.2" marker-end="url(#lvm)"/><text transform="translate(344 146) rotate(90)" text-anchor="middle" style="font-size:15px">does more, takes longer</text>
+</svg>
+```
+
+Each level down does more and is harder to reach. After Kristen Hassmiller Lich, HPM 797, session 5.
+:::
+
+**Variables.** Change an amount. Start a craft industry, so that tourists have something to do away from the
+waterfalls. It helps, and the rest of the system carries on as before.
+
+**Loops.** Strengthen or weaken a loop. Photographs shared online bring more visitors. A campaign can point
+that same loop at other places, or feed it less.
+
+**Rules.** Change what is allowed. Limit visits. Move visitors between sites so that each one can recover.
+Now everyone in the system behaves differently, whether or not they agree.
+
+**Goals.** Change what the system is for. If the goal is the number of tourists, everything will serve that
+number. If it is a good living for Icelanders for a hundred years, some of the same people will make
+different choices without being told.
+
+**Mindset.** Change what people take for granted. The class slide says it in three words. More isn't better.
+Once that is widely believed, the goals and the rules start to follow.
+
+## Why we stay at the top
+
+The first level is where grants are written. You can change an amount in a year and count it. A mindset may
+take a generation, and nobody will be able to say that you did it.
+
+It is also polite. Changing an amount upsets no one. Changing a rule means somebody loses something.
+
+## Choosing yours
+
+Do not go straight to the bottom. You cannot fund "change the mindset". But you can choose something at the
+top that pushes on something lower down.
+
+A useful order is this. Say which level your current work is on. Ask what one level lower would look like. Then
+ask who could move that, because it may not be you. A food bank cannot set wages. It can bring people who earn
+those wages into the room where they are set.
+
+## Where it breaks
+
+Lower is not always better. A bad rule changed quickly can do more harm than a slow change in amounts. The
+stronger the place, the more it matters who is pushing and who asked them to.
+
+Meadows's own list is longer than this one, with twelve places. The five here are a teaching version, and the
+class slide does not say where it comes from.
+
+::: {.prompts}
+## To write or talk about
+
+- Which level is your largest program on? What would the same concern look like one level down?
+- What is your organization really aiming at, judging only by what gets counted in meetings?
+- Name a belief in your field that has changed in your working life. What changed after it did?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 5, UNC Chapel Hill, 2024, slides 54 to 61, with Jill Kuhlberg; and session 8, slide 35, on Meadows.
+- Meadows D (1999), [*Leverage points: places to intervene in a system*](https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/). Sustainability Institute.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 2: The iceberg](../system/02-the-iceberg.qmd). The same depth, seen from the problem side.
+- [Trying things 4: Support or strengthen](../trying/04-support-or-strengthen.qmd). A practical test for whether you are only changing amounts.
+- [The organization 15: Advocacy and lobbying](../organization/15-advocacy-and-lobbying.qmd). How an organization can lawfully push on rules.
+- [The maps 10: Read a map for action](../maps/10-read-a-map-for-action.qmd). Finding places to push on a map you have made.
+:::

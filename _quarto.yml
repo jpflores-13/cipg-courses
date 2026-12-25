@@ -1,0 +1,190 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - glossary.qmd
+    - references.qmd
+    - about.qmd
+    - "problem/*.qmd"
+    - "people/*.qmd"
+    - "system/*.qmd"
+    - "five-rs/*.qmd"
+    - "maps/*.qmd"
+    - "together/*.qmd"
+    - "trying/*.qmd"
+    - "organization/*.qmd"
+    - "cases/*.qmd"
+    - "!SOURCES.md"
+    - "!README.md"
+
+lang: en-US
+
+website:
+  title: "Innovation for the public good"
+  description: >-
+    Design thinking, systems thinking and nonprofit management for people who
+    work in the social sector. One idea per page.
+  site-url: https://jpflores-13.github.io/cipg-courses
+  repo-url: https://github.com/jpflores-13/cipg-courses
+  page-navigation: true
+  bread-crumbs: true
+  back-to-top-navigation: true
+  reader-mode: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    background: light
+    collapse-below: lg
+    left:
+      - text: Start here
+        href: index.qmd
+      - text: The problem
+        href: problem/01-what-makes-a-problem-hard.qmd
+      - text: The people
+        href: people/01-what-design-thinking-is.qmd
+      - text: The system
+        href: system/01-what-a-system-is.qmd
+      - text: The Five Rs
+        href: five-rs/01-choose-the-result.qmd
+      - text: The maps
+        href: maps/01-journey-map.qmd
+      - text: Working together
+        href: together/01-why-collaborate.qmd
+      - text: Trying things
+        href: trying/01-prototype-early.qmd
+      - text: The organization
+        href: organization/01-what-makes-it-a-nonprofit.qmd
+      - text: Case atlas
+        href: cases/index.qmd
+  sidebar:
+    - id: guide
+      title: "The guide"
+      style: docked
+      collapse-level: 2
+      contents:
+        - text: "Start here"
+          href: index.qmd
+        - section: "The problem"
+          contents:
+            - problem/01-what-makes-a-problem-hard.qmd
+            - problem/02-wicked-messy-adaptive.qmd
+            - problem/03-match-the-response.qmd
+            - problem/04-why-good-programs-do-not-add-up.qmd
+            - problem/05-write-the-problem-down.qmd
+        - section: "The people"
+          contents:
+            - people/01-what-design-thinking-is.qmd
+            - people/02-two-maps-of-the-process.qmd
+            - people/03-whose-design.qmd
+            - people/04-who-is-at-the-table.qmd
+            - people/05-the-designers-gaze.qmd
+            - people/06-learning-from-people.qmd
+            - people/07-from-what-you-heard.qmd
+            - people/08-design-methods.qmd
+        - section: "The system"
+          contents:
+            - system/01-what-a-system-is.qmd
+            - system/02-the-iceberg.qmd
+            - system/03-draw-the-trend.qmd
+            - system/04-draw-the-loop.qmd
+            - system/05-the-five-rs.qmd
+            - system/06-fixes-that-fail.qmd
+            - system/07-shifting-the-burden.qmd
+            - system/08-limits-to-growth.qmd
+            - system/09-drifting-goals.qmd
+            - system/10-tragedy-of-the-commons.qmd
+            - system/11-where-to-push.qmd
+            - system/12-systems-methods.qmd
+        - section: "The Five Rs"
+          contents:
+            - five-rs/01-choose-the-result.qmd
+            - five-rs/02-ask-the-questions.qmd
+            - five-rs/03-run-it-with-a-group.qmd
+            - five-rs/04-watch-for-change.qmd
+        - section: "The maps"
+          contents:
+            - maps/01-journey-map.qmd
+            - maps/02-system-support-map.qmd
+            - maps/03-whole-system-map.qmd
+            - maps/04-process-flow.qmd
+            - maps/05-asset-map.qmd
+            - maps/06-network-map.qmd
+            - maps/07-which-map-when.qmd
+            - maps/08-build-a-loop-diagram.qmd
+            - maps/09-put-many-maps-together.qmd
+            - maps/10-read-a-map-for-action.qmd
+            - maps/11-check-the-map.qmd
+        - section: "Working together"
+          contents:
+            - together/01-why-collaborate.qmd
+            - together/02-collective-impact.qmd
+            - together/03-what-a-collaboration-has.qmd
+            - together/04-ground-rules.qmd
+            - together/05-balance-of-petals.qmd
+            - together/06-goal-and-action-alignment.qmd
+            - together/07-group-model-building.qmd
+            - together/08-agree-contract-partner-merge.qmd
+        - section: "Trying things"
+          contents:
+            - trying/01-prototype-early.qmd
+            - trying/02-make-the-idea-testable.qmd
+            - trying/03-assumption-to-evidence.qmd
+            - trying/04-support-or-strengthen.qmd
+            - trying/05-as-it-is.qmd
+            - trying/06-act-then-listen.qmd
+        - section: "The organization"
+          contents:
+            - organization/01-what-makes-it-a-nonprofit.qmd
+            - organization/02-why-nonprofits-exist.qmd
+            - organization/03-who-governs.qmd
+            - organization/04-lead-a-change.qmd
+            - organization/05-accountable-to-whom.qmd
+            - organization/06-what-changed.qmd
+            - organization/07-strategy-before-the-plan.qmd
+            - organization/08-five-kinds-of-capacity.qmd
+            - organization/09-read-a-budget.qmd
+            - organization/10-the-starvation-cycle.qmd
+            - organization/11-what-each-dollar-asks.qmd
+            - organization/12-ask-for-money.qmd
+            - organization/13-staff-and-volunteers.qmd
+            - organization/14-say-it-to-someone.qmd
+            - organization/15-advocacy-and-lobbying.qmd
+            - organization/16-when-to-innovate.qmd
+        - section: "The case atlas"
+          contents:
+            - cases/index.qmd
+            - cases/minnesota.qmd
+            - cases/iceland.qmd
+            - cases/pedestrians.qmd
+            - cases/cleveland.qmd
+            - cases/jatiluhur.qmd
+            - cases/phola-park.qmd
+            - cases/north-carolina.qmd
+            - cases/england.qmd
+        - section: "Reference"
+          contents:
+            - glossary.qmd
+            - references.qmd
+            - about.qmd
+  page-footer:
+    left: "By JP Flores. Text CC BY 4.0, code MIT."
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/theme.scss]
+      dark: [cosmo, styles/theme.scss, styles/theme-dark.scss]
+    respect-user-color-scheme: true
+    toc: true
+    toc-depth: 2
+    toc-title: "On this page"
+    number-sections: false
+    smooth-scroll: true
+    anchor-sections: true
+    link-external-icon: true
+    link-external-newwindow: true
+    callout-appearance: default
+    fig-responsive: true
+    format-links: false

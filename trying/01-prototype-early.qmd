@@ -1,0 +1,93 @@
+---
+title: "Prototype early"
+subtitle: "Trying things 1"
+description: >-
+  Make something people can react to, this week, for almost nothing.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What counts as a prototype. It is less than you think.
+- How small to make it.
+- What you are listening for.
+:::
+
+## Eleven months of planning
+
+A team spends eleven months on a mobile clinic. They write protocols, price a van, and recruit a partner. On the
+first day, it parks outside a church, and nobody comes. People there do not go near that church on a Tuesday,
+because of who else is there.
+
+A folding table and a sign would have told them that in one afternoon.
+
+A prototype is a piece of an idea that people can see, touch or try. HBEH 748 is firm about the size. It takes
+hours or days, not weeks or months. It costs nothing, or less than about $100. It exists to test an assumption
+that you can name.
+
+## Almost anything can be one
+
+If your idea involves people, you can prototype it. Products, yes. Also services, processes, programs and
+policies.
+
+- Draw it. A [storyboard](../people/08-design-methods.qmd) shows who uses it, where, and what happens next. Six boxes and stick
+  figures.
+- Act it out. One of you is the client and one is the front desk. You will find the awkward part within a
+  minute.
+- Fake the front. A paper form, a sample text message, a sign on a door with nothing behind it yet.
+- Do it once. Give the service yourself, to three people, on a Thursday.
+- Write the policy as a letter. Hand it to someone it would affect and ask what they think it says.
+
+The last one is quick, and it shows you what people hear.
+
+## Keep it rough
+
+If it looks finished, people will be nice about it. If it is on brown paper, they will pick up a pen.
+
+Bring two or three versions. Asked about one, people say "it's good". Asked to choose, they tell you why.
+
+## What to listen for
+
+Watch more than you listen. Where do they stop? What do they skip? What do they try to do that you did not plan
+for?
+
+Then ask what they would change. Do not explain. If you have to explain it, that is a finding.
+
+Write down what surprised you before you talk to your team.
+
+## Why it suits hard problems
+
+[Cynefin](../problem/03-match-the-response.qmd) says that in a complex situation you should try something small and see what happens,
+because study will not tell you. A prototype is how you do that. It is a question you put to the system. The
+link between the two is mine. The sources come from different fields.
+
+## Where it breaks
+
+Some things should not be tried out quickly on people. If a rough version could hurt someone, get them in
+trouble, or use up trust that was hard to win, test it with your own team, or on paper.
+
+People give their time and hope to a prototype. Tell them what it is, and what may come of it. If you ask a
+neighborhood to try a clinic that will not open, they will remember it longer than you do.
+
+::: {.prompts}
+## To write or talk about
+
+- What are you planning now that you could try on Thursday? What stops you?
+- What is the riskiest thing you are assuming about how people will behave?
+- Think of a program that failed in its first month. What would a folding table have told you?
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 10, slides 4 to 11, and class 7, slides 37 to 40, UNC Chapel Hill, 2023. Class 7 draws on IDEO.org's *Field Guide* (2015).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Trying things 2: Make the idea testable](../trying/02-make-the-idea-testable.qmd). Making the idea clear enough to test.
+- [Trying things 3: From assumption to evidence](../trying/03-assumption-to-evidence.qmd). Deciding what would count as a yes.
+- [The problem 3: Match the response to the problem](../problem/03-match-the-response.qmd). Why small tries suit complex problems.
+- [The people 8: The design methods table](../people/08-design-methods.qmd). More ways to make an idea visible.
+:::

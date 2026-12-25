@@ -1,0 +1,104 @@
+---
+title: "System support map"
+subtitle: "The maps 2"
+description: >-
+  Rings around one person: what they are responsible for, what they need, what they have tried and what they wish for.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to draw one in seven steps.
+- The color rule that makes the map worth reading.
+- Why it is a good first meeting for people who do not trust each other yet.
+:::
+
+## Ask people about their work, not their opinions
+
+Put twelve people from different agencies in a room and ask what is wrong with the system. You will get twelve
+answers, and several will be about each other.
+
+Ask instead what each of them is responsible for, and what they need to do it well. Now nobody is on trial. By
+the end, they know things about one another's jobs that they had been guessing at for years.
+
+A system support map does this on paper. Kristen Hassmiller Lich teaches it in HPM 797. You are in the middle,
+and the rings go outward.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 350" role="img" aria-labelledby="mp-t mp-d">
+<title id="mp-t">One chain through a system support map</title>
+<desc id="mp-d">Five boxes run from top to bottom. Role: school nurse. Responsibility: keep asthma plans current. Need: a signed form from each doctor. Resource: fax line, marked red for did not help; a clinic coordinator, marked green for helped. Wish: one form every clinic accepts.</desc>
+<style>.sb{fill:var(--fig-panel);stroke:var(--fig-rule)}.sh{font-size:14px;font-weight:700}.sx{font-size:15px}</style>
+<g><rect class="sb" x="4" y="6" width="372" height="48" rx="6"/><rect class="sb" x="4" y="74" width="372" height="48" rx="6"/><rect class="sb" x="4" y="142" width="372" height="48" rx="6"/><rect class="sb" x="4" y="210" width="372" height="62" rx="6"/><rect class="sb" x="4" y="292" width="372" height="48" rx="6"/></g>
+<g stroke="currentColor" stroke-width="1.8"><path d="M60 54V74M60 122V142M60 190V210M60 272V292"/></g>
+<g class="sh"><text x="14" y="35">Role</text><text x="14" y="103">Responsibility</text><text x="14" y="171">Need</text><text x="14" y="246">Resources</text><text x="14" y="321">Wish</text></g>
+<g class="sx"><text x="128" y="35">school nurse</text><text x="128" y="103">keep asthma plans current</text><text x="128" y="171">a signed form from each doctor</text><text x="150" y="234">a clinic coordinator (helped)</text><text x="150" y="260">the fax line (got in the way)</text><text x="128" y="321">one form every clinic accepts</text></g>
+<circle cx="136" cy="229" r="7" fill="var(--ok-green)"/><rect x="129" y="248" width="14" height="14" fill="var(--ok-vermil)"/>
+</svg>
+```
+
+One chain, unrolled from the rings. The example is made up for this page. The rings come from Kristen Hassmiller Lich, HPM 797, session 9. [The Minnesota case](../cases/minnesota.qmd) shows them as circles.
+:::
+
+## Seven steps
+
+1. The edge. Agree on the system you are all mapping. "Care for children with asthma in this county."
+2. Your role. Write who you are in it. One role to a map.
+3. Responsibilities. The three to six that matter most now.
+4. Needs. For one responsibility at a time, what do you most need? Time, information, a person to call.
+5. Resources. For each need, what have you tried in the last month or year? Color it green if it helped. Use
+   red if it got in the way.
+6. Wishes. What would help you begin, meet a need, or fix a resource?
+7. Connections. Draw lines to link them up.
+
+Do one responsibility all the way out before starting the next. Otherwise people fill the inner rings and run out
+of time before the wishes, which are what you came for.
+
+## Read the colors
+
+Red is the useful one. A red mark means something exists to help, someone paid for it, and it is making the work
+harder. No budget review will tell you that.
+
+A need with nothing outside it is a gap. A need with four green marks may be a place where partners are doing the
+same thing.
+
+## Then talk
+
+Ask people to share in pairs, then with the table. The class offers four questions to finish with. What can I do
+now, on my own? What can I take back to my organization? What could I do with one or two people here? What
+should all of us take on together?
+
+[Trying things 6: Act, then listen again](../trying/06-act-then-listen.qmd) has more on those.
+
+## Where it breaks
+
+It shows how the work looks to one person on one day. Someone who is tired will draw a different map than
+someone who has just had a win.
+
+It can also be risky to be honest. If a manager is in the room, red marks turn green. Think about who maps with
+whom, and tell people beforehand where the maps will go.
+
+::: {.prompts}
+## To write or talk about
+
+- Draw the chain for the responsibility you put off most. What is red?
+- What tool or system at your work was meant to help and does not? Does whoever bought it know?
+- Whose map would surprise you? What do you think is in their wish ring?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 sessions 8 and 9, UNC Chapel Hill, 2024. Session 9 slides 11 to 21.
+- Calancie L, Margolis L, Chall SA, Mullenix A, Chaudhry A, Hassmiller Lich K (2020), System Support Mapping: a novel systems thinking tool. *Journal of Public Health Management and Practice* 26(4), E42–E53, [doi 10.1097/PHH.0000000000000941](https://doi.org/10.1097/PHH.0000000000000941). The published account of the tool.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Care coordination in Minnesota](../cases/minnesota.qmd). More than a hundred people doing this at once.
+- [The maps 9: Put many maps together](../maps/09-put-many-maps-together.qmd). How to turn a stack of maps into one picture.
+- [The maps 1: Journey map](../maps/01-journey-map.qmd). The view from the person being served.
+- [Working together 5: Balance of petals](../together/05-balance-of-petals.qmd). The same question, asked of organizations.
+:::

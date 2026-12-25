@@ -1,0 +1,101 @@
+---
+title: "Whose design"
+subtitle: "The people 3"
+description: >-
+  Systems produce unequal results because of choices people made. The people who make the next choice matter.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Why "we did not mean to" is not the end of the conversation.
+- Three beliefs and five practices from the equityXdesign framework.
+- A fourth test to add to desirable, feasible and viable.
+:::
+
+## Nobody meant it
+
+A clinic moves its booking system online. Missed appointments fall. A year later someone notices that
+most of the patients who stopped coming are over seventy. Nobody meant to turn them away.
+
+The clinic is invented. The idea behind it comes from an HBEH 748 slide. Any system produces what it was
+designed to produce, and what its designers chose to design. The heading above it says inequity is not an
+accident.
+
+That is a hard sentence to read about your own program. It does not say that somebody planned the harm.
+It says that somebody chose who to picture while they were planning, and the rest followed.
+
+## The person who is easy to picture
+
+Every design has someone in mind. If nobody says who, it will be someone like the people in the room. They
+have a car, or a phone with data left on it, or a boss who lets them leave at two.
+
+People who do not match have to do extra work to use what you made. They fill in the form that has no box
+for them. They pay for the bus. Some of them stop coming, and then they are missing from your numbers too.
+
+## Beliefs and practices
+
+The equityXdesign collaborative builds a framework on this. It starts from three beliefs, and draws five
+practices out of them.
+
+| Belief | In plain words |
+|---|---|
+| Historical context | You have to see how things got this way |
+| Radical inclusion | People who were left out have to be seen, and be in the work |
+| Process as product | How you do the work is part of what you make |
+
+The practices follow. Design at the margins, starting with the people the current system fits worst.
+Start with yourself, and what you bring into the room. Give up some power, so that others decide
+things too. Say the hidden things aloud, such as who usually speaks. Talk about the future you want, as
+well as the past you are repairing.
+
+The third belief changes how you judge a project. A useful service built by a process that ignored people
+has already taught them something about you.
+
+## The fourth test
+
+An idea can be wanted, possible and affordable, and still be wrong. So HBEH 748 adds one more test to the
+[usual three](../people/01-what-design-thinking-is.qmd). Is it ethical?
+
+Here is a way to ask it that does not end in a shrug. Name the person who would lose the most if this
+works exactly as planned. Then find out what they think of it.
+
+::: {.callout-tip appearance="simple"}
+## A small habit
+
+At the point where you would write "users", write who. "Patients" becomes "patients over seventy who live
+alone". You will find out quickly who you have not been picturing.
+:::
+
+## Where it breaks
+
+Design can make a service fairer. It cannot undo a law, a budget or a century of housing policy, and it is
+unfair to ask a workshop to carry that. The honest thing is to say which part you are changing and which
+part you are not.
+
+There is also a version of this that is all talk. A team can discuss power for a whole afternoon and
+leave with the same people making the same decision. Look for one decision that moved.
+
+::: {.prompts}
+## To write or talk about
+
+- Picture the last person who used your service with no trouble. What did they have that others may not?
+- Name a decision in your program that the people you serve could make instead of you. What would you be afraid of?
+- Who has stopped coming? How would you know, and who would you have to ask?
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 2, UNC Chapel Hill, 2023, slides 10 to 12.
+- equityXdesign (2016), [Racism and inequity are products of design. They can be redesigned](https://medium.com/@equityXdesign/racism-and-inequity-are-products-of-design-they-can-be-redesigned-12188363cc6a).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 4: Who is at the table](../people/04-who-is-at-the-table.qmd). Who has a seat, and who decides.
+- [The people 5: The designer’s gaze](../people/05-the-designers-gaze.qmd). What your own way of looking does to the people you look at.
+- [The organization 5: Accountable to whom](../organization/05-accountable-to-whom.qmd). The same people, seen from the side of accountability.
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). Writing a problem without blaming anyone who lives with it.
+:::

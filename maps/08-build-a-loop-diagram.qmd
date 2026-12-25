@@ -1,0 +1,137 @@
+---
+title: "Build a causal loop diagram, step by step"
+subtitle: "The maps 8"
+description: >-
+  From a blank page to a finished loop diagram, in eight steps.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Why you should not start with arrows.
+- How to name things so that the signs work.
+- A test for every arrow and every loop.
+:::
+
+## Do not start with arrows
+
+Most first attempts at a loop diagram look like a plate of noodles. Everything affects everything. It is true and
+it helps nobody.
+
+The cure is to start from one trend. [The system 4: Draw the loop](../system/04-draw-the-loop.qmd) explains what loops are. This page is how to make one.
+
+## 1. Draw the trend
+
+Choose the line you care about, and [draw it over time](../system/03-draw-the-trend.qmd). Your diagram has one job, which is to explain
+the shape of that line. If a part does not help with that, leave it out.
+
+We will use a volunteer program where numbers climbed for years and then slid.
+
+## 2. List what might matter
+
+Write down everything that could be behind the line. Then rename each one as something that can go up or down.
+
+| Hard to use | Works |
+|---|---|
+| Training | Hours of training per volunteer |
+| Burnout happens | Volunteer tiredness |
+| Bad communication | How often volunteers hear from staff |
+| Not enough people | Number of active volunteers |
+
+Avoid putting a direction in the name. "Lack of trust" goes up when trust goes down, and you will lose track of
+the signs within minutes. Write "trust".
+
+## 3. Draw one arrow at a time
+
+Take two of them. Ask whether a change in this one leads to a change in that one, if everything else stays the
+same. If yes, draw it.
+
+Skip steps and you will lose people. "More volunteers leads to better care" has three things hidden inside it.
+
+## 4. Add the signs
+
+Plus if they move the same way. Minus if they move opposite ways. Test every arrow twice. Say what happens when
+the first one goes up, then say what happens when it goes down.
+
+## 5. Close the loops
+
+Follow each arrow and ask what it does next. Sooner or later something comes back to where you started. That is
+a loop. Count the minus signs. Even or none, and it reinforces. Odd, and it balances. Mark it R or B.
+
+Give every loop a name that somebody will remember. In the Iceland example, HPM 797 has one called "word of
+mouth" and another called "nowhere to visit". People will use the names in meetings for years.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 330" role="img" aria-labelledby="bl-t bl-d">
+<title id="bl-t">A finished diagram for a volunteer program</title>
+<desc id="bl-d">Active volunteers leads to work done with a plus. Work done leads to friends who hear about it with a plus, which leads back to active volunteers with a plus. This loop is named bring a friend. Active volunteers also leads to shifts per volunteer with a minus, shifts leads to tiredness with a plus and a delay, and tiredness leads back to active volunteers with a minus. This loop is named covering the gaps and is reinforcing.</desc>
+<defs><marker id="bla" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-green)"/></marker><marker id="blb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<style>.bb{fill:var(--fig-panel);stroke:currentColor;stroke-width:1.4}.bt{font-size:15px;text-anchor:middle}.bs{font-size:20px;font-weight:700;text-anchor:middle}</style>
+<rect class="bb" x="120" y="140" width="140" height="46" rx="6"/><text class="bt" x="190" y="168" style="font-weight:700">Active volunteers</text>
+<rect class="bb" x="4" y="14" width="130" height="46" rx="6"/><text class="bt" x="69" y="34">Friends who</text><text class="bt" x="69" y="52">hear about it</text>
+<rect class="bb" x="246" y="14" width="130" height="46" rx="6"/><text class="bt" x="311" y="42">Work done</text>
+<rect class="bb" x="246" y="270" width="130" height="46" rx="6"/><text class="bt" x="311" y="290">Shifts per</text><text class="bt" x="311" y="308">volunteer</text>
+<rect class="bb" x="4" y="270" width="130" height="46" rx="6"/><text class="bt" x="69" y="298">Tiredness</text>
+<g fill="none" stroke-width="2.5"><path d="M262 152C296 140 312 104 312 64" stroke="var(--ok-green)" marker-end="url(#bla)"/><path d="M242 37H138" stroke="var(--ok-green)" marker-end="url(#bla)"/><path d="M68 63C68 104 84 140 116 152" stroke="var(--ok-green)" marker-end="url(#bla)"/><path d="M262 174C296 186 312 224 312 266" stroke="var(--ok-vermil)" marker-end="url(#blb)"/><path d="M242 293H138" stroke="var(--ok-vermil)" marker-end="url(#blb)"/><path d="M68 266C68 224 84 186 116 174" stroke="var(--ok-vermil)" marker-end="url(#blb)"/></g>
+<path d="M184 284V302M192 284V302" stroke="var(--ok-vermil)" stroke-width="2.5"/>
+<text class="bs" x="332" y="92">+</text><text class="bs" x="152" y="28">+</text><text class="bs" x="74" y="140">+</text><text class="bs" x="332" y="248">&#8722;</text><text class="bs" x="152" y="284">+</text><text class="bs" x="74" y="200">&#8722;</text>
+<text class="bt" x="190" y="92">R: bring a friend</text><text class="bt" x="190" y="232">R: covering the gaps</text>
+</svg>
+```
+
+An example made for this page. Both loops reinforce. The top one built the program, and the bottom one is what empties it.
+:::
+
+Notice the bottom loop. It has two minus signs, so it reinforces. Fewer volunteers means more shifts for each,
+which means more tiredness, which means fewer volunteers.
+
+## 6. Mark the delays
+
+Ask which arrows take a long time. Tiredness builds over months. Put two short lines across that arrow. It
+explains why the slide looked sudden.
+
+## 7. Read it back as a story
+
+Say it aloud, starting anywhere, to someone who was not there. "People brought friends, so we grew. Then a few
+left, and we asked the rest to do extra." If you get stuck, an arrow is missing. If they frown, one is wrong.
+
+Then check it against the trend. Does the story give you a climb and then a slide? If it does not, go back to
+step two.
+
+## 8. Cut it
+
+Take out anything that is not in a loop or feeding one. A diagram for a meeting should fit on one page and have
+two to four loops. Keep the big version for yourself.
+
+If it looks like something you have seen before, compare it with [the archetypes](../system/06-fixes-that-fail.qmd).
+
+## Where it breaks
+
+You can draw a loop for anything. A tidy diagram that explains the trend is one possible story, and there are
+others. Write "we think" at the top.
+
+::: {.prompts}
+## To write or talk about
+
+- Take the last problem your team argued about. Can you name five things in it that go up or down?
+- Which of your loops would the people you serve name differently?
+- Tell the story of your diagram to someone outside your field. Where did you have to add a sentence?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 5, UNC Chapel Hill, 2024, slides 25 to 51. Content developed with Jill Kuhlberg.
+- isee systems, *Applying Systems Thinking and Common Archetypes to Organizational Issues*, module 6.
+- Naumann RB, and others (2020), part 1, *Injury Prevention* 26, 177–183, [doi 10.1136/injuryprev-2019-043315](https://doi.org/10.1136/injuryprev-2019-043315), on signs, delays and hypotheses.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 4: Draw the loop](../system/04-draw-the-loop.qmd). The ideas behind the steps.
+- [Working together 7: Group model building](../together/07-group-model-building.qmd). Doing it with a group.
+- [The maps 11: Check the map with people](../maps/11-check-the-map.qmd). Finding out whether you are right.
+- [The system 11: Where to push](../system/11-where-to-push.qmd). Where to push once you have it.
+:::

@@ -1,0 +1,113 @@
+---
+title: "Young adults in transition, North Carolina"
+subtitle: "The case atlas"
+description: >-
+  Eighty-five local groups, one shared picture, and four priorities by the end.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Every step from "why are we here" to a work plan.
+- How three tools from this site fit together.
+- What to do with 70 good ideas.
+:::
+
+::: {.card-section}
+## The situation
+
+At 18, a young person who has had help with mental health or trauma can find that the help stops. They have become an
+adult, and that is a different system.
+
+In North Carolina, a statewide group called the State Collaborative for Children, Youth and Families supports 85
+local ones. One of its workgroups took on the years from 16 to 26. Everybody in it cared. What they lacked was an
+agreement on what to work on.
+:::
+
+::: {.card-section}
+## Who was in the room
+
+The wider collaborative brings together agencies, young people and families. Kristen Hassmiller Lich told
+this story to her class with the people she worked with: Damie Jackson-Diop, from the state's mental health planning
+council and a national youth-led group; Amy Horgan, from a regional agency that runs behavioral health services; and
+Gracelyn Cruden, from UNC.
+
+They set out with three rules for themselves. No one size fits all. Every member has a real say. And it should be
+worth coming to, and even fun.
+:::
+
+::: {.card-section}
+## The tool
+
+Three of them, in order. This is the whole sequence.
+
+1. Introductions, and why each person is there.
+2. Who is this for? They described the young people, then wrote one sentence they all accepted.
+3. The [Five Rs](../system/05-the-five-rs.qmd), first as a survey each person did alone, then as one document.
+4. [System support maps](../maps/02-system-support-map.qmd), drawn alone and then shared.
+5. Ideas for action.
+6. Choosing between them, by how much each mattered and how hard it was.
+7. A list of what each partner already had to offer.
+8. A work plan, with a name and a date on each step.
+9. Small tests, with time to learn from them.
+
+Notice that action comes at step five. The four before it are why it went well.
+:::
+
+::: {.card-section .card-results}
+## What it showed
+
+They came up with more than 70 ideas, in 11 groups.
+
+To get there, everyone answered four questions. What can I do now? What can I take back to my organization in the
+next two or three months? What can I do with one or two of you in three to six? What should all of us take on in the
+next year?
+:::
+
+::: {.card-section .card-results}
+## What changed
+
+Seventy became four.
+
+1. Find a practical way to help communities and the state work on their systems.
+2. Support young people's voice inside agencies and in the group itself.
+3. Understand what each agency does and what it can offer.
+4. Understand the money and the rules, and how they affect each other.
+
+The second is worth a look. A group of professionals chose, as one of four, to change how they work with the people
+they serve.
+:::
+
+::: {.card-section .card-limits}
+## What it cannot tell you
+
+The slides follow the work to its plan and early tests. They do not say what happened to young people.
+
+They were made by those who ran it. A member who stopped coming might tell it another way.
+
+I also do not know how long it took, and you will want to. Their stated goal was to have a focus and priorities in
+three months.
+:::
+
+::: {.prompts}
+## To write or talk about
+
+- What age or date does your program end at? What does a person's life look like the day after?
+- Which of the first four steps does your team skip? What has it cost?
+- You have 70 ideas and can keep four. Who should choose?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 11, UNC Chapel Hill, 2024, slides 6 to 39, with Damie Jackson-Diop, Amy Horgan and Gracelyn Cruden.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The Five Rs 3: Run it with a group](../five-rs/03-run-it-with-a-group.qmd). Running the Five Rs with a group.
+- [The maps 2: System support map](../maps/02-system-support-map.qmd). The second tool.
+- [The maps 10: Read a map for action](../maps/10-read-a-map-for-action.qmd). Choosing among too many ideas.
+- [Trying things 6: Act, then listen again](../trying/06-act-then-listen.qmd). The four questions.
+:::

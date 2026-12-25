@@ -1,0 +1,104 @@
+---
+title: "Draw the trend"
+subtitle: "The system 3"
+description: >-
+  Draw the thing you care about over time, then draw the future you hope for and the one you fear.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to draw a trend for something nobody has measured.
+- Why hoped-for and feared lines start better conversations than a target does.
+- What the shape of a line tells you.
+:::
+
+## A graph with no numbers
+
+You ask six people in a coalition whether things are getting better. You get four answers.
+
+Now hand each of them a sheet with two lines on it, time along the bottom and "how bad is it" up the side.
+Ask them to draw. You will learn more in three minutes than you did in the discussion. One line has been
+climbing since a factory closed. Another only starts in the year its author was hired.
+
+This is a behavior over time graph. Rebecca Naumann and her colleagues, who study road deaths, call it a
+graph over time. They point out what makes it different from an ordinary chart. You can draw things you
+have no data for. Trust. How welcome people feel. How tired the staff are.
+
+## Three futures
+
+HPM 797 teaches this with tourism in Iceland. For decades few people went. Then the number shot up to
+around 1.8 million a year.
+
+Up to today, everyone draws the same line. After today, they do not.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 270" role="img" aria-labelledby="bt-t bt-d">
+<title id="bt-t">Tourists to Iceland, with three possible futures</title>
+<desc id="bt-d">A line stays low from 1940 to 1990 and then climbs steeply to about 1.8 million by 2020. After 2020 three dashed lines begin. The one the industry hopes for keeps rising. The one the community hopes for stays level. The feared one falls almost to nothing.</desc>
+<path d="M44 14V220H370" fill="none" stroke="currentColor" stroke-width="1.8"/>
+<path d="M46 214C110 212 150 206 175 180C195 158 200 100 214 74" fill="none" stroke="var(--ok-blue)" stroke-width="3.2"/>
+<path d="M216 16V220" stroke="var(--fig-rule)" stroke-dasharray="4 4"/>
+<g fill="none" stroke-width="2.8" stroke-dasharray="8 5"><path d="M216 72C260 60 310 42 362 28" stroke="var(--ok-orange)"/><path d="M216 78C260 84 310 86 362 86" stroke="var(--ok-green)"/><path d="M216 82C246 130 262 192 362 206" stroke="var(--ok-vermil)"/></g>
+<g style="font-size:14px"><text x="226" y="34">industry hopes</text><text x="236" y="106">community hopes</text><text x="270" y="156">everyone fears</text><text x="46" y="240">1940</text><text x="216" y="240" text-anchor="middle">2020</text><text x="362" y="240" text-anchor="end">2100</text><text x="6" y="80">1.8m</text><text x="205" y="262" text-anchor="middle">visitors a year</text></g>
+</svg>
+```
+
+One past and three futures. Redrawn from Kristen Hassmiller Lich and Jill Kuhlberg, HPM 797, session 5.
+:::
+
+The industry hopes it keeps rising. People who live there hope it levels off. Both fear a crash. A target
+would have hidden that. "Grow tourism by 5%" sounds like a shared goal until the lines are on the wall.
+
+## Add the other lines
+
+One trend is a start. Then ask what else has been changing. For Iceland the class draws tourists per site
+going up, the number of unspoiled places going down, damage going up, and how local people feel about
+visitors going down.
+
+Put them under one another with the same years. Lines that bend at the same time are a hint. They do not
+prove that one caused the other, and they tell you where to ask.
+
+## Reading the shape
+
+| Shape | What may be behind it |
+|---|---|
+| Rising faster and faster | Something feeding itself |
+| Rising, then flat | A limit |
+| Up and down around a level | A correction that arrives late |
+| Drops after each effort, then climbs back higher | [A fix that fails](../system/06-fixes-that-fail.qmd) |
+
+These are clues to look for a [loop](../system/04-draw-the-loop.qmd). The next page draws one.
+
+## Where it breaks
+
+A line drawn from memory is a memory. People remember the bad year and forget the ordinary ones. If the
+data exists, get it, and lay it next to what they drew. The gap between the two is worth a conversation.
+
+Watch the start date as well. A graph that begins in the year your program began will always tell a story
+about your program.
+
+::: {.prompts}
+## To write or talk about
+
+- Draw your main outcome over twenty years, without looking anything up. Where did you have to guess, and who would know?
+- What would the people you serve draw as the future they fear? Does your strategic plan mention it?
+- Pick two things that bent in the same year. What happened then?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 5, UNC Chapel Hill, 2024, slides 25 to 37. Content developed with Jill Kuhlberg.
+- Naumann RB, Kuhlberg J, Sandt L, and others (2020), Integrating complex systems science into road safety research and practice, part 1. *Injury Prevention* 26, 177–183, [doi 10.1136/injuryprev-2019-043315](https://doi.org/10.1136/injuryprev-2019-043315).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 4: Draw the loop](../system/04-draw-the-loop.qmd). Turning lines into loops.
+- [Tourism in Iceland](../cases/iceland.qmd). The rest of the Iceland story.
+- [The maps 8: Build a causal loop diagram, step by step](../maps/08-build-a-loop-diagram.qmd). Why every loop diagram should start here.
+- [The organization 6: What changed because of you](../organization/06-what-changed.qmd). The version with data, for your funder.
+:::

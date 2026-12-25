@@ -1,0 +1,106 @@
+---
+title: "Why good programs do not add up"
+subtitle: "The problem 4"
+description: >-
+  Many sound programs can leave a problem exactly where it was. The reason is in how they are funded, judged and separated.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What isolated impact is, and why it feels like the responsible way to work.
+- What changes when many groups aim at one result.
+- A question to ask about any program that works.
+:::
+
+## Everyone hit their targets
+
+Picture a county with nine programs for young people. Each has a clear plan, a funder and an evaluation.
+Each evaluation is good. Five years on, about the same number of young people leave school early.
+
+The county is made up. The pattern is one John Kania and Mark Kramer describe. In the social sector, they
+write, we have come to expect separate programs. Each one works out its own theory of change, looks for
+a bit more funding, and hopes for an evaluation that credits the result to the program. They call this
+isolated impact.
+
+## Why it feels right
+
+Nothing in that description is lazy. A focused program is easier to run. A funder can see what the money
+did. A clean evaluation is fair to the people who did the work. Every part of the system rewards an
+organization for being able to say, "we did this".
+
+The trouble is what the arrangement cannot see. It has no place for the young person who is in four of
+the nine programs and falls between them. It gives no one the job of noticing that two programs repeat
+each other. It makes a partner into a rival for credit.
+
+If the problem has [dynamic complexity](../problem/01-what-makes-a-problem-hard.qmd), it gets worse. One program's success changes the
+conditions for the next one. Nobody is watching the whole.
+
+## What working together asks for
+
+FSG, the firm Kania and Kramer worked with, sets out the other picture. Social problems and their
+answers come from many organizations acting within a larger system. So government, nonprofits, funders
+and business have to line up. They coordinate what they do and share what they learn. They work toward
+the same goal, and they measure the same things.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 250" role="img" aria-labelledby="ii-t ii-d">
+<title id="ii-t">Isolated impact and collective impact</title>
+<desc id="ii-d">On the left, nine arrows point in different directions. On the right, nine arrows of different lengths point the same way, toward one line.</desc>
+<defs><marker id="iim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker><marker id="iib" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-blue)"/></marker></defs>
+<text x="85" y="22" text-anchor="middle" style="font-size:17px;font-weight:700">Separate</text><text x="285" y="22" text-anchor="middle" style="font-size:17px;font-weight:700">Together</text>
+<g stroke="currentColor" stroke-width="2.2" marker-end="url(#iim)"><path d="M30 60L62 46" marker-end="url(#iim)"/><path d="M100 50L88 82" marker-end="url(#iim)"/><path d="M130 88L160 74" marker-end="url(#iim)"/><path d="M50 100L22 116" marker-end="url(#iim)"/><path d="M80 120L112 128" marker-end="url(#iim)"/><path d="M150 140L142 108" marker-end="url(#iim)"/><path d="M40 170L66 148" marker-end="url(#iim)"/><path d="M96 190L90 160" marker-end="url(#iim)"/><path d="M126 176L156 196" marker-end="url(#iim)"/></g>
+<g stroke="var(--ok-blue)" stroke-width="2.2"><path d="M222 56H330" marker-end="url(#iib)"/><path d="M250 76H338" marker-end="url(#iib)"/><path d="M212 96H300" marker-end="url(#iib)"/><path d="M240 116H342" marker-end="url(#iib)"/><path d="M220 136H322" marker-end="url(#iib)"/><path d="M256 156H338" marker-end="url(#iib)"/><path d="M216 176H310" marker-end="url(#iib)"/><path d="M238 196H336" marker-end="url(#iib)"/></g>
+<path d="M356 44V206" stroke="var(--ok-vermil)" stroke-width="3"/>
+<text x="85" y="234" text-anchor="middle" style="font-size:14.5px">each one judged alone</text><text x="285" y="234" text-anchor="middle" style="font-size:14.5px">one shared result</text>
+</svg>
+```
+
+The same amount of effort, arranged two ways. The idea is from Kania and Kramer, and FSG.
+:::
+
+[Collective impact](../together/02-collective-impact.qmd) is one well-known way to do this. It is not the only one. You can start
+with two organizations and one shared number.
+
+## Leading differently
+
+Kania and Kramer make a point about leaders in this kind of work. In complex situations, they say, good
+leaders are known for how well they ask questions, more than for how fast they decide.
+
+That is an uncomfortable thing to be known for. Boards and funders like decisions. But if no single
+organization can see the whole, the person who can get others to say what they see is doing the central
+job.
+
+## Where it breaks
+
+Working together is slow, and it costs real money. Some problems do not need it. If one organization can
+solve the thing, it should.
+
+And separate programs still matter. A shared goal does not run a tutoring session. The point is to stop
+asking whether each program works on its own, and start asking what all of them add up to.
+
+::: {.prompts}
+## To write or talk about
+
+- Name a program you are proud of. If it doubled in size, what would still be true about the problem?
+- Who else works with the same people you do? When did you last compare notes with them, and what stopped you?
+- Think of a result you share with another organization. Which of you gets to put it in the annual report?
+:::
+
+::: {.sources}
+## Sources
+
+- Kania J, Kramer M (2013), Embracing emergence: how collective impact addresses complexity. *Stanford Social Innovation Review*, as quoted in HPM 797 session 1.
+- FSG, slide on collective impact, in HPM 797 session 1.
+- Kristen Hassmiller Lich, HPM 797 session 1, UNC Chapel Hill, 2024, slides 13 to 18 and 38.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 2: Collective impact](../together/02-collective-impact.qmd). The five conditions that turn shared intent into shared work.
+- [The maps 3: Whole system map](../maps/03-whole-system-map.qmd). A way to see all nine programs on one page.
+- [The organization 6: What changed because of you](../organization/06-what-changed.qmd). What to count when the result is shared.
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). How funding rules shape what organizations report.
+:::

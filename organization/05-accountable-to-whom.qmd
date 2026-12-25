@@ -1,0 +1,102 @@
+---
+title: "Accountable to whom"
+subtitle: "The organization 5"
+description: >-
+  You answer upward, sideways and downward. Only one of those sends you a form.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Three directions of accountability.
+- Three ways people check on you.
+- How to give the third direction some teeth.
+:::
+
+## The report was on time
+
+It was 34 pages. It had every number the foundation asked for. It took your best program person two weeks, and
+while she wrote it, eleven families did not get a call back.
+
+You were accountable. To whom?
+
+Barbara Romzek and Melvin Dubnick describe accountability as how an organization manages the many different
+expectations placed on it, from inside and out. I like that. It admits that the expectations will not agree.
+
+## Three directions
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 300" role="img" aria-labelledby="aw-t aw-d">
+<title id="aw-t">Three directions of accountability</title>
+<desc id="aw-d">Your organization is in the center. A thick arrow goes up to funders, government and rating agencies. Medium arrows go sideways to staff and board on the left and partners and volunteers on the right. A thin dashed arrow goes down to the people you serve.</desc>
+<defs><marker id="awa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<rect x="120" y="126" width="140" height="48" rx="6" fill="var(--ok-blue)" fill-opacity=".2" stroke="var(--ok-blue)" stroke-width="2"/>
+<g stroke="currentColor"><path d="M190 124V62" stroke-width="7"/><path d="M118 150H92" stroke-width="3" marker-end="url(#awa)"/><path d="M262 150H288" stroke-width="3" marker-end="url(#awa)"/><path d="M190 178V238" stroke-width="2" stroke-dasharray="4 5" marker-end="url(#awa)"/></g><path d="M174 66L190 44L206 66Z" fill="currentColor"/>
+<g style="font-size:15px" text-anchor="middle"><text x="190" y="155" style="font-weight:700">Your organization</text><text x="190" y="18" style="font-weight:700">Up</text><text x="190" y="36">funders, government, raters</text><text x="44" y="138" style="font-weight:700">Across</text><text x="44" y="156">staff,</text><text x="44" y="174">board</text><text x="336" y="138" style="font-weight:700">Across</text><text x="336" y="156">partners,</text><text x="336" y="174">volunteers</text><text x="190" y="262" style="font-weight:700">Down</text><text x="190" y="282">the people you serve</text></g>
+</svg>
+```
+
+The three directions are from PUBA 756, week 6. How thick to draw each arrow is my judgment about how it usually goes.
+:::
+
+The upward one has deadlines and signatures. The downward one depends on whether you ask.
+
+## Three ways of being checked
+
+**Compliance.** Did you follow the law and file the forms? This is the floor. Dr. Williams calls it the easy part.
+
+**Transparency and standards.** Do you meet a code that you did not have to? This covers accreditation, open
+books, and charity raters.
+
+**Results.** Did you achieve what you exist to achieve? This is the hardest to answer, and it is
+[the next page](../organization/06-what-changed.qmd).
+
+Notice what gets watched. The easiest to check is the one that says least about whether anyone is better off.
+
+## Give the third direction some teeth
+
+Design begins with the people you serve. Most reporting goes to the people who pay. When an organization says it
+is "human-centered" and all its reports go up, you can see which one wins.
+
+I think these two ideas belong together, though my sources keep them apart. So here is a test. For each direction,
+ask what happens when you fail. If you fail a funder, you lose money. If you fail the people you serve, what
+happens to you?
+
+If the answer is nothing, build something. A few ways:
+
+- Send them the same results you send the funder, in one page, and ask what they make of it.
+- Let them score you on two questions. Publish it, good or bad.
+- Give people who use the service a seat with a vote.
+- Say what you changed because of what they said last year. If the list is empty, publish that.
+
+## Where it breaks
+
+More accountability is not always better. Every form takes time from the work. You can say to a funder, politely,
+"this report costs us 60 hours, and here is what else those hours would do."
+
+And the directions do conflict. What a family wants may not be what a contract permits. The framework will not
+settle that. It helps you to see that you are choosing.
+
+::: {.prompts}
+## To write or talk about
+
+- Who would notice first if your quality slipped? How would they tell you?
+- Add up the hours your organization spent last year reporting up. How many were spent reporting down?
+- What did you change last year because someone you serve asked for it?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 6, UNC Chapel Hill, 2025, slides 5 to 21. The slides cite Romzek and Dubnick (1986) and Worth.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 3: Whose design](../people/03-whose-design.qmd). Whose view counts in a design.
+- [The organization 6: What changed because of you](../organization/06-what-changed.qmd). The third kind of check.
+- [The system 9: Drifting goals, and escalation](../system/09-drifting-goals.qmd). What happens when nobody outside sets the goal.
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). A bad result of looking only upward.
+:::

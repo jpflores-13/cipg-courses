@@ -1,0 +1,49 @@
+---
+title: "Innovation for the public good"
+description: Design thinking, systems thinking and nonprofit management for people who work in the social sector.
+---
+
+::: {.lead-in}
+You run a program, or you work in one. You already have a problem in front of you. These pages are
+about seeing it clearly, with the people who live with it, before you spend money on an answer.
+:::
+
+## Where to start
+
+| If this is you | Go here |
+|---|---|
+| I am about to write a grant | [Write the problem down](problem/05-write-the-problem-down.qmd) |
+| We keep fixing this and it keeps coming back | [Fixes that fail](system/06-fixes-that-fail.qmd) |
+| I have a workshop to run next week | [Run the Five Rs with a group](five-rs/03-run-it-with-a-group.qmd) |
+| Our partnership is going nowhere | [Why collaborate](together/01-why-collaborate.qmd) |
+| We have an idea and no money | [Prototype early](trying/01-prototype-early.qmd) |
+| I just became a director | [Who governs and who manages](organization/03-who-governs.qmd) |
+| I want to see it done | [The case atlas](cases/index.qmd) |
+
+## The parts
+
+- [The problem](problem/01-what-makes-a-problem-hard.qmd). Work out what kind of problem you have before you reach for an answer.
+- [The people](people/01-what-design-thinking-is.qmd). Learn from the people who live with it, and from what you cannot see yourself.
+- [The system](system/01-what-a-system-is.qmd). See what keeps the problem going, and where a push might matter.
+- [The Five Rs](five-rs/01-choose-the-result.qmd). One framework, slowly. Good for a first workshop.
+- [The maps](maps/01-journey-map.qmd). Seven maps, and how to make, join, read and check them.
+- [Working together](together/01-why-collaborate.qmd). Partners, and what makes them stay.
+- [Trying things](trying/01-prototype-early.qmd). Small tests, honest targets, and what to do with the answer.
+- [The organization](organization/01-what-makes-it-a-nonprofit.qmd). Nonprofit management. What kind of organization can keep doing this?
+- [The case atlas](cases/index.qmd). Eight real pieces of work, told the same way, including what they cannot tell you.
+
+Two tables gather the methods in one place: [81 for design](people/08-design-methods.qmd) and
+[33 for systems](system/12-systems-methods.qmd).
+
+## How to use a page
+
+Each page has one idea. It ends with two or three questions about your own work. Write for ten minutes on one of
+them, or put it on the agenda and go round the table. There is nothing to hand in.
+
+Most pages have a section called "Where it breaks". Read it before you use the tool on somebody.
+
+## Where it comes from
+
+I put this together from my notes and readings in a graduate certificate at UNC Chapel Hill. The courses were taught
+by Kristen Hassmiller Lich and Isabella Guynn, by Lauren Fidelak, Liz Chen and Cristina Leos, and by Teshanee
+Williams. Each page names its sources. Examples I made up say so. [More about this site](about.qmd).

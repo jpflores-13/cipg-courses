@@ -1,0 +1,114 @@
+---
+title: "From assumption to evidence"
+subtitle: "Trying things 3"
+description: >-
+  Name the belief your idea depends on, then decide what would change your mind before you look.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to drag hidden assumptions into the open.
+- Two targets, one low and one high.
+- A sentence that keeps you honest.
+:::
+
+## Everything rests on something
+
+The kiosk at Whiteriver Hospital looked like an idea about technology. It rested on a belief about people. They
+would have to be comfortable using a computer to sign in while they were ill, or while holding a sick child.
+
+If that was false, nothing else about the kiosk mattered. So that was the thing to test.
+
+Every plan has one or two of these. They are hard to see, because to you they are not assumptions. They are how
+things are.
+
+## Dig them out
+
+HBEH 748 gives five ways to do it.
+
+1. Ask what you still do not know for certain.
+2. Pretend you are the funder. What would you need proof of?
+3. Turn each of those questions into a statement. "Will they use it?" becomes "They will use it."
+4. Go through the three kinds. Do people want it? Can we do it? Can it last?
+5. For each one, ask if you could test it.
+
+You will have a long list. Choose with one question. If this turned out to be false, would the idea be finished?
+Test those first.
+
+## Say what would count
+
+Now decide what you would need to see. Do it before you look. There are two targets.
+
+The **threshold** is the least you would accept to go on. The **aspiration** is what you hope to reach in the
+end.
+
+For the kiosk, the evidence was the share of people who managed to send in the form. The threshold was 80%. The
+aspiration was 100%.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 170" role="img" aria-labelledby="th-t th-d">
+<title id="th-t">A threshold and an aspiration</title>
+<desc id="th-d">A bar from 0 to 100 percent. Below 80 is marked stop or change it. From 80 up is marked keep going. 100 is marked the aspiration.</desc>
+<rect x="10" y="56" width="280" height="44" fill="var(--ok-vermil)" fill-opacity=".22" stroke="var(--fig-rule)"/><rect x="290" y="56" width="70" height="44" fill="var(--ok-green)" fill-opacity=".35" stroke="var(--fig-rule)"/>
+<path d="M290 42V112" stroke="currentColor" stroke-width="2.5"/><path d="M360 42V112" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 4"/>
+<g style="font-size:15px" text-anchor="middle"><text x="150" y="84">stop, or change it</text><text x="325" y="84">go on</text><text x="286" y="132">threshold</text><text x="286" y="150">80%</text><text x="340" y="16">aspiration</text><text x="352" y="35">100%</text><text x="14" y="122">0</text></g>
+</svg>
+```
+
+Set both before the test. The numbers are from the Whiteriver Hospital example in HBEH 748, class 10.
+:::
+
+Write it as a sentence, filling in the blanks. "We are assuming that ___. To find out, we will look at ___, from
+___. If we do not see at least ___, we will stop or change it."
+
+Then have someone outside the team sign it. The number will feel too strict on the day the results come in.
+
+## Any plan can be read this way
+
+Look at a [logic model](../organization/06-what-changed.qmd). Every arrow says that one thing leads to another. Each of those is an
+assumption. Find the weakest arrow and test that one.
+
+Look at a [loop](../system/04-draw-the-loop.qmd) that shows how your program is meant to work. Then ask what would break it. That is
+the assumption too.
+
+Neither of these is in the sources. I find it helps to see that a logic model, a loop and a snapshot are asking
+to be tested in the same place.
+
+## Three steps I cannot teach you
+
+Liedtka and colleagues go on to choosing a type of test, building the prototype, and running it and learning
+from it. My notes name those steps and do not explain them. Their book does.
+
+## Where it breaks
+
+A threshold can be met for the wrong reason. If a cheerful volunteer stands beside the kiosk, 80% will manage it.
+Write down what help people had.
+
+And the fifth of people who could not use it are people. In an emergency room, who they are matters more than
+how many. Look at who fell below the line before you celebrate being above it.
+
+::: {.prompts}
+## To write or talk about
+
+- What does your biggest program assume about the people it serves? When was that last checked?
+- What result would make you stop something you love? Have you told anyone?
+- Pick a target you missed. What did your organization do with the target afterward?
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 10, UNC Chapel Hill, 2023, slides 20 to 30.
+- Liedtka J, Chen E, Foley N, Kester D (2024), *The Experimentation Field Book: A Step-by-Step Project Guide*. Columbia Business School Publishing.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Trying things 2: Make the idea testable](../trying/02-make-the-idea-testable.qmd). Writing the idea down first.
+- [The organization 6: What changed because of you](../organization/06-what-changed.qmd). A chain of assumptions with boxes round them.
+- [The system 9: Drifting goals, and escalation](../system/09-drifting-goals.qmd). What happens to targets after they are missed.
+- [The maps 11: Check the map with people](../maps/11-check-the-map.qmd). Testing a map in the same spirit.
+:::

@@ -1,0 +1,96 @@
+---
+title: "What a working collaboration has"
+subtitle: "Working together 3"
+description: >-
+  Who is in it, how it is run, how people treat each other, what members gain, and the weather outside.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Five parts of a collaboration you can look at one by one.
+- A short check you can run once a year.
+- How credibility builds, and how it drains.
+:::
+
+## It was not the agenda
+
+When a partnership struggles, people fix the agenda. Shorter meetings, better notes, a new template. Sometimes
+that is the trouble. More often it is something no one has said, like the fact that two members decide everything
+on the phone beforehand.
+
+It helps to have a list of places to look. HPM 797 uses a framework with five parts around one result. Much of
+it draws on a review of collaboration research that Larissa Calancie and colleagues, Hassmiller Lich among them,
+published in 2021.
+
+## Five parts
+
+**Composition.** Who is in the group? Do they reflect the people you serve, by race, age, ability and
+experience? Are the right organizations here? Do you ever ask who is missing?
+
+**Structure.** Are roles clear? Do people think the meetings are worth it? Is there a plan, and enough staff
+time to carry it out? Can you change the plan when you learn something?
+
+**Dynamics.** Do new members feel welcome? Is power shared? Can you disagree and stay in the room? Does the work
+fall on everyone, or on the same three people?
+
+**Social capital.** What do members get? They might learn, meet people, become more confident, or do their other
+work better. Is there more trust between organizations than there was?
+
+**Context.** Is there support from above? Is this a good year for it, politically? Does the community have a
+habit of working together, or a memory of being let down?
+
+In the middle is impact. Did you do together what you could not have done alone? Do you have some quick wins and
+some hard work under way?
+
+## Run it as a check
+
+Once a year, give everyone the five headings and ask for a number from one to five and one sentence. Read out the
+sentences. The gaps between people's numbers are more use than the averages. If the chair gives dynamics a five
+and the newest member gives it a two, you know what the next meeting is about.
+
+The class makes a kind point as well. You cannot fix everything at once. Choose one or two and come back to the
+rest.
+
+## It moves over time
+
+The 2021 review drew some of this as [loops](../system/04-draw-the-loop.qmd). When a collaboration gets things done, people outside
+notice. Its standing rises, more members come, and it can do more. That is the upward loop.
+
+There are others that push back. Every activity uses up members' time. Time spent on activities is time not
+spent on the slow business of getting along. A busy group can wear out its trust while its results look
+excellent.
+
+So watch both. If results are up and people have stopped arguing, ask why.
+
+## Where it breaks
+
+A framework like this suits a group that means to last. If you are together for six weeks to run an event, use
+clear roles and skip the rest.
+
+It can also become a survey that nobody acts on. If you ask and then do nothing, you will get lower numbers next
+year, and you will have earned them.
+
+::: {.prompts}
+## To write or talk about
+
+- Score your group on dynamics. Now guess what the newest member would say.
+- What do your partners get from being there, apart from the mission? Have you asked?
+- When did your group last disagree out loud? What happened afterward?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 9, UNC Chapel Hill, 2024, slides 72 to 87.
+- Calancie L, Frerichs L, Davis MM, and others (2021), Consolidated Framework for Collaboration Research derived from a systematic review of theories, models, frameworks and principles for cross-sector collaboration. *PLOS ONE* 16(1): e0244501, [doi 10.1371/journal.pone.0244501](https://doi.org/10.1371/journal.pone.0244501).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 4: Ground rules](../together/04-ground-rules.qmd). Working on dynamics.
+- [Working together 5: Balance of petals](../together/05-balance-of-petals.qmd). Working on what members gain.
+- [The people 4: Who is at the table](../people/04-who-is-at-the-table.qmd). Working on composition.
+- [The maps 6: Network map](../maps/06-network-map.qmd). Seeing the connections.
+:::

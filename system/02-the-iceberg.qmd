@@ -1,0 +1,109 @@
+---
+title: "The iceberg"
+subtitle: "The system 2"
+description: >-
+  What you see is an event. Underneath it are a pattern, a structure, and what people believe.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Four levels to look at, with a question for each.
+- Why answers get stronger as you go down.
+- The whole thing worked through with a reservoir full of dead fish.
+:::
+
+## Two thousand tonnes of fish
+
+In 1996, about 2,000 tonnes of fish died suddenly in the Jatiluhur reservoir in Indonesia. In 1999, about
+900 tonnes more. In 2010, another 2,000.
+
+Each time, it was an event. An event calls for a response. You clear the fish, help the farmers, and
+write a report. Then it happens again.
+
+Muhamad Bahri studied the reservoir with a tool called the iceberg. It says that the thing you notice is
+the small part above the water. There are three more levels below, and each one explains the one above it.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 340" role="img" aria-labelledby="ic-t ic-d">
+<title id="ic-t">The iceberg: events, patterns, structure, beliefs</title>
+<desc id="ic-d">Four bands get wider going down. Above the waterline, events: what happened? Below it, patterns: what has been happening over time? Then structure: what makes that happen? At the bottom, beliefs: what do people think that keeps it this way?</desc>
+<style>.ih{font-size:17px;font-weight:700;text-anchor:middle}.iq{font-size:14.5px;text-anchor:middle}</style>
+<path d="M190 8L248 78H132Z" fill="var(--fig-panel)" stroke="currentColor" stroke-width="1.5"/>
+<path d="M4 84H376" stroke="var(--ok-blue)" stroke-width="3"/>
+<path d="M128 92H252L276 164H104Z" fill="var(--ok-blue)" fill-opacity=".14" stroke="var(--fig-rule)"/>
+<path d="M102 172H278L304 244H76Z" fill="var(--ok-blue)" fill-opacity=".24" stroke="var(--fig-rule)"/>
+<path d="M74 252H306L332 332H48Z" fill="var(--ok-blue)" fill-opacity=".34" stroke="var(--fig-rule)"/>
+<text class="ih" x="190" y="56">Events</text><text class="iq" x="314" y="46">What happened?</text>
+<text class="ih" x="190" y="122">Patterns</text><text class="iq" x="190" y="146">Has it been building?</text>
+<text class="ih" x="190" y="204">Structure</text><text class="iq" x="190" y="226">What makes it happen?</text>
+<text class="ih" x="190" y="288">Beliefs and goals</text><text class="iq" x="190" y="312">What do people take for granted?</text>
+</svg>
+```
+
+The iceberg, with a question for each level. After Kristen Hassmiller Lich, HPM 797, and Maani and Cavana (2007).
+:::
+
+## Going down
+
+**Patterns.** Look at the same thing over years. Fish cages arrived on the reservoir in 1988 and kept
+increasing. The oxygen in the water fell the whole time, from 5.4 milligrams per liter in 1977 to 0.4 in
+2015. Now the deaths are no surprise. They sit at the end of a line.
+
+**Structure.** Ask what is connected to what. More cages mean more fish food in the water. The leftovers
+feed a plant called water hyacinth and use up oxygen. Less oxygen kills fish. More fish in good years
+bring more cages. That is a [loop](../system/04-draw-the-loop.qmd), and no one farmer is running it.
+
+**Beliefs and goals.** Ask what people take for granted. Bahri reports that local people knew little about
+what the reservoir could sustain. Each farmer could see that a new cage paid. Warnings about too many
+cages came, and were not heeded.
+
+## Stronger answers are lower down
+
+At the top, you react. One level down, you can plan ahead, because you know the deaths are coming. At the
+structure level you can change something, and the local government did limit new cages. At the bottom, you
+work on what people think the water is for.
+
+The lower you go, the more an answer changes, and the slower and harder it is to do. That is why
+organizations live at the top. Being good at responding feels like being good at the work.
+
+You need all four. Someone has to clear the fish.
+
+## Using it
+
+Take one event that has bothered your team. Write it at the top of a page. Below it, answer the three
+other questions, one line each. If the pattern line is blank, you need data or an older colleague. If the
+belief line is blank, you may be the one holding the belief.
+
+## Where it breaks
+
+The iceberg has no arrows. It tells you that structure matters and does not show you the structure. For
+that you need a [loop diagram](../system/04-draw-the-loop.qmd).
+
+"Mindset" can also become a polite way to blame people. Notice who gets described as having the wrong
+beliefs. The farmers had families to feed. Someone else gave out the permits.
+
+::: {.prompts}
+## To write or talk about
+
+- What did your team spend last week responding to? Is it the first time, and how would you check?
+- Name something everyone in your organization believes and nobody has said aloud. What does it make harder to see?
+- Pick one problem and say which level most of your money is aimed at. Who decided that?
+:::
+
+::: {.sources}
+## Sources
+
+- Bahri M (2020), Analysis of the water, energy, food and land nexus using the system archetypes: a case study in the Jatiluhur reservoir. *Science of the Total Environment* 716:137025, [doi 10.1016/j.scitotenv.2020.137025](https://doi.org/10.1016/j.scitotenv.2020.137025). He takes the four levels from Maani and Cavana (2007).
+- Kristen Hassmiller Lich, HPM 797 sessions 3 and 5, UNC Chapel Hill, 2024. Session 5 content was developed with Jill Kuhlberg.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 3: Draw the trend](../system/03-draw-the-trend.qmd). The pattern level, with a pencil.
+- [The system 4: Draw the loop](../system/04-draw-the-loop.qmd). The structure level, with arrows.
+- [The system 11: Where to push](../system/11-where-to-push.qmd). Why pushing lower down does more.
+- [The Jatiluhur reservoir](../cases/jatiluhur.qmd). The full story of the reservoir.
+:::

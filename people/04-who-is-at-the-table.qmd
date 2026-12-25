@@ -1,0 +1,100 @@
+---
+title: "Who is at the table"
+subtitle: "The people 4"
+description: >-
+  Six kinds of expertise belong around the table. The empty seats tell you more than the full ones.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Six groups to look for, and what each one knows.
+- Why living with a problem counts as expertise.
+- The question that matters more than who is in the room.
+:::
+
+## The room you already have
+
+You are planning a project on housing. Around the table are two people from your organization, one from
+the city, one from a university, and a funder. Everyone is thoughtful, and everyone cares.
+
+Now ask which of them has been evicted.
+
+Creative Reaction Lab made a tool for this moment, called the Table of Collaboration. It is a drawing of
+a table with six kinds of expertise around it. You write names in each place. Then you look at what you
+could not fill in.
+
+## Six kinds of expertise
+
+| Who | What they are expert in |
+|---|---|
+| Community members | Living with the issue, every day |
+| Creative sector | Solving problems with people, in the open |
+| Education sector | Teaching, learning and running a discussion |
+| Social and civic sectors | The topic, its history and its policy |
+| Media sector | Getting a message to people |
+| Business sector | Whether it can pay its way |
+
+The first row is the one that changes things. The tool calls community members "living experts". They
+know how a rule plays out on a Tuesday. A housing researcher knows the eviction rate. A tenant knows which
+clerk will let you file late.
+
+That is a form of knowledge, and it can be paid for like any other. If the consultant is paid and the
+tenant gets a sandwich, your table has already said who counts.
+
+## Questions for the filled-in table
+
+HBEH 748 has students look at their own table and ask a set of questions. These are the ones I would keep
+on a card.
+
+1. What does each group bring, and what is each one responsible for?
+2. Who benefits from this, in money or standing?
+3. Who can decide?
+4. Which places are empty, and why?
+
+The third question is the one to linger on. People can be at the table for a year and never change a
+decision. Being asked for your opinion and holding a vote are different seats.
+
+The fourth has a tempting answer, which is "we could not find anyone". Usually that means you looked in the
+places you already go.
+
+## Filling an empty place
+
+Do not start with a flyer. In [Minnesota](../cases/minnesota.qmd), a state health department found that personal
+invitations worked best, and that parents who already helped other parents were the ones who could make
+them. Find the person people already trust. Ask what it would take for others to come, and plan to pay for
+it. It may be child care, an evening meeting, a bus fare or an interpreter.
+
+Then ask early. If the plan is written, you are asking people to approve it, and they will notice.
+
+## Where it breaks
+
+One person cannot speak for a community. If your table has one tenant, you have one tenant's view, and you
+have put a great deal of weight on one person. Ask for two or three, and expect them to disagree.
+
+The table also shows sectors and not relationships. It will not tell you that the city and the university
+stopped speaking in 2019. For that, you need a [network map](../maps/06-network-map.qmd).
+
+::: {.prompts}
+## To write or talk about
+
+- Draw your current project's table from memory. Which place took you longest to fill, and what does that tell you?
+- Who at your table can say no and make it stick? Who has been there the longest without ever doing so?
+- Think of someone who came once and did not come back. What had you asked them to do?
+:::
+
+::: {.sources}
+## Sources
+
+- Creative Reaction Lab (2018), Table of Collaboration, from the [Equity-Centered Community Design Field Guide](https://openlab.citytech.cuny.edu/bassjrcomd3701spr2021ol75/files/2020/09/ECCDFIELDGUIDEFINAL-2018DOWNLOAD.pdf), as taught in HBEH 748.
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 2, UNC Chapel Hill, 2023, slides 24 to 26.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 7: Group model building](../together/07-group-model-building.qmd). An empty seat becomes a missing piece of the diagram.
+- [The organization 7: Strategy before the plan](../organization/07-strategy-before-the-plan.qmd). A stakeholder map sorts the people you thought of. This page is about the ones you did not.
+- [The maps 11: Check the map with people](../maps/11-check-the-map.qmd). Who has to agree before you trust a map.
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). What to do once people have said yes.
+:::

@@ -1,0 +1,159 @@
+---
+title: "The design methods table"
+subtitle: "The people 8"
+description: >-
+  Eighty-one design methods by phase, with what each is for and where it comes from.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Every method in one place, sorted by when you would use it.
+- Which ones come from my coursework and which I added from outside.
+- A short way to pick one.
+:::
+
+## How to pick one
+
+Start from what you are missing, and ignore the names. If you do not know what people need, look under
+inspiration. If you have too many notes, look under ideation. If you have an idea and no evidence, look
+under testing.
+
+Then pick one, and do it badly this week. A rough [journey map](../maps/01-journey-map.qmd) on the back of an agenda will
+teach you more than reading this page twice.
+
+## Explained in my coursework
+
+These 25 come from HBEH 748 in 2023, except the last two, which are from HPM 797 in 2024. C is a class and
+S is a session.
+
+| Method | Phase | Use it to | Source |
+|---|---|---|---|
+| Align your impact goals | Inspiration | Agree on the lasting change and the nearer outcome | C2, 21–22 |
+| Define your audience | Inspiration | Name who you design for and what surrounds them | C2, 23 |
+| [Table of Collaboration](../people/04-who-is-at-the-table.qmd) | Inspiration | See who is missing and who decides | C2, 24–26 |
+| [Frame your design challenge](../problem/05-write-the-problem-down.qmd) | Inspiration | Turn a problem into a question you can work on | C2, 29–32 |
+| [Problem statement check](../problem/05-write-the-problem-down.qmd) | Inspiration | Catch blame, symptoms and hidden solutions | C2, 33–39 |
+| Build a team, make a plan, recruit | Inspiration | Start with the right people and fair terms | C2, 41 |
+| [Listening session](../people/06-learning-from-people.qmd) | Inspiration | Follow a person's thinking with a scope and no script | C2, 14 |
+| [Immersion](../people/06-learning-from-people.qmd) | Inspiration | Observe, shadow and visit | C2, 46–49 |
+| [Peers observing peers](../people/06-learning-from-people.qmd) | Inspiration | Let people study their own community | C2, 50 |
+| [Secondary research](../people/06-learning-from-people.qmd) | Inspiration | Learn what has been tried | C2, 51 |
+| [Analogous inspiration](../people/06-learning-from-people.qmd) | Inspiration | Borrow from a situation that feels the same | C2, 52 |
+| [Create frameworks](../people/07-from-what-you-heard.qmd) | Ideation, narrowing | Sort what you learned into a simple picture | C7, 11–12 |
+| [Design principles](../people/07-from-what-you-heard.qmd) | Ideation, narrowing | Set short rules the solution must follow | C7, 13–17 |
+| Bundle ideas | Ideation, narrowing | Combine the best parts of several ideas | C7, 18 |
+| Explore your hunch | Ideation, narrowing | Find out what would prove an idea wrong | C7, 20 |
+| [Journey map](../maps/01-journey-map.qmd) | Ideation, opening | Follow one person's experience from start to end | C7, 32–36 |
+| [Storyboard](../trying/01-prototype-early.qmd) | Ideation, opening | Draw who uses the idea, where and how | C7, 37–38 |
+| [Role play](../trying/01-prototype-early.qmd) | Ideation, opening | Act out an experience before you build it | C7, 39–40 |
+| Ways to grow | Ideation, opening | Compare new and existing offerings and users | C7, 41 |
+| [Prototype](../trying/01-prototype-early.qmd) | Testing | Show a piece of the idea and get a reaction | C10, 6–11 |
+| [Concept snapshot](../trying/02-make-the-idea-testable.qmd) | Testing | Say who it is for, what they want and what you offer | C10, 18–19 |
+| [Surface assumptions](../trying/03-assumption-to-evidence.qmd) | Testing | List what must be true for the idea to work | C10, 24–25 |
+| [Assumptions to evidence](../trying/03-assumption-to-evidence.qmd) | Testing | Set the evidence and the target before the test | C10, 21–29 |
+| "If only we could" | Design sprint | List problems and pick one | S2, 31–32 |
+| User profile, user journey and pitch | Design sprint | Take one idea from person to pitch in a session | S2, 33–40 |
+
+## Named in class, explained from outside
+
+HBEH 748 names these 26 and I had no notes on how to do them. The descriptions come from IDEO.org. FG is
+the *Field Guide to Human-Centered Design* (2015), with its page. DK is the
+[Design Kit website](https://www.designkit.org/methods.html).
+
+| Method | Phase | Use it to | Source |
+|---|---|---|---|
+| Interview | Inspiration | Hear one person out, in their own space and words | FG 39 |
+| Group interview | Inspiration | Get a quick sense of how a community works | FG 42 |
+| Expert interview | Inspiration | Learn the history and the technical limits fast | FG 43 |
+| Extremes and mainstreams | Inspiration | Talk to people at the edges as well as the middle | FG 49 |
+| Conversation starters | Inspiration | Show a rough idea to get a reaction | FG 45 |
+| Photojournal | Inspiration | See a life through pictures the person took | DK |
+| Body language | Inspiration | Notice what is said without words | DK |
+| Five Whys | Inspiration | Get beneath the first answer | DK |
+| Card sort | Inspiration | Have people rank what matters to them | FG 57 |
+| Draw it, or collage | Inspiration | Reach things people find hard to say | FG 61, 65 |
+| Guided tour | Inspiration | See habits in the place they happen | FG 64 |
+| Resource flow | Inspiration | List what comes into a household and where it goes | FG 67 |
+| Download your learnings | Ideation | Move what each person heard onto one wall | FG 77 |
+| Share inspiring stories | Ideation | Keep the people in view while you sort the notes | FG 78 |
+| Top five | Ideation | See what each teammate thinks matters most | FG 79 |
+| Find themes | Ideation | Group the notes until patterns show | FG 80 |
+| Create insight statements | Ideation | Turn a theme into a sentence you can design from | FG 81 |
+| How might we | Ideation | Turn an insight into an open question | FG 85 |
+| Brainstorm rules | Ideation | Hold judgment until the ideas are out | FG 95 |
+| Get visual | Ideation | Draw or build an idea so others can see it | FG 101 |
+| Mash-ups | Ideation | Borrow a quality from something unrelated | FG 104 |
+| Co-creation session | Ideation | Design with community members as equals | FG 109 |
+| Gut check | Ideation | Drop the ideas that cannot survive your limits | FG 110 |
+| Rapid prototyping | Testing | Build rough, show it, build again | FG 119 |
+| Get feedback | Testing | Ask the people you serve what is wrong with it | FG 126 |
+| Integrate feedback and iterate | Testing | Change the next version because of what you heard | FG 127 |
+
+## Added from outside
+
+These 30 come from the same two sources. My notes name the first two without explaining them, and my
+nonprofit course taught logic models. The rest are new here.
+
+| Method | Phase | Use it to | Source |
+|---|---|---|---|
+| Determine what to prototype | Testing | Pick the question the prototype has to answer | FG 111 |
+| Brainstorm | Ideation | Produce many ideas before choosing | FG 94 |
+| Create a concept | Ideation | Turn a bundle of ideas into one thing you can test | FG 108 |
+| Business model canvas | Ideation | Put partners, costs and income on one page | FG 123 |
+| Headlines from the future | Ideation | Write the good outcome first, then ask what led there | DK |
+| Collaborative synthesis | Ideation | Make sense of the data with stakeholders | DK |
+| Power mapping | Inspiration | See who holds power and how it could be shared | DK |
+| Agree on how people will take part | Inspiration | Decide how participants are involved before you start | DK |
+| Prepare co-designers to interview | Inspiration | Let community members interview their peers | DK |
+| Group chat workshop | Inspiration | Run a low-cost session by phone | DK |
+| Explore your theory of change | Ideation | Say how you think change will happen, and check it | DK |
+| [Create a logic model](../organization/06-what-changed.qmd) | Ideation | Link the solution to change over time | DK |
+| Participatory prototyping | Testing | Test with community members as partners | DK |
+| Live prototyping | Implementation | Run it for real for a few weeks | FG 135 |
+| Pilot | Implementation | Run the full version for months, with real staff | FG 146 |
+| Roadmap | Implementation | Put owners and dates on one calendar | FG 136 |
+| Resource assessment | Implementation | List what you have and what you lack | FG 137 |
+| Capabilities quicksheet | Implementation | Judge what it will take to deliver | DK |
+| Build partnerships | Implementation | Name the partners you need and who can reach them | FG 140 |
+| Staff your project | Implementation | Match people to the work that is left | FG 144 |
+| Funding strategy | Implementation | Find the money to launch | FG 145 |
+| Sustainable revenue | Implementation | Find the money to continue | FG 152 |
+| Create a pitch | Implementation | Say the idea in a minute, for each audience | FG 149 |
+| Define success | Implementation | Set milestones for different points in time | FG 147 |
+| Define your indicators | Implementation | Choose the data that will show a result | DK |
+| Monitor and evaluate | Implementation | Measure, with stories beside the numbers | FG 153 |
+| Keep iterating | Implementation | Go on improving after launch | FG 148 |
+| Keep getting feedback | Implementation | Go on asking after launch | FG 157 |
+| Explore scalability | Implementation | Ask whether it should grow, and how | DK |
+| Optimize and adapt for scale | Implementation | Keep the principles while the setting changes | DK |
+
+## Where it breaks
+
+A long list makes methods look like the work. They are ways of paying attention. If two of them tell you
+the same thing, stop and act on it.
+
+::: {.prompts}
+## To write or talk about
+
+- Which phase does your organization always run short of time for? Which one method from that phase could fit inside a meeting you already have?
+- Find a method here you have used without knowing its name. What did it show you?
+- Which method would make your team most uncomfortable? What are they protecting?
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 classes 2, 4, 7 and 10, UNC Chapel Hill, 2023.
+- Kristen Hassmiller Lich and Isabella Guynn, HPM 797 session 2, UNC Chapel Hill, 2024.
+- IDEO.org (2015), *The Field Guide to Human-Centered Design*, licensed CC BY-NC-ND 3.0. The descriptions here are in my words.
+- IDEO.org, [Design Kit methods](https://www.designkit.org/methods.html).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 12: The systems methods table](../system/12-systems-methods.qmd). The matching table for systems thinking.
+- [The people 2: Two maps of the process](../people/02-two-maps-of-the-process.qmd). What the phases in the second column mean.
+- [The maps 7: Which map, when](../maps/07-which-map-when.qmd). The same kind of choice, for maps.
+:::

@@ -1,0 +1,118 @@
+---
+title: "Food access in Cleveland"
+subtitle: "The case atlas"
+description: >-
+  Researchers asked about food. People talked about safety, prison and money.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How a question about groceries turned into a loop about crime.
+- Why the people who live with a problem draw the edge in a different place.
+- What an archetype adds to 22 long interviews.
+:::
+
+::: {.card-section}
+## The situation
+
+In several Cleveland neighborhoods, fresh food is hard to get. Banks marked these areas as bad risks in the 1930s,
+and people there could not borrow to buy homes. The practice was outlawed over 50 years ago. The neighborhoods are
+still mostly African American and poorer than the rest of the city.
+
+The usual answer to a place without fresh food is to put a store there. People described a big new store, and how hard
+it was to keep stores open.
+:::
+
+::: {.card-section}
+## Who was in the room
+
+Elizabeth Benninger and her colleagues interviewed 22 people for about two hours each, from February to June of
+2019. Ten were residents. Five ran or supplied food stores. Seven were what the study calls regulators, meaning
+people with a say over money, policy or what gets talked about.
+
+A team of community members worked with the researchers on the diagrams.
+:::
+
+::: {.card-section}
+## The tool
+
+The team coded the interviews, then compared what they heard with [the archetypes](../system/06-fixes-that-fail.qmd). Four seemed to fit.
+They chose one to show in full, fixes that fail, because the community team found it clear.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 210" role="img" aria-labelledby="cl-t cl-d">
+<title id="cl-t">The pattern in three parts</title>
+<desc id="cl-d">Crime leads to incarceration, which is meant to reduce crime. Over time incarceration leads to poverty, and poverty leads to more crime.</desc>
+<defs><marker id="clb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-blue)"/></marker><marker id="clv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<g fill="var(--fig-panel)" stroke="currentColor" stroke-width="1.4"><rect x="4" y="50" width="104" height="48" rx="6"/><rect x="250" y="50" width="126" height="48" rx="6"/><rect x="134" y="156" width="112" height="48" rx="6"/></g>
+<g style="font-size:15.5px;font-weight:700" text-anchor="middle"><text x="56" y="80">Crime</text><text x="313" y="80">Incarceration</text><text x="190" y="186">Poverty</text></g>
+<g fill="none" stroke-width="2.5"><path d="M84 46C130 14 230 14 276 46" stroke="var(--ok-blue)" marker-end="url(#clb)"/><path d="M247 80H112" stroke="var(--ok-blue)" marker-end="url(#clb)"/><path d="M313 101C313 150 290 178 250 180" stroke="var(--ok-vermil)" marker-end="url(#clv)"/><path d="M131 180C84 178 56 150 56 102" stroke="var(--ok-vermil)" marker-end="url(#clv)"/></g>
+<path d="M300 140L318 150M296 148L314 158" stroke="var(--ok-vermil)" stroke-width="2.4"/>
+<g style="font-size:14px" text-anchor="middle"><text x="180" y="98">meant to reduce it</text><text x="344" y="176">years</text></g>
+</svg>
+```
+
+Drawn for this site from the pattern described in the study. The fast loop is blue and the slow one is orange.
+:::
+:::
+
+::: {.card-section .card-results}
+## What it showed
+
+People said it was not safe to walk to a store, wait for a bus, or work in a garden. A restaurant owner described
+customers who stopped coming. One resident asked why anyone would eat well to live longer when they might not
+live through the night.
+
+The answer the city kept using was prison. It takes away someone who earns. It leaves a family with less, and a
+record that follows a person into every job interview. In a room of 25 children, one resident said, 19 raised a hand
+when asked if a parent was locked up.
+
+So poverty deepened, and with it the conditions for crime. And there was still no store.
+:::
+
+::: {.card-section .card-results}
+## What changed
+
+The study does not report a change in the neighborhoods. It reports what people think would work: wealth that stays,
+through homes and businesses. Good jobs that hire people with records. Buses that go where people need to go. Block
+clubs. Registering voters.
+
+None of these is a food program. That is the finding.
+:::
+
+::: {.card-section .card-limits}
+## What it cannot tell you
+
+It is 22 people in one city. The authors say it may not fit other places, and that an archetype is a simplified
+picture that leaves things out.
+
+It shows how people explain what they live with. It does not measure how much incarceration adds to poverty there,
+though the authors point to other research that finds a link.
+
+One archetype tells one story. The same interviews also held signs of three others.
+:::
+
+::: {.prompts}
+## To write or talk about
+
+- Ask three people you serve about your issue, and let them change the subject. Where did they take it?
+- What has been opened in your community, with a ribbon, that later closed? What was the reason given?
+- What would you work on if you were not allowed to work on your own topic?
+:::
+
+::: {.sources}
+## Sources
+
+- Benninger E, Donley G, Schmidt-Sane M, and others (2021), Fixes that fail: a system archetype for examining racialized structures within the food system. *American Journal of Community Psychology*, [doi 10.1002/ajcp.12534](https://doi.org/10.1002/ajcp.12534).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 6: Fixes that fail](../system/06-fixes-that-fail.qmd). The pattern, explained with this case.
+- [The system 1: What a system is](../system/01-what-a-system-is.qmd). Where to draw the edge.
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). Listening past your own topic.
+- [The organization 15: Advocacy and lobbying](../organization/15-advocacy-and-lobbying.qmd). Working on rules and not only on services.
+:::

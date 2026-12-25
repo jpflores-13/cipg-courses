@@ -1,0 +1,147 @@
+---
+title: "Fixes that fail"
+subtitle: "The system 6"
+description: The fix works, then its side effect brings the problem back. How to see the pattern, and where to step in.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- One of the most common stories in systems thinking, drawn as two loops.
+- Why the side effect is so easy to miss.
+- Six places to step in, including what to do when you have to use the quick fix.
+- What this kind of diagram can suggest and what it cannot prove.
+:::
+
+## The answer that keeps getting used
+
+A research team in Cleveland, Ohio asked 22 people about getting fresh food in neighborhoods shaped by
+redlining. Ten were residents, five sold food, and seven held some power over policy or resources.
+
+They kept talking about safety. They also kept talking about the usual response to crime. "The only
+thing they use over and over again is incarceration," said one of the people with power over policy.
+
+Locking someone up is meant to make the neighborhood safer. The people interviewed described what came
+next. A parent is gone. A paycheck stops. A record turns employers away for years afterward. Families
+get poorer, and the people interviewed tied that poverty to more crime. Then the same answer gets used
+again.
+
+Elizabeth Benninger and her colleagues matched these interviews to a known pattern called fixes that
+fail.
+
+## Two loops at two speeds
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="14 0 326 430" role="img" aria-labelledby="ff-t ff-d">
+<title id="ff-t">Fixes that fail, drawn as two loops</title>
+<desc id="ff-d">Three boxes: the problem at the top, the fix in the middle right, and the side effect at the bottom. More of the problem leads to more of the fix, and more of the fix leads to less of the problem. That is the fast balancing loop. The fix also leads, after a delay, to more of the side effect, which leads to more of the problem. That is the slow reinforcing loop.</desc>
+<defs>
+<marker id="ffb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ok-blue)"/></marker>
+<marker id="ffv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker>
+</defs>
+<style>.fb{fill:var(--fig-panel);stroke:currentColor;stroke-width:1.5}.fk{font-weight:700;font-size:17px;text-anchor:middle}.fs{font-size:15px;text-anchor:middle}.fg{font-size:20px;font-weight:700;text-anchor:middle}</style>
+<rect class="fb" x="140" y="14" width="160" height="58" rx="6"/><text class="fk" x="220" y="38">The problem</text><text class="fs" x="220" y="58">crime</text>
+<rect class="fb" x="140" y="184" width="160" height="58" rx="6"/><text class="fk" x="220" y="208">The fix</text><text class="fs" x="220" y="228">incarceration</text>
+<rect class="fb" x="140" y="354" width="160" height="58" rx="6"/><text class="fk" x="220" y="378">The side effect</text><text class="fs" x="220" y="398">poverty</text>
+<g fill="none" stroke-width="2.5">
+<path d="M262 74C300 105 300 150 264 181" stroke="var(--ok-blue)" marker-end="url(#ffb)"/>
+<path d="M178 182C140 150 140 105 176 75" stroke="var(--ok-blue)" marker-end="url(#ffb)"/>
+<path d="M220 244V351" stroke="var(--ok-vermil)" marker-end="url(#ffv)"/>
+<path d="M138 383C20 370 20 60 137 43" stroke="var(--ok-vermil)" marker-end="url(#ffv)"/>
+<path d="M206 290H234M206 299H234" stroke="currentColor"/>
+</g>
+<text class="fg" x="312" y="134" fill="var(--ok-blue)">+</text><text class="fg" x="132" y="134" fill="var(--ok-blue)">&#8722;</text>
+<text class="fg" x="240" y="342">+</text><text class="fg" x="34" y="218">+</text>
+<text class="fs" x="220" y="124" style="font-weight:700">Balancing</text><text class="fs" x="220" y="142">fast</text>
+<text class="fs" x="140" y="288" style="font-weight:700">Reinforcing</text><text class="fs" x="140" y="307">slow</text>
+<text class="fs" x="244" y="300" style="text-anchor:start">delay</text>
+</svg>
+```
+
+Fixes that fail, with the Cleveland example. A plus means the two things move in the same direction. A
+minus means they move in opposite directions. Redrawn from the pattern in Benninger and others (2021).
+:::
+
+Start with the blue loop. The problem grows, so you apply the fix, and the problem shrinks. This is a
+balancing loop, and it works quickly enough that you can see it work.
+
+Now follow the orange one. The same fix also produces a side effect, and the side effect feeds the
+problem. This is a reinforcing loop. It runs slower, which is what the two short lines marked "delay"
+mean.
+
+The gap in time is what hides it. The fix gets the credit in the first month. By the time the side
+effect arrives, it looks like fresh bad luck.
+
+On a graph over time, the problem drops after each fix and then climbs again, a little higher each
+round. If your trend has that saw-toothed rise, look for this pattern.
+
+## The same shape on a building site
+
+Amir Mohammadi, Mehdi Tavakolan and Yahya Khosravi found it in construction. A project falls behind, so
+the designers are pushed to finish faster. The drawings get done and the delay shrinks. Rushed drawings
+also carry more errors. Errors mean work has to be redone, which brings the delay back, and they expose
+workers to hazards along the way.
+
+Each step makes sense to the person taking it.
+
+## What keeps it going
+
+A training module from isee systems, which calls this pattern "fixes that backfire", lists the beliefs
+that hold it in place. You may know some of them. The problem is simple. We will deal with any fallout
+later. I am paid to make problems go away. It worked last time, so we did not do enough of it.
+
+That last one matters most. It turns the return of the problem into a reason to repeat the fix.
+
+## Six places to step in
+
+The same module offers these, which I have reworded.
+
+1. Say what the fix is for. Relief this month and a lasting change are different goals.
+2. Ask what could go wrong later, and ask people who are far from the decision.
+3. Look for the cause underneath the symptom, and work on that if you can.
+4. If you have to treat the symptom, look for a different fix with a milder side effect.
+5. If you have to use this fix, use as little of it as you can.
+6. Measure the side effect as well as the result.
+
+Quick fixes are not always wrong. Benninger's team says some are essential. What matters is naming it as
+relief and committing to the deeper problem at the same time. In Cleveland, the people interviewed named
+steady work, home ownership and stronger block clubs.
+
+## Where it breaks
+
+The authors are careful about what this diagram is. They say an archetype shows a general behavior and
+cannot identify every important piece of a system. It is simpler than a full causal map.
+
+The Cleveland loop was built from interviews, and the authors cite other research that supports its
+links. They had not yet tested what happens to food access when the fix is removed. They also say the
+residents most affected should have had a larger part in the process. Treat a loop like this as a
+strong question to take back to people.
+
+::: {.prompts}
+## To write or talk about
+
+- Name a fix your organization has applied three times. What did each round cost the people it was
+  meant to help?
+- For that same fix, what would you have to count to see the side effect? Who would notice it before you
+  did?
+- Think of a problem you needed gone before someone above you heard about it. What did you do, and what
+  came back later?
+:::
+
+::: {.sources}
+## Sources
+
+- Benninger E, Donley G, Schmidt-Sane M, and others (2021), Fixes that fail: a system archetype for examining racialized structures within the food system. *American Journal of Community Psychology*, [doi 10.1002/ajcp.12534](https://doi.org/10.1002/ajcp.12534). The authors credit Peter Senge with introducing system archetypes, building on Jay Forrester and others.
+- Mohammadi A, Tavakolan M, Khosravi Y (2018), Developing safety archetypes of construction industry at project level using system dynamics. *Journal of Safety Research* 67, 17–26, [doi 10.1016/j.jsr.2018.09.010](https://doi.org/10.1016/j.jsr.2018.09.010).
+- isee systems, *Applying Systems Thinking and Common Archetypes to Organizational Issues*, module 6, "Fixes That Backfire".
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). The Cleveland study again, one step earlier, when the problem was still called a missing store.
+- [The system 4: Draw the loop](../system/04-draw-the-loop.qmd). How to draw one of these from nothing.
+- [The system 7: Shifting the burden](../system/07-shifting-the-burden.qmd). A close cousin, in which the quick fix also weakens your ability to make the real one.
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). A loop you may be inside right now.
+:::

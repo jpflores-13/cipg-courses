@@ -1,0 +1,100 @@
+---
+title: "Food marketing and teenagers in England"
+subtitle: "The case atlas"
+description: >-
+  Eleven teenagers mapped how food companies shape what they eat. Then they showed it to the people who make policy.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to build a system map online, in short sessions.
+- Three separate checks on one map.
+- What was gained by giving the young people the first draft.
+:::
+
+::: {.card-section}
+## The situation
+
+Adults talk a lot about what teenagers eat. Yanaina Chavez-Ugalde and her colleagues in Bristol wanted to know how
+companies influence it, as teenagers see it. They planned to do it in a room with a wall. Then came the pandemic.
+:::
+
+::: {.card-section}
+## Who was in the room
+
+Eleven people aged 16 to 18 from the southwest of England. The team had written to 13 youth groups, three replied,
+and ten of the eleven came from one of them. Each received a £30 voucher.
+
+Later, six policy and public health staff joined for an hour.
+:::
+
+::: {.card-section}
+## The tool
+
+[Group model building](../together/07-group-model-building.qmd), cut into short sessions on a screen.
+
+1. Alone, half an hour. Learn what a system map is. Say what companies do that affects what you buy. Draw a first
+   map.
+2. The researcher joins the eleven maps into one.
+3. Together, an hour and a half. Correct it, add to it, and tell its loops as stories.
+4. Alone again, half an hour. Is this what you meant? What would you change in the world?
+5. The policy staff see it.
+
+They practiced twice with volunteers first.
+:::
+
+::: {.card-section .card-results}
+## What it showed
+
+The finished map has 37 parts, 70 links and seven loops, in six themes.
+
+The young people explained a loop as the chicken and the egg. Some said that after the first session they caught
+themselves noticing advertising on their phones and in shops.
+:::
+
+::: {.card-section .card-results}
+## What changed
+
+The order did something. The people with power saw the map second. They could add to it, and they did. They did not
+remove or change a single link the teenagers had made.
+
+The policy staff said it would help them explain how complicated the issue is. They also asked for more time. An hour
+was not enough.
+:::
+
+::: {.card-section .card-limits}
+## What it cannot tell you
+
+The paper is about the method. The findings on food are published separately, and I have not read them, so this page
+does not describe the map's content.
+
+Ten of eleven came from one advisory group. These are young people who already take part in things. The authors say
+they had trouble reaching others, and that working online leaves out anyone without a good connection or a private
+room.
+
+And everyone enjoyed it, which is nice to know and proves little.
+:::
+
+::: {.prompts}
+## To write or talk about
+
+- Who usually gets the first draft in your work, and who gets to comment on it? What would happen if you swapped them?
+- Whom did your last consultation reach? Were they people who already come to things?
+- What did you pay the last young person who gave you advice?
+:::
+
+::: {.sources}
+## Sources
+
+- Chavez-Ugalde Y, Toumpakari Z, White M, De Vocht F, Jago R (2022), Using group model building to frame the commercial determinants of dietary behaviour in adolescence: proposed methods for online system mapping workshops. *BMC Medical Research Methodology* 22:84, [doi 10.1186/s12874-022-01576-y](https://doi.org/10.1186/s12874-022-01576-y). Open access, CC BY 4.0.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 7: Group model building](../together/07-group-model-building.qmd). More from this team on working online.
+- [The maps 11: Check the map with people](../maps/11-check-the-map.qmd). Why three checks beat one.
+- [The people 4: Who is at the table](../people/04-who-is-at-the-table.qmd). Who gets a seat, and when.
+- [The people 3: Whose design](../people/03-whose-design.qmd). Designing with people and not for them.
+:::

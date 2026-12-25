@@ -1,0 +1,105 @@
+---
+title: "Support or strengthen"
+subtitle: "Trying things 4"
+description: >-
+  One adds to what the system has. The other changes how it works. You need to know which one you are doing.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- A clear difference between support and strengthening.
+- Four questions to ask about any project.
+- Why honest labels protect you.
+:::
+
+## Mosquito nets
+
+A donor pays for mosquito nets. Fewer children get malaria. When the money ends, so do the nets.
+
+Nobody should regret the nets. But if the report calls it "strengthening the health system", something has gone
+wrong. The system is as it was.
+
+Grace Chee and colleagues made the distinction in 2013, and HPM 797 teaches it.
+
+**Support** improves services by adding to them. More supplies, more staff, more hours. It works while it is
+there.
+
+**Strengthening** changes how the system performs. It works on policies, on how organizations are set up, and on
+the relationships between them, so that people behave differently and use what they have better.
+
+Both are good and both are needed. A hungry person needs a meal tonight.
+
+## Four questions
+
+Chee's group offers criteria for telling them apart. As questions:
+
+1. Does it help beyond the single problem it was funded for?
+2. Does it work on a rule, an organization or a relationship that has been in the way?
+3. Will the change outlast the project?
+4. Does it fit this place, with local institutions in clear roles?
+
+Mostly yes, and you are strengthening. Mostly no, and you are supporting.
+
+| Support | Strengthening |
+|---|---|
+| Pay for two extra intake workers | Get four agencies to accept one intake form |
+| Run a summer meals site | Change the rule so that meals can go home |
+| Send a grant writer | Train someone who will stay |
+| Give a shelter blankets | Agree on who calls whom at 9 p.m. |
+
+The table is mine.
+
+## Why the label matters
+
+Chee and colleagues worried about what happens when support is sold as strengthening. Nothing improves in the
+system, because nothing was going to. Then people decide that strengthening does not work, and the money goes
+elsewhere.
+
+You can feel this in a smaller way. You promise a funder lasting change and deliver a very good year. In the
+third year, you are explaining why it did not last.
+
+So say it straight. "This grant buys services for 200 families for two years. It will not change why they need
+them. Here is a second, smaller piece of work that might."
+
+## Move some of it across
+
+Most organizations are nearly all support, and most of their money can be used only for that. Try to move a
+little. When you add staff, add a condition that partners agree on the handoff. When you run a program, keep
+notes on the rule that gets in the way each week. After a year, you will have the best evidence in the county.
+
+This is [shifting the burden](../system/07-shifting-the-burden.qmd) seen from the helpful side. Use the quick relief to build the thing that
+makes it less necessary.
+
+## Where it breaks
+
+Strengthening has more prestige, and that can be unfair. Try telling a family in a shelter that you no longer
+fund beds, because beds are not systemic.
+
+The criteria were written for health systems in lower-income countries, with donors in mind. They carry over well.
+The fourth one, about local institutions having clear roles, is worth keeping in any setting where an outsider
+has the money.
+
+::: {.prompts}
+## To write or talk about
+
+- Take your largest grant. Which of the four questions gets a no?
+- What rule or relationship gets in the way of your work every week? Who else knows?
+- Where have you called something systemic that was really more of the same?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 4, UNC Chapel Hill, 2024, slides 28 to 33.
+- Chee G, Pielemeier N, Lion A, Connor C (2013), Why differentiating between health system support and health system strengthening is needed. *International Journal of Health Planning and Management* 28(1), 85–94, [doi 10.1002/hpm.2122](https://doi.org/10.1002/hpm.2122).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 7: Shifting the burden](../system/07-shifting-the-burden.qmd). How relief crowds out the deeper answer.
+- [The system 11: Where to push](../system/11-where-to-push.qmd). How deep each change goes.
+- [The organization 15: Advocacy and lobbying](../organization/15-advocacy-and-lobbying.qmd). Working on the rule itself.
+- [The Five Rs 4: Use it to watch for change](../five-rs/04-watch-for-change.qmd). How to see whether the system changed.
+:::

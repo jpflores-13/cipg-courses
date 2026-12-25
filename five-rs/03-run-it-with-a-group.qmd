@@ -1,0 +1,97 @@
+---
+title: "Run it with a group"
+subtitle: "The Five Rs 3"
+description: >-
+  How to do the Five Rs with a room full of people, and end with something they own.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Two ways to run it, one on paper and one on a wall.
+- What people say it gives them.
+- What to watch for as the facilitator.
+:::
+
+## Before the meeting, or in it
+
+HPM 797 describes two ways to do this, and you can combine them.
+
+**Individual first.** Everyone answers the five questions alone, in a short survey. Someone puts the answers
+together in one document, and the group works from that. This is what a North Carolina group did for young
+people moving into adulthood. [That case](../cases/north-carolina.qmd) has the whole sequence.
+
+**On the wall.** Everyone writes on sticky notes and builds the picture together. USAID suggests a layout.
+Results go on the right. Resources go on the left. The people and their roles go in the middle. Relationships
+can be shown by how close the notes are, or with string.
+
+Use the first when some people will not speak freely in front of others, or when time together is short. Use the
+second when people have never seen each other's work.
+
+## A plan for two hours
+
+This timing is mine. The steps come from the sources.
+
+| Minutes | What happens |
+|---|---|
+| 0 to 15 | Say the result out loud. Let people change the wording |
+| 15 to 35 | Everyone writes alone, one idea to a note |
+| 35 to 65 | Build the wall: results, resources, roles, then links |
+| 65 to 80 | Add the rules around the edge, written and unwritten |
+| 80 to 95 | Mark the gaps. Which role is empty? Which link is missing? |
+| 95 to 120 | Who will find out what, and by when |
+
+Keep the writing time silent. It gives quieter people the same number of notes as everyone else.
+
+## What people say afterward
+
+In a program run from late 2020 to spring 2021, six teams from three states used the Five Rs on violence
+prevention. Kristen Hassmiller Lich and Rebecca Naumann were among those who led it. The feedback fell into
+a few kinds.
+
+People saw more of the system. One said it showed who was missing from the table. People found they had more
+to work with than they thought. And people liked having a structure that helped the group agree.
+
+One participant's advice is worth writing on the wall. Teams need to "build a network, not shoulder the 'fix'."
+
+## Your job at the front
+
+Watch for the result drifting. Someone will start solving a different problem in the second half hour. Point at
+the sentence on the wall.
+
+Watch for organizations being listed as roles. "The health department" is not a role. "Pays for screening" is.
+Ask what they do.
+
+Watch for polite gaps. If nobody has written down a strained relationship, ask for one on an unsigned note.
+
+And watch who is holding the pens.
+
+## Where it breaks
+
+A full wall feels like progress, and it is a photograph of what these people know today. It will be missing
+whoever was not invited. Before you leave, name three people who should see the wall and tell you what is wrong
+with it.
+
+::: {.prompts}
+## To write or talk about
+
+- Who in your last planning meeting said almost nothing? How would you find out what they would have written?
+- Think of a workshop that produced a wall of notes. Where are the notes now, and what changed because of them?
+- Which strained relationship does everyone in your system know about and avoid naming? What would make it safe to write down?
+:::
+
+::: {.sources}
+## Sources
+
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, box 2, p. 11.
+- Kristen Hassmiller Lich, HPM 797 sessions 11 and 12, UNC Chapel Hill, 2024. Session 12 includes slides from the ASPIRE Project, a 2021 webinar supported by the CDC's National Center for Injury Prevention and Control.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Young adults in transition, North Carolina](../cases/north-carolina.qmd). A group that did it both ways.
+- [Working together 7: Group model building](../together/07-group-model-building.qmd). Building a loop diagram with a room full of people.
+- [Working together 4: Ground rules](../together/04-ground-rules.qmd). Agreeing how to treat each other first.
+- [The maps 11: Check the map with people](../maps/11-check-the-map.qmd). Showing it to the people who were not there.
+:::

@@ -1,0 +1,104 @@
+---
+title: "Goal and action alignment"
+subtitle: "Working together 6"
+description: >-
+  Start from what keeps your partner up at night, and find where your work already touches it.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Three questions to ask a partner before you propose anything.
+- How to draw the links between their goals and yours.
+- What a mental health group and a school alliance turned out to share.
+:::
+
+## Stop pitching
+
+You want the school district to care about loneliness. You have a one-page summary with the evidence. The
+superintendent is kind about it. She has a teacher shortage, a flu wave, and a bus contract that ends in June.
+
+You were asking her to add your goal to her list. Goal and action alignment goes in the other direction. You
+begin with her list.
+
+It comes from the ASPIRE Project, which worked with teams in three states on preventing violence. They were
+using shared risk and protective factors. These are conditions, like strong social ties or stable housing, that
+affect many problems at once. The trouble was that few partners could see why those conditions were any of their
+business.
+
+## Three questions
+
+Meet each partner alone and ask
+
+1. What are the three things your organization most needs to get done?
+2. What keeps you up at night?
+3. Do you have a story of how this condition affects your work, or how your work affects it?
+
+The first two come before you say what you want. The third can wait for a second visit.
+
+## Draw the links
+
+Put the shared conditions in the middle. Put each partner's goals and worries around the edge. Draw an arrow
+wherever one touches the other. Keep to the three strongest in each direction.
+
+In the project's example, a mental health organization and an education alliance each made one. Then the two
+were laid on top of each other.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 384 290" role="img" aria-labelledby="ga-t ga-d">
+<title id="ga-t">Two partners joined by shared conditions</title>
+<desc id="ga-d">In the center are three conditions: mental health services, social ties, and jobs and housing. On the left, a mental health group's goals and worries: tired staff, reaching parents. On the right, a school alliance's: finding teachers, internet access at home. Arrows run from the conditions to both sides.</desc>
+<style>.gc{fill:var(--ok-blue);fill-opacity:.2;stroke:var(--ok-blue)}.gg{fill:var(--fig-panel);stroke:var(--fig-rule)}.gt{font-size:14px;text-anchor:middle}</style>
+<rect class="gc" x="142" y="42" width="100" height="52" rx="6"/><rect class="gc" x="142" y="126" width="100" height="52" rx="6"/><rect class="gc" x="142" y="210" width="100" height="52" rx="6"/>
+<rect class="gg" x="4" y="70" width="96" height="52" rx="6"/><rect class="gg" x="4" y="182" width="96" height="52" rx="6"/><rect class="gg" x="284" y="70" width="96" height="52" rx="6"/><rect class="gg" x="284" y="182" width="96" height="52" rx="6"/>
+<g stroke="currentColor" stroke-width="1.8"><path d="M142 68L100 90M142 146L100 104M142 156L100 202M242 146L284 100M242 230L284 212M242 224L284 112"/></g>
+<g class="gt"><text x="192" y="64">mental health</text><text x="192" y="82">services</text><text x="192" y="157">social ties</text><text x="192" y="232">jobs and</text><text x="192" y="250">housing</text><text x="52" y="92">worn-out</text><text x="52" y="110">staff</text><text x="52" y="204">reaching</text><text x="52" y="222">parents</text><text x="332" y="92">finding</text><text x="332" y="110">teachers</text><text x="332" y="204">internet</text><text x="332" y="222">at home</text></g>
+<g class="gt" style="font-weight:700"><text x="52" y="24">Mental health</text><text x="332" y="24">Schools</text><text x="192" y="24">Shared</text></g>
+</svg>
+```
+
+Neither side's worry is the other's. They meet in the middle. Simplified and redrawn from the ASPIRE Project, in HPM 797, session 12.
+:::
+
+You are looking for two things. One is a worry you can help with, which gives you a reason to call. The other is
+an action that would help both of you, even if you would each describe it in your own way.
+
+## What people learned
+
+Teams who tried it said that people face the same issues more than they think. They also said partners do not
+use the same words. One team wrote that you cannot assume a partner defines the problem as you do, and that you
+have to start from where they are.
+
+One suicide prevention group in Columbia County had been relying on about ten usual partners and loose
+agreement. Afterward it brought in local elected officials.
+
+## Where it breaks
+
+It takes interviews, and interviews take weeks. The Columbia County group said it had limited room for this kind
+of thinking on top of everything else. Two good conversations are better than ten rushed ones.
+
+It can also slide into selling. If you ask what keeps someone up at night and then produce your brochure, you
+will not be asked back.
+
+::: {.prompts}
+## To write or talk about
+
+- What are your biggest partner's three most important goals this year? Are you sure, or is that a guess?
+- What keeps you up at night that a partner could help with? Have you ever told them?
+- Which word in your field means something else to the people you most need?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 12, UNC Chapel Hill, 2024, slides 37 to 45, 60 to 66 and 70. The slides are from a May 2021 ASPIRE Project webinar on systems thinking for suicide prevention, given with Rebecca Naumann, supported by the CDC's National Center for Injury Prevention and Control.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 5: Balance of petals](../together/05-balance-of-petals.qmd). A quicker version you can do at your desk.
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). How to ask and then be quiet.
+- [Working together 2: Collective impact](../together/02-collective-impact.qmd). What a common agenda needs underneath it.
+:::

@@ -1,0 +1,114 @@
+---
+title: "Agree, contract, partner or merge"
+subtitle: "Working together 8"
+description: >-
+  From a phone call to a merger, each step gives you more and takes more.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Four broad ways to be tied to another organization.
+- What pushes organizations together.
+- What to settle before you sign.
+:::
+
+## "We should partner"
+
+It can mean that you will mention each other in a newsletter. It can mean that one of you will stop existing. The
+word covers both, and people often find out which one they agreed to after the fact.
+
+PUBA 756 collects several definitions, and they line up along a scale. Each step takes more commitment than the
+one before.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 290" role="img" aria-labelledby="dg-t dg-d">
+<title id="dg-t">Four degrees of working together</title>
+<desc id="dg-d">Four steps going up from left to right: cooperate, contract or agree, partner, merge. Below them, an arrow reads more tied, less freedom.</desc>
+<defs><marker id="dgm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g fill="var(--ok-blue)" stroke="var(--ok-blue)"><rect x="4" y="182" width="88" height="46" fill-opacity=".14"/><rect x="98" y="132" width="88" height="96" fill-opacity=".24"/><rect x="192" y="78" width="88" height="150" fill-opacity=".34"/><rect x="286" y="20" width="88" height="208" fill-opacity=".46"/></g>
+<g style="font-size:15px" text-anchor="middle"><text x="48" y="210">Cooperate</text><text x="142" y="172">Agree or</text><text x="142" y="191">contract</text><text x="236" y="150">Partner</text><text x="330" y="126">Merge</text><text x="190" y="276">more tied together, less freedom</text></g>
+<path d="M10 250H370" stroke="currentColor" stroke-width="2" marker-end="url(#dgm)"/>
+</svg>
+```
+
+A simplified scale, after the definitions gathered in PUBA 756, week 9.
+:::
+
+**Cooperate.** You share information and stay out of each other's way. No paper needed.
+
+**Agree or contract.** You put something in writing. It might be a memorandum of understanding, a service
+agreement, or a deal to share a building or a bookkeeper. One organization can also hold money for another that
+is not yet set up, which is called fiscal sponsorship.
+
+**Partner.** You share decisions, resources and risk to reach a result that would be hard for either alone.
+Forrer, Kee and Boyer's definition includes all three, and the risk is what people leave out.
+
+**Merge.** Two organizations become one.
+
+## What pushes organizations together
+
+Some forces come from outside. A funder asks for it, or a law changes. Others come from inside, such as money
+trouble or a gap in skills. Yankey and Willen make that split. Research later added a third, which is that some
+leaders are simply keen on it.
+
+McCormick describes three kinds of pressure behind mergers. There is debt. There is weakness, such as flat
+fundraising or staff who keep leaving. And there is the question of whether the organization can survive at all.
+
+Notice that none of those is "we would do better work together". If the reason is money, say it is money. You will
+make a better agreement.
+
+## Before a merger
+
+The appeal is easy to see. One audit, one payroll, a stronger voice. The costs are harder to see from outside.
+Two cultures, two boards, two names that people love, and two directors for one job.
+
+Many organizations choose collaboration because it adds capacity without that risk. Dr. Williams's slides also
+list what gets in the way of collaboration, and it is an honest list. It costs money. It can pull you from your
+mission. Funders and grantees want different things. And there are egos.
+
+## What to settle first
+
+Whatever step you are on, agree on these before you begin.
+
+1. What will exist at the end that does not exist now?
+2. Who decides, and what happens when you disagree?
+3. Who pays, and for how long?
+4. Whose clients, data and name are they?
+5. How does either of us get out?
+
+The fifth feels rude. It is the one people are grateful for.
+
+What makes it hold, in the framework used in class, is a champion, commitment from the top, trust, shared goals
+and a tie to the mission.
+
+## Where it breaks
+
+A scale suggests that further along is better. It is not. Most of the time, a phone call and a clear agreement
+are what the work needs.
+
+And paper does not make trust. If you need the contract to find out what the other side promised, you were not
+partners.
+
+::: {.prompts}
+## To write or talk about
+
+- Take a partnership you are proud of. Which step is it really on? Would your partner say the same?
+- What would you lose if your organization merged with the one most like it? What would the people you serve lose?
+- Which of the five questions did you skip in your last agreement?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 9, UNC Chapel Hill, 2025, slides 4 to 14. The slides cite Forrer, Kee and Boyer (2014), Yankey and Willen (2005), McCormick (2001), Mendel (2016) and Worth (2021).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 1: Why collaborate](../together/01-why-collaborate.qmd). What the partnership is for.
+- [The organization 11: What each dollar asks for](../organization/11-what-each-dollar-asks.qmd). Contracts with government.
+- [The organization 3: Who governs and who manages](../organization/03-who-governs.qmd). Who has the authority to sign.
+:::

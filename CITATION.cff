@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or adapt this site, please cite it as below."
+type: software
+title: "Innovation for the public good"
+version: 0.1.0
+date-released: 2026-12-25
+authors:
+  - family-names: Flores
+    given-names: JP
+license: CC-BY-4.0
+repository-code: "https://github.com/jpflores-13/cipg-courses"
+url: "https://jpflores-13.github.io/cipg-courses"
+abstract: >-
+  Design thinking, systems thinking and nonprofit management for people who
+  work in the social sector. One idea per page, with an atlas of eight cases.
+keywords:
+  - design thinking
+  - systems thinking
+  - collective impact
+  - nonprofit management
+  - social innovation

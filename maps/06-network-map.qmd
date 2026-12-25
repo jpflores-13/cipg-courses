@@ -1,0 +1,110 @@
+---
+title: "Network map"
+subtitle: "The maps 6"
+description: >-
+  Who talks to whom, where the gaps are, and who is holding it all together.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What dots and lines can tell you about a partnership.
+- Four words worth knowing: density, centrality, broker, fragment.
+- A version you can do on a wall in 45 minutes.
+:::
+
+## The person who went on leave
+
+A coalition ran well for six years. Then one woman took three months off. Meetings still happened. But the
+schools stopped hearing from the clinics, and nobody could say why. It turned out that everything between them
+had gone through her.
+
+An organization chart would not have shown it. A network map would.
+
+## Dots and lines
+
+Each dot is a person or an organization. Each line is something you have agreed to count. Talks once a week.
+Shares data. Has referred a client. Be exact, since "works with" means nothing.
+
+Lines can be thick or thin, for strength. They can go one way or both.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 250" role="img" aria-labelledby="nm-t nm-d">
+<title id="nm-t">A network with one broker</title>
+<desc id="nm-d">Two clusters of dots, schools on the left and clinics on the right, are each joined within themselves. A single dot in the middle connects them. One dot at the bottom, families, has no lines.</desc>
+<g stroke="var(--fig-rule)" stroke-width="2"><path d="M40 50L96 34M40 50L58 116M96 34L112 96M58 116L112 96M40 50L112 96M340 50L286 34M340 50L322 116M286 34L268 96M322 116L268 96M286 34L322 116"/></g>
+<g stroke="var(--ok-vermil)" stroke-width="3.5"><path d="M112 96L190 78M268 96L190 78"/></g>
+<g fill="var(--ok-blue)"><circle cx="40" cy="50" r="11"/><circle cx="96" cy="34" r="11"/><circle cx="58" cy="116" r="11"/><circle cx="112" cy="96" r="11"/></g><g fill="var(--ok-green)"><circle cx="340" cy="50" r="11"/><circle cx="286" cy="34" r="11"/><circle cx="322" cy="116" r="11"/><circle cx="268" cy="96" r="11"/></g>
+<circle cx="190" cy="78" r="15" fill="var(--ok-vermil)"/><circle cx="190" cy="192" r="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-dasharray="4 3"/>
+<g style="font-size:15px" text-anchor="middle"><text x="80" y="152">schools</text><text x="300" y="152">clinics</text><text x="190" y="52">the broker</text><text x="190" y="226">families: no lines at all</text></g>
+</svg>
+```
+
+Take out the dot in the middle and there are two networks. An example drawn for this page.
+:::
+
+**Density** is how many of the possible lines exist. More is not always better, since every line takes time.
+
+**Centrality** is how much runs through one dot. A very central person is a strength and a risk.
+
+A **broker** joins groups that would not meet otherwise.
+
+A **fragmented** network has pieces with no line between them.
+
+## Do it on a wall
+
+1. Put up a note for each person or unit, and for a few you wish were there.
+2. Draw a line between any two who talk informally at least once a week, outside project meetings.
+3. Step back.
+
+HPM 797 allows 45 minutes. The rule about "outside meetings" is what makes it honest. Everyone talks in
+meetings.
+
+Then ask who is most central and whether they need help. Ask who is missing and who is best placed to bring them
+in. Ask which two dots should have a line by next quarter.
+
+## Questions it can answer
+
+Provan and colleagues (2005) list what a partnership can learn this way. Are the right agencies at the center?
+Who has links to resources that all of you could use? Do the ties depend on friendships that will leave when
+people do? Where a tie is weak, do you even need it?
+
+That last one is freeing. You may be better off with fewer relationships that work.
+
+For larger networks there is software. The class mentions PARTNER, which was built for community
+collaboratives, and Kumu, which is good for drawing.
+
+## Where it breaks
+
+It shows who is connected and says nothing about whether the connection is any good. Two people who argue every
+week have a thick line.
+
+It also names people. Someone will find out that they are on the edge. Decide before you begin who will see the
+map, and whether to show names or only roles.
+
+And the map in the figure has a gap that no amount of line-drawing among professionals will close. The people
+it is all for are not joined to anything.
+
+::: {.prompts}
+## To write or talk about
+
+- Who in your network could not take three months off? What have you done about it?
+- Which organization do you only ever see in meetings? What would a line outside meetings look like?
+- If you drew yours tonight, where would the people you serve be?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 11, UNC Chapel Hill, 2024, slides 40 to 73.
+- Provan KG, Veazie MA, Staten LK, Teufel-Shone NI (2005), The use of network analysis to strengthen community partnerships. *Public Administration Review* 65(5), 603–613, as cited in session 11.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 4: Who is at the table](../people/04-who-is-at-the-table.qmd). Another way to see who is missing.
+- [Working together 3: What a working collaboration has](../together/03-what-a-collaboration-has.qmd). What makes the lines hold.
+- [The organization 8: Five kinds of capacity](../organization/08-five-kinds-of-capacity.qmd). Network capacity, and why it counts.
+:::

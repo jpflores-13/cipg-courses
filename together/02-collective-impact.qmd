@@ -1,0 +1,98 @@
+---
+title: "Collective impact"
+subtitle: "Working together 2"
+description: >-
+  Many organizations, one result, and five conditions that make it more than a slogan.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- The five conditions, and what each looks like when it is missing.
+- How it differs from ordinary collaboration.
+- Why the least exciting condition is the one that decides.
+:::
+
+## Everyone is in favor of it
+
+"Collective impact" turns up in grant applications as a warm phrase for working together. It was meant to be
+more exact. John Kania and Mark Kramer described it in 2011, and the idea is that large social problems are made
+by many organizations interacting, and will not be solved by one of them.
+
+[Part one](../problem/04-why-good-programs-do-not-add-up.qmd) shows why. This page is about what it asks of you.
+
+## The five conditions
+
+PUBA 756 teaches all five.
+
+| Condition | What it means | When it is missing |
+|---|---|---|
+| Common agenda | You agree on the problem and the way to go at it | Everyone signs, and nobody changes anything |
+| Shared measurement | You count the same things the same way | Six reports that cannot be compared |
+| Mutually reinforcing activities | Each does what it does best, and the pieces fit | Three partners run the same workshop |
+| Continuous communication | You talk often, over years | Trust starts over each time a director leaves |
+| Backbone support | Someone is paid to hold it together | The most generous partner burns out |
+
+The right-hand column is mine.
+
+## How it differs from collaboration
+
+Dr. Teshanee Williams draws the line like this. Collaboration is usually organized around a program or an
+initiative. Collective impact is organized around a shared outcome. In collaboration, data is used to prove that
+something worked. In collective impact, it is used to get better while you work. Collaboration often brings an
+idea in from outside. Collective impact looks for what works here.
+
+That gives you a quick test. Ask what your group would do if the data showed your favorite activity was not
+helping. If the answer is that you would write a careful paragraph in the report, it is not collective impact
+yet.
+
+## Look at the backbone
+
+A backbone is the staff who plan the meetings, look after the data, chase people up, and notice when a partner
+has gone quiet. It is also the part no one wants to fund, since it looks like overhead.
+
+Without it, one of the partners does the work unpaid until they cannot. Before you agree on an agenda, agree on
+who the backbone is and who pays.
+
+## Start where you are
+
+You do not need all five on the first day. A [table of who does what](../maps/03-whole-system-map.qmd) is a reasonable start on
+reinforcing activities. One number that everyone agrees to collect is a start on measurement.
+
+You do need a reason to do it this way. If the problem belongs to one organization, let that organization solve
+it.
+
+## Where it breaks
+
+The model says who should be aligned. It says much less about who decides. A table of directors can meet all
+five conditions and never include a person who lives with the problem. Put the
+[Table of Collaboration](../people/04-who-is-at-the-table.qmd) next to the five.
+
+A common agenda can also smooth over a real disagreement. If two partners want different things, a sentence
+vague enough for both to sign will not hold.
+
+::: {.prompts}
+## To write or talk about
+
+- Take a partnership you are in and score it on the five, from one to five. Which number would your partners dispute?
+- Who is the backbone now? Is it in anyone's job description?
+- What result do you all care about that none of you is measured on?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 9, UNC Chapel Hill, 2025, slides 15 to 18.
+- Kristen Hassmiller Lich, HPM 797 session 1, UNC Chapel Hill, 2024, slide 18, from FSG.
+- Kania J, Kramer M (2011), Collective impact. *Stanford Social Innovation Review*, winter 2011.
+- Hanleybrown F, Kania J, Kramer M (2012), [Channeling change: making collective impact work](https://ssir.org/articles/entry/channeling_change_making_collective_impact_work). *Stanford Social Innovation Review*. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The problem 4: Why good programs do not add up](../problem/04-why-good-programs-do-not-add-up.qmd). The case for it.
+- [Working together 3: What a working collaboration has](../together/03-what-a-collaboration-has.qmd). What the people in it need from each other.
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). Why nobody funds the backbone.
+- [Working together 6: Goal and action alignment](../together/06-goal-and-action-alignment.qmd). How to find a goal partners will share.
+:::

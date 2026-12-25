@@ -1,0 +1,111 @@
+---
+title: "Choose the result and the boundary"
+subtitle: "The Five Rs 1"
+description: >-
+  One result decides what is in your system, so choose it with care.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Why you start with the result you are getting and not the one you want.
+- How to draw an edge you can defend.
+- What to do when the system is too big to study.
+:::
+
+## The first argument is the useful one
+
+A coalition sits down to study its local food system. One person means farms. One means food banks. One means
+what is on the shelf at the corner store. They could spend a year collecting facts and still be studying three
+different things.
+
+The [Five Rs](../system/05-the-five-rs.qmd) settle this with a rule. The system is whatever produces one result. Name the result
+and the argument about scope mostly takes care of itself.
+
+## Name what is happening now
+
+USAID calls this the focal result. Because you are looking at the system as it is, the result will often be a
+bad one. Their example is low reading proficiency.
+
+That feels wrong to people who write grants. We are trained to open with the goal. But a goal does not have a
+system yet. Low reading scores do. Something is producing them, steadily, every year.
+
+A focal result that works is
+
+1. a result and not an activity. "Few children read well by grade three", not "we run a tutoring program".
+2. clear enough that two people would agree whether it had changed.
+3. recognized by the people in the system. Show it to them. If a parent would put it another way, you may have
+   the wrong result.
+
+The guide says it is quite possible that this step will change your mind about what the problem is. That is a
+good outcome for a first meeting.
+
+## Draw the edge
+
+Now list the roles, relationships, rules and resources that matter most in producing that result. Those are
+inside. The rest is the environment. It still affects you, and you are not trying to map it.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 260" role="img" aria-labelledby="fb-t fb-d">
+<title id="fb-t">A result pulls its own boundary around itself</title>
+<desc id="fb-d">On the right is the result, few children read well by grade three. A dashed line encloses what matters most in producing it: teachers, families, school budget, reading rules. Outside the line are state politics and housing costs.</desc>
+<rect x="8" y="34" width="250" height="170" rx="16" fill="none" stroke="var(--ok-vermil)" stroke-width="2.5" stroke-dasharray="7 5"/>
+<g fill="var(--fig-panel)" stroke="currentColor" stroke-width="1.3"><rect x="24" y="54" width="100" height="42" rx="6"/><rect x="142" y="54" width="100" height="42" rx="6"/><rect x="24" y="136" width="100" height="42" rx="6"/><rect x="142" y="136" width="100" height="42" rx="6"/></g>
+<rect x="288" y="84" width="88" height="70" rx="6" fill="var(--ok-blue)" fill-opacity=".18" stroke="var(--ok-blue)" stroke-width="2"/><path d="M260 119H284" stroke="currentColor" stroke-width="2"/><path d="M278 113L288 119L278 125Z" fill="currentColor"/>
+<g style="font-size:14.5px" text-anchor="middle"><text x="74" y="80">teachers</text><text x="192" y="80">families</text><text x="74" y="162">budget</text><text x="192" y="162">school rules</text><text x="332" y="108">few read</text><text x="332" y="126">well by</text><text x="332" y="144">grade 3</text><text x="133" y="24">inside: matters most</text><text x="133" y="236">outside: housing costs, state politics</text></g>
+</svg>
+```
+
+An example drawn for this page. Your own list will come from the people in the system.
+:::
+
+A test for each item is to ask what would happen to the result if it disappeared tomorrow. If the answer is
+"not much, for a while", leave it outside.
+
+## When it is too big
+
+A wider edge brings in more people and more relationships, and you have to listen to all of them. USAID's
+advice for a system that has become overwhelming is to go back and tighten the result. Study one county and
+not the state. Study grade three and not all of childhood.
+
+That is a compromise, and it is better than a study nobody finishes. Write down what you left out, and why.
+Later, when something surprises you, look there first.
+
+## Two decisions that are one
+
+If you came here from [the people pages](../people/04-who-is-at-the-table.qmd), this may feel familiar. Choosing a
+[design question](../problem/05-write-the-problem-down.qmd) and choosing a focal result are the same choice in two vocabularies. Both say
+whose situation you will work on, and how wide you will look. If your team has done one, use it to check the
+other.
+
+That connection is mine. Neither source makes it.
+
+## Where it breaks
+
+The person who picks the result has a lot of power. A result such as "low attendance" puts families under the
+lamp. "Buses do not reach three neighborhoods" puts the district there. Both can be true. Ask who is being
+studied, and whether they helped to choose the question.
+
+::: {.prompts}
+## To write or talk about
+
+- Write the result your system is producing now, in one plain sentence. Would the people you serve recognize it?
+- What did you leave outside the edge because it felt too big? What would have to be true for you to bring it in?
+- Whose behavior does your current problem statement examine? Rewrite it so that it examines somebody else's.
+:::
+
+::: {.sources}
+## Sources
+
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, pp. 3 to 4 and 9 to 10.
+- Kristen Hassmiller Lich, HPM 797 session 4, UNC Chapel Hill, 2024, slides 59 to 62.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The Five Rs 2: Ask the questions](../five-rs/02-ask-the-questions.qmd). What to ask once the edge is drawn.
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). The same decision, from the design side.
+- [The system 1: What a system is](../system/01-what-a-system-is.qmd). More on edges and who draws them.
+:::

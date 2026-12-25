@@ -1,0 +1,25 @@
+---
+title: "The case atlas"
+description: Eight real pieces of work, each told in the same six parts.
+---
+
+Every case has the same six sections: the situation, who was in the room, the tool, what it showed, what changed,
+and what it cannot tell you. The last one is there because each of these gets told as a success, and most of them
+ended with a plan.
+
+| Case | The question | The tool |
+|---|---|---|
+| [Care coordination in Minnesota](minnesota.qmd) | Who coordinates the coordinators? | System support maps |
+| [Tourism in Iceland](iceland.qmd) | What happens when a quiet place becomes popular? | Iceberg, trend, loops, places to push |
+| [Pedestrian deaths in the United States](pedestrians.qmd) | Why are more people being killed while walking? | Loop diagrams, built by a group |
+| [Food access in Cleveland](cleveland.qmd) | Why did a question about food lead to prison? | Fixes that fail |
+| [The Jatiluhur reservoir](jatiluhur.qmd) | Why did the fish keep dying? | Limits to growth, success to the successful |
+| [Disaster resilience in Phola Park](phola-park.qmd) | What helps a settlement get through fire and flood? | Loops built from interviews |
+| [Young adults in transition, North Carolina](north-carolina.qmd) | How do 70 ideas become four? | Five Rs and support maps, start to finish |
+| [Food marketing and teenagers in England](england.qmd) | What do teenagers see that adults miss? | Group model building, online |
+
+Six of the eight come from published papers or public reports, and two from lectures. Most are about health or safety. That reflects the courses
+they came from, and not the only places these tools work.
+
+If you read just one, start with [North Carolina](north-carolina.qmd). It shows a group using several tools in a row, which is how
+it usually goes.

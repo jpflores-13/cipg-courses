@@ -1,0 +1,104 @@
+---
+title: "Read a map for action"
+subtitle: "The maps 10"
+description: >-
+  A finished map is a question about what to do. Four things to look for, and one way to choose.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Gaps, repeats, waits and loops, and what each one suggests.
+- A two-by-two for choosing.
+- How to turn a mark on a map into something with a name and a date.
+:::
+
+## "This is so helpful"
+
+Everyone says that when a map goes up on the wall. Then somebody asks what happens now, and people look at their
+phones.
+
+A map does not tell you what to do. It gives you better places to ask. Go over it with these four in mind.
+
+## Four things to look for
+
+| Look for | It may mean | A first question |
+|---|---|---|
+| A gap: a need with no resource, a role with no name | Nobody owns this | Who would lose sleep if they knew? |
+| A repeat: the same job in three places | Waste, or a safety net | Would people miss it if one stopped? |
+| A wait: a triangle, a red mark, a delay | Work piles up here | What is it waiting for? |
+| A loop: something that feeds itself | It will go on without you, or against you | What keeps it turning? |
+
+The first three can be seen on most maps. The last needs a [loop diagram](../system/04-draw-the-loop.qmd).
+
+## Write the action on the map
+
+HPM 797 has an example from Durham, North Carolina. It shows the steps by which a person in a mental health
+crisis can be committed to a hospital against their will. The diagram has numbers on it. Each number is a place
+where something could be done differently, and a table beside it says what.
+
+At the first step, for example, people in crisis go to whichever door they know. The table suggests helping
+them build a relationship with one provider before a crisis comes. At the step where a judge is involved, it
+suggests agreed guidelines on where to refer people.
+
+It is a small idea and a good one. Do not leave the map to make a list of actions somewhere else. Put a number
+where the action goes.
+
+## Then ask how deep
+
+For each number, ask which [level](../system/11-where-to-push.qmd) it works on. Is it changing an amount, a loop, a rule, or a goal?
+If all twelve of your actions change an amount, you have made the system busier.
+
+## Choose
+
+You will have too many. The groups in Minnesota and North Carolina sorted theirs on two questions. How much
+would it matter? How hard is it to do?
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 270" role="img" aria-labelledby="im-t im-d">
+<title id="im-t">Choosing by impact and difficulty</title>
+<desc id="im-d">A grid with four boxes. High impact and easy: do it now. High impact and hard: start building toward it. Low impact and easy: only if it buys trust. Low impact and hard: leave it.</desc>
+<g stroke="var(--fig-rule)" stroke-width="1.5"><rect x="44" y="8" width="160" height="104" fill="var(--ok-green)" fill-opacity=".2"/><rect x="212" y="8" width="160" height="104" fill="var(--ok-blue)" fill-opacity=".18"/><rect x="44" y="120" width="160" height="104" fill="var(--fig-panel)"/><rect x="212" y="120" width="160" height="104" fill="var(--fig-panel)"/></g>
+<g style="font-size:15.5px" text-anchor="middle"><text x="124" y="64" style="font-weight:700">Do it now</text><text x="292" y="54" style="font-weight:700">Start building</text><text x="292" y="74" style="font-weight:700">toward it</text><text x="124" y="166">Only if it</text><text x="124" y="185">builds trust</text><text x="292" y="176">Leave it</text><text x="124" y="248">easier to do</text><text x="292" y="248">harder to do</text></g>
+<g style="font-size:14.5px" text-anchor="middle"><text transform="translate(28 60) rotate(-90)">matters more</text><text transform="translate(28 172) rotate(-90)">matters less</text></g>
+</svg>
+```
+
+The two questions follow the priority charts in HPM 797, sessions 9 and 11. The labels in the boxes are mine.
+:::
+
+Pick one from the top left and one from the top right. The first keeps people coming. The second is why you
+came.
+
+Give each a person, a date, and a way to tell if it worked.
+
+## Where it breaks
+
+"Easy" usually means easy for the people in the room. A change that is simple for an agency can cost a family a
+day's pay. Ask the question twice, once for each side.
+
+And a grid with sticky notes on it looks like a decision. It is an opinion poll. If one person who would have to
+do the work says no, the note is in the wrong box.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of the last map, plan or diagram on your wall. What did anyone do because of it?
+- Which of your current actions sits in the "leave it" box? Who would be upset to hear that?
+- Name one hard thing that matters. What is the first small piece of it, and who has the pen?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 sessions 5, 8, 9 and 11, UNC Chapel Hill, 2024. Session 8 slides 31 to 33 for the commitment process, session 9 slide 40 and session 11 slide 32 for the priority charts.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 11: Where to push](../system/11-where-to-push.qmd). How deep an action goes.
+- [Trying things 6: Act, then listen again](../trying/06-act-then-listen.qmd). Four time frames for action.
+- [Trying things 4: Support or strengthen](../trying/04-support-or-strengthen.qmd). Supporting the system or strengthening it.
+:::

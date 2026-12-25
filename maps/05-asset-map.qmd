@@ -1,0 +1,93 @@
+---
+title: "Community asset map"
+subtitle: "The maps 5"
+description: >-
+  Start from what a community already has, including the things no one has listed.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Five kinds of asset, and which one gets forgotten.
+- Where to look, and whom to ask.
+- How to turn a map into something people use.
+:::
+
+## The needs assessment had 40 pages
+
+It listed what the town did not have. No clinic. No bus after six. No grocery store. All true. A person who
+lived there read it and said it sounded like a place where nobody lived.
+
+The same town had a retired nurse whom half the street called first. It had a church with a kitchen, a barber who
+knew every teenager by name, and a volunteer fire department with an empty room.
+
+Asset mapping begins from the second list. C4 Innovations and the Georgia Health Policy Center wrote a toolkit
+for rural communities, and their definition is simple. An asset is anything that improves life in a community.
+
+## Five kinds
+
+1. People. What residents know and can do.
+2. Groups. Clubs, parent groups, neighborhood watches, recovery meetings.
+3. Public services. Schools, libraries, parks, fire departments.
+4. Organizations. Hospitals, pharmacies, faith groups, nonprofits.
+5. Money. Credit unions, foundations, businesses that give, local fundraisers.
+
+Professionals tend to begin at four, because that is who we know. Begin at one.
+
+## How to make one
+
+Say what it is for. A map for new mothers and a map for people in recovery will hold different things.
+
+Choose the area. Try to use the edges that residents use. A zip code is easy for you and may mean nothing to
+them.
+
+Then gather. Web searches and resource guides will find the organizations. The rest comes from people. Notice
+boards in laundromats. Whoever answers the phone at 211. Conversations at a school event. The toolkit suggests
+asking residents three things. What do we have? What could become an asset if someone improved it? What is
+missing?
+
+And ask what they would be glad to share. A skill, a van, a spare room.
+
+Record the same details each time: where it is, what it offers, who it serves, and whom to call. Put it in
+whatever form people will open. A wall map in the library can beat a database.
+
+## Use it
+
+Look for what is working. Look for things that are under-used. Then look for matches between a gap and an asset
+that no one had put together. The toolkit's example is librarians who learned to carry naloxone during the
+opioid crisis. The library was always there. Someone saw it differently.
+
+Take the map back to the people who made it. Being listed as a strength matters to people who are used to being
+listed as a need.
+
+## Where it breaks
+
+A strengths-based map can let the powerful off the hook. If a county has closed its clinic, "the community is
+resilient" is not an answer. Map the assets, and keep the [table of gaps](../maps/03-whole-system-map.qmd) beside it.
+
+It can also use people up. The retired nurse was generous because nobody had put her on a referral list. Ask
+before you add a person, and ask what they want back.
+
+Maps go stale. The toolkit recommends a yearly check, with residents as your eyes and ears.
+
+::: {.prompts}
+## To write or talk about
+
+- Who do people in your community call before they call you? Is that person on any map you have?
+- Read the opening of your last needs statement as if you lived there. What is missing?
+- What does your organization have that sits empty some of the time? Who has asked to use it?
+:::
+
+::: {.sources}
+## Sources
+
+- C4 Innovations with the Georgia Health Policy Center, *A Toolkit for Community Assessment: Community Asset Mapping*, for grantees of the Federal Office of Rural Health Policy.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The maps 3: Whole system map](../maps/03-whole-system-map.qmd). The formal half of the picture.
+- [The people 5: The designer’s gaze](../people/05-the-designers-gaze.qmd). How to notice what your training taught you to overlook.
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). Writing need statements that do not describe people as empty.
+:::

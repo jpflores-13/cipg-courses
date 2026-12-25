@@ -1,0 +1,104 @@
+---
+title: "As it is, as it should be"
+subtitle: "Trying things 5"
+description: >-
+  Describe the system you have and the one you need in the same five words, and the work appears between them.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to picture a future system without writing a wish list.
+- How to compare the two, one R at a time.
+- How to put changes in an order that can work.
+:::
+
+## The vision statement did not help
+
+"A county where every child thrives." It is on the website. Nobody could tell you what would be different on a
+Monday.
+
+USAID's note has a better way. Describe the system as it is with the [Five Rs](../system/05-the-five-rs.qmd). Then describe the
+system that would produce the result you want, using the same five. Because both are in the same words, you can
+lay them side by side.
+
+## Set the future result
+
+Take the result from [before](../five-rs/01-choose-the-result.qmd) and turn it into an improvement. "Few children read well by grade
+three" becomes "most children read well by grade three, and it stays that way".
+
+Check that somebody other than you values it. If no one will pay, vote or volunteer for that result, the future
+system will need you forever.
+
+## Fill in the future
+
+Ask the five questions again, about the system you need.
+
+- Roles. What has to be done, and by whom? Which roles are new? When does your own role end?
+- Relationships. Who will need to deal with whom, and why would it suit them both?
+- Rules. Which rules would have to change? Who would see that they are kept?
+- Resources. What has to keep coming in? Where would it come from, and how would good results bring more?
+- Results. What else should this system produce?
+
+Carry over everything that works now. People skip this. They are so tired of what is broken that they redesign
+the parts that were fine.
+
+## Compare
+
+| | As it is | As it should be | So |
+|---|---|---|---|
+| Role | Teachers spot reading trouble in grade two | Preschools spot it at four | Preschools need training, and a reason |
+| Relationship | Libraries and schools do not talk | They share a list each August | Someone makes the first call |
+| Rule | Tutors need three clearances | One, accepted by all | District and state agree |
+| Resource | A grant that ends in two years | A line in the school budget | Start the budget talks now |
+
+The example is mine. The last column is your plan, and it is far more specific than a strategy.
+
+## Is it possible?
+
+The note offers a rough guide. It is easier to strengthen a role that exists, change a rule, or increase money
+that already flows. It is harder to create a role from nothing, change what people think is normal, or find a new
+source of money.
+
+If the list is too much, you can shrink the future or take it in stages. Often one thing has to come first. You
+may need a rule changed before a relationship can grow. In [Nicaragua](../five-rs/04-watch-for-change.qmd), relationships came early, and
+money and new roles followed.
+
+## Nobody conducts by playing every instrument
+
+The note compares this to music. A conductor knows how the piece should sound and cannot make a single note. What
+you do is change the conditions, and the people in the system do the rest.
+
+It may help to have a steward, somebody trusted by all sides who shares information and brings people together
+while things are in motion. It works only if they are seen as wanting nothing for themselves.
+
+## Where it breaks
+
+The future system is imaginary, and it is always tidy. Real change will bring results you did not draw. Hold the
+second column loosely.
+
+Look at who drew it. If the people who get the service were not there, you have designed a system that is
+convenient for professionals.
+
+::: {.prompts}
+## To write or talk about
+
+- Write your vision as it would look at ten in the morning on an ordinary Monday. Who is doing what?
+- What works now that your last reform nearly broke?
+- In the system you want, what is your organization no longer doing?
+:::
+
+::: {.sources}
+## Sources
+
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, pp. 10 to 16.
+- Kristen Hassmiller Lich, HPM 797 session 8, UNC Chapel Hill, 2024, slides 28 to 30.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 5: The Five Rs](../system/05-the-five-rs.qmd). The five questions, about now.
+- [Trying things 6: Act, then listen again](../trying/06-act-then-listen.qmd). Starting, and finding out you were partly wrong.
+- [The organization 4: Lead a change](../organization/04-lead-a-change.qmd). Bringing an organization along.
+:::

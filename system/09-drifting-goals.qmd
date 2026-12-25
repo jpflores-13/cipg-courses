@@ -1,0 +1,112 @@
+---
+title: "Drifting goals, and escalation"
+subtitle: "The system 9"
+description: >-
+  Standards slip to match results, or two sides keep answering each other. In both, nobody decides that it should happen.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How a goal quietly moves toward whatever you are already achieving.
+- How two careful groups end up in a contest neither wanted.
+- Questions that can stop each one.
+:::
+
+::: {.callout-tip appearance="simple"}
+## From outside the coursework
+
+My course files give these two patterns a line each. This page is based on Daniel Kim's *Systems Archetypes
+I*, which was not on the reading list. The social-sector examples are mine.
+:::
+
+## Drifting goals
+
+A helpline promises to answer in two minutes. One winter it slips to four. There is a flu going around, so
+people understand. In spring, somebody updates the dashboard, and four minutes is shown in green.
+
+Nobody lowered the standard. It drifted.
+
+When there is a gap between your goal and what you are doing, you can close it two ways. You can improve,
+which is slow and costs money. Or you can move the goal, which works at once. Both make the gap go away, and
+from a distance they look the same.
+
+Kim's sign to look for is where the target comes from. If this year's target is last year's result plus a
+little, the goal is tied to performance, and it will follow performance down. Goals that come from outside
+hold better. Ask callers how long they are willing to wait, and that number does not care about your winter.
+
+Three things help.
+
+1. Write down why the goal is what it is, so that someone has to argue with the reason.
+2. Keep the old line on the chart when you change the target.
+3. If you do lower it, say so, and say for how long.
+
+Sometimes lowering a goal is right. The harm comes from doing it without noticing.
+
+## Escalation
+
+Two nonprofits serve the same town. One starts a gala. The other, worried about its donors, starts a bigger
+one. The first adds a video. Three years on, both spend a quarter of their fundraising staff's time on an
+event neither enjoys, and the donors are tired.
+
+Each side did something reasonable. It responded to a threat. But each response was the next threat. Kim's
+main example is the arms race. He also describes price wars between companies.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 210" role="img" aria-labelledby="es-t es-d">
+<title id="es-t">Escalation</title>
+<desc id="es-d">Two loops meet in the middle at a box reading how we compare. On the left, A feels behind and does more. On the right, B feels behind and does more. Each action changes the comparison and sets off the other side.</desc>
+<defs><marker id="esa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-blue)"/></marker><marker id="esb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<style>.eb{fill:var(--fig-panel);stroke:currentColor;stroke-width:1.4}.et{font-size:15px;text-anchor:middle}</style>
+<rect class="eb" x="130" y="76" width="120" height="56" rx="6"/><text class="et" x="190" y="99" style="font-weight:700">How we</text><text class="et" x="190" y="119" style="font-weight:700">compare</text>
+<rect class="eb" x="4" y="78" width="78" height="52" rx="6"/><text class="et" x="43" y="100">A does</text><text class="et" x="43" y="119">more</text><rect class="eb" x="298" y="78" width="78" height="52" rx="6"/><text class="et" x="337" y="100">B does</text><text class="et" x="337" y="119">more</text>
+<g fill="none" stroke-width="2.5"><path d="M48 74C70 26 140 24 172 72" stroke="var(--ok-blue)" marker-end="url(#esa)"/><path d="M172 136C140 184 70 182 48 134" stroke="var(--ok-blue)" marker-end="url(#esa)"/><path d="M332 74C310 26 240 24 208 72" stroke="var(--ok-vermil)" marker-end="url(#esb)"/><path d="M208 136C240 184 310 182 332 134" stroke="var(--ok-vermil)" marker-end="url(#esb)"/></g>
+<text class="et" x="108" y="194">A feels behind</text><text class="et" x="274" y="194">B feels behind</text>
+</svg>
+```
+
+Two sides, one comparison. Each one's answer is the other's reason. Redrawn after Kim (2000).
+:::
+
+The thing to look at is the box in the middle. What are the two of you comparing? If it is a race for the
+larger share, one side can only gain when the other loses, and it will not stop by itself.
+
+Kim suggests asking whether you can change that measure. Could both organizations count how much was given
+in the town, whoever received it? He also notes that one side can end it alone by declining to respond. That
+takes nerve, and it is easier to do if you tell the other side first.
+
+## What they share
+
+Neither pattern has a villain. In both, each step looks small and sensible, and the total is something no one
+would have voted for. So do not look for who decided. Look at the comparison people are using. In drift, you
+compare yourself with last year. In escalation, you compare yourself with them.
+
+## Where it breaks
+
+Both patterns are easy to see in other people. You can call any change in a target drift, and any response
+to a competitor escalation. Before you use the word in a meeting, find the graph.
+
+::: {.prompts}
+## To write or talk about
+
+- Which of your targets has changed in the last five years? Who changed it, and where is that written down?
+- Who do you compare your organization with? What have you done in the last year mainly because they did it?
+- Name a standard you would be embarrassed to explain to someone you serve. When did it stop bothering you?
+:::
+
+::: {.sources}
+## Sources
+
+- Kim DH (2000), [*Systems Archetypes I*](https://thesystemsthinker.com/wp-content/uploads/2016/03/Systems-Archetypes-I-TRSA01_pk.pdf). Pegasus Communications, pp. 12 to 15.
+- isee systems, *Applying Systems Thinking and Common Archetypes to Organizational Issues*, module 6, for the one-line versions.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 7: Shifting the burden](../system/07-shifting-the-burden.qmd). Another pattern where the easy way out is always open.
+- [The organization 5: Accountable to whom](../organization/05-accountable-to-whom.qmd). Who sets your goals, and who would notice them moving.
+- [Working together 6: Goal and action alignment](../together/06-goal-and-action-alignment.qmd). Finding a shared measure with someone you compete with.
+- [The system 3: Draw the trend](../system/03-draw-the-trend.qmd). Keep the old line on the chart.
+:::

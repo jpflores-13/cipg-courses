@@ -1,0 +1,105 @@
+---
+title: "The Five Rs"
+subtitle: "The system 5"
+description: >-
+  Results, roles, relationships, rules and resources. Five questions that describe almost any system.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What each R means, and the mistake people make with it.
+- Why results have to be valued by someone, or the money stops.
+- A first pass you can do on one page.
+:::
+
+## Why did it fall apart when the grant ended?
+
+A reading program runs for three years. Scores go up. The grant ends, and within a year the tutors are gone
+and the scores are back where they were.
+
+It is tempting to say the program was not sustained. USAID's note on the Five Rs offers a sharper way to
+look. What did the system need in order to keep producing that result, and who was going to supply it?
+
+## The five
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 300" role="img" aria-labelledby="fr-t fr-d">
+<title id="fr-t">The Five Rs as one picture</title>
+<desc id="fr-d">Resources flow in from the left. In the middle, inside a band labeled rules, several roles are joined by relationships. Results flow out to the right. An arrow runs from results back to resources, labeled if people value the result.</desc>
+<defs><marker id="frm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker><marker id="frv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<circle cx="190" cy="118" r="88" fill="none" stroke="var(--ok-orange)" stroke-width="11" stroke-opacity=".55"/>
+<g stroke="currentColor" stroke-width="1.8"><path d="M152 92L222 84M152 92L168 152M222 84L230 146M168 152L230 146M152 92L230 146"/></g><g fill="var(--ok-blue)"><circle cx="152" cy="92" r="12"/><circle cx="222" cy="84" r="12"/><circle cx="168" cy="152" r="12"/><circle cx="230" cy="146" r="12"/></g>
+<path d="M12 118H92" stroke="currentColor" stroke-width="2.5" marker-end="url(#frm)"/><path d="M288 118H368" stroke="currentColor" stroke-width="2.5" marker-end="url(#frm)"/>
+<path d="M340 138C330 262 60 262 44 140" fill="none" stroke="var(--ok-vermil)" stroke-width="2.5" marker-end="url(#frv)"/>
+<g style="font-size:15px;font-weight:700"><text x="8" y="106">Resources</text><text x="372" y="106" text-anchor="end">Results</text><text x="190" y="20" text-anchor="middle">Rules</text></g><g style="font-size:13.5px" text-anchor="middle"><text x="190" y="62">roles</text><text x="190" y="184">relationships</text><text x="190" y="264">if people value the result, resources return</text></g>
+</svg>
+```
+
+After USAID (2016), figures 2 and 3.
+:::
+
+**Results** are what the system produces, good and bad. Start with one. The usual mistake is to start with
+the result you hope for, when the system is busy producing another.
+
+**Roles** are the jobs people do in it. A role is not the same as an organization. One nonprofit can be a
+service provider and an advocate. Two very different groups can fill the same role.
+
+**Relationships** are how the roles deal with each other. Formal or informal, strong or weak, fair or
+one-sided.
+
+**Rules** include laws, and also habits and expectations. USAID suggests starting with what people actually
+do and working back to the rule, because a law nobody enforces is hardly a rule.
+
+**Resources** are whatever goes in. Money, and also trained people, land, time and good will.
+
+## The arrow back
+
+The most useful part of the picture is the line at the bottom. Resources keep coming only if somebody who
+supplies them values the result. A government goes on paying for schools because parents want them and vote.
+A wholesaler goes on buying grain because there is a profit.
+
+So the question for the reading program is who, apart from the funder, valued those scores enough to pay,
+argue or volunteer for them. If the answer is nobody, the end of the grant was always going to be the end.
+
+## A first pass
+
+Take a sheet of paper. Put the result on the right and the resources on the left. Put the roles in the
+middle, with lines between the ones that deal with each other. Write the rules around the outside. Mark
+whatever you do not know with a question mark.
+
+The question marks are the point. They are your next five conversations. [The next part](../five-rs/01-choose-the-result.qmd) goes
+through each step properly.
+
+## Where it breaks
+
+The Five Rs describe a system at one moment. They do not show what feeds what over time, so use them beside
+a [loop](../system/04-draw-the-loop.qmd), and not in place of one.
+
+The framework was made for a large aid agency. Some of its language assumes an outsider with a budget. If
+you live inside the system, you know things this picture will not ask you about.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of a program that ended when its grant did. Who valued the result, and what could they have supplied?
+- Name a rule everyone in your field follows that is not written anywhere. What happens to people who break it?
+- Which role in your system is empty? How do you know, and who is quietly covering for it?
+:::
+
+::: {.sources}
+## Sources
+
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, pp. 2 to 6.
+- Kristen Hassmiller Lich, HPM 797 session 4, UNC Chapel Hill, 2024, slides 54 to 63.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The Five Rs 1: Choose the result and the boundary](../five-rs/01-choose-the-result.qmd). The deep dive starts here.
+- [The organization 11: What each dollar asks for](../organization/11-what-each-dollar-asks.qmd). What each kind of money expects in return.
+- [Trying things 5: As it is, as it should be](../trying/05-as-it-is.qmd). Comparing the system you have with the one you need.
+- [Young adults in transition, North Carolina](../cases/north-carolina.qmd). The Five Rs used from start to finish.
+:::

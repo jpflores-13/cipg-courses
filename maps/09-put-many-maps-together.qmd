@@ -1,0 +1,89 @@
+---
+title: "Put many maps together"
+subtitle: "The maps 9"
+description: >-
+  Twelve people's maps can become one picture without losing what made each one worth drawing.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to combine maps without averaging people away.
+- What to count and what to quote.
+- What the combined picture can show that no single map can.
+:::
+
+## Forty sheets of paper
+
+The workshop went well. Forty people drew [support maps](../maps/02-system-support-map.qmd). Now they are in a tube behind somebody's
+door, and a month has gone by.
+
+This is where most mapping work dies. Making the maps is fun, and putting them together is a week of patient
+sorting. Plan that week before you book the room.
+
+## Three layers
+
+**Sort.** Type every note into a table with four columns: whose map, which ring, what it says, and whether it
+was marked green or red. Keep their words.
+
+**Group.** Within each ring, put notes together that mean the same thing. Name the group with the clearest
+phrase somebody used. Have two people do this separately, then compare. Where they differ, talk.
+
+**Draw.** Now make one map from the groups.
+
+HPM 797 shows two ways to draw it. In one, Louisiana's work on early childhood became a set of rings like the
+original, with the shared answers written in. In the other, everything is a dot and lines join a wish to the
+responsibilities it would help. The rings are easier to read. The dots let you ask a question such as "if we met
+this one wish, whose work would get easier?"
+
+## Count, and then quote
+
+Counts tell you how common something is. In [Minnesota](../cases/minnesota.qmd), giving out education and resources
+was the most common responsibility, at 17%. In a New York project, the class slides show a count beside every
+group.
+
+But a thing that one person wrote can matter more than a thing that nine people wrote. If the only parent in the
+room names a problem, a count will bury it. So give each group its number, and put one quotation beside it.
+
+## What to look for
+
+- A responsibility that many people hold. Do they know about each other?
+- A responsibility that nobody wrote down, though everyone assumes someone has it.
+- A resource that is green for one group and red for another. That is a good conversation to start.
+- A wish that turns up in maps from very different jobs. It may be the easiest thing to agree on.
+
+## Give it back
+
+People will look for themselves in the picture. Make sure that they can be found. Send it to everyone who drew
+a map, with one question: what did we get wrong?
+
+## Where it breaks
+
+Grouping is a judgment. "Communication" can swallow half the notes and mean nothing at the end. If a group's name
+could go on any wall in any building, split it.
+
+The result is also shaped by who came. If 35 people from clinics and 21 parents draw maps, the combined picture
+is mostly a clinic's picture. Say so beside it, or draw the groups separately first.
+
+::: {.prompts}
+## To write or talk about
+
+- What did your organization collect from people in the last year and never sort? Why not?
+- Think of a report you know that is full of counts. What did one person say that it left out?
+- If you put your colleagues' maps together, which job would turn out to belong to nobody?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 8, slides 84 to 99, and session 9, slides 36 to 40, UNC Chapel Hill, 2024. Includes work with Sarah Cox, Minnesota Department of Health.
+- Minnesota Department of Health, [*Mapping Care Coordination for Children in Minnesota: Statewide Report*](https://health.mn.gov/docs/people/childrenyouth/cyshn/ccmapstate.pdf).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Care coordination in Minnesota](../cases/minnesota.qmd). The whole thing, done for a state.
+- [The people 7: From what you heard to a principle](../people/07-from-what-you-heard.qmd). The same sorting, for interviews.
+- [The maps 10: Read a map for action](../maps/10-read-a-map-for-action.qmd). What to do with the picture.
+:::

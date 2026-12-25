@@ -1,0 +1,103 @@
+---
+title: "From what you heard to a principle"
+subtitle: "The people 7"
+description: >-
+  A wall of notes becomes themes, themes become insights, and insights become short rules your solution has to follow.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- The difference between a theme, an insight and a principle.
+- A way to tell a real design principle from a preference.
+- How one university course was designed from its own students' needs.
+:::
+
+## The wall
+
+You have done twelve conversations. The notes are on a wall, there are two hundred of them, and someone
+says, "So what did we learn?"
+
+This is where many projects go quiet, and then go back to the original plan. The jump from two hundred
+notes to one decision is too far. It helps to take three smaller steps.
+
+## Three steps
+
+**Themes** are piles. Put the notes that seem to belong together in one place, and name the pile. "Food"
+is a theme. "Choosing" is a theme.
+
+**Insights** are sentences. An insight says something about the pile that you did not know before, usually
+with a tension in it. "Children are more likely to eat something they picked out themselves, but they
+rarely get the chance."
+
+**Principles** are rules for you. Given that insight, what must your solution do? "Give children a sense of
+choice."
+
+That example is from HBEH 748. Notice how much the last sentence rules out. A lunch program that follows it
+cannot be a fixed tray, however healthy. It does not say what to build, though. It could be a salad bar, a
+garden or a vote.
+
+## What makes a principle
+
+IDEO.org describes principles as guardrails that keep your work consistent as it changes. They should be
+short enough to remember. "Talk like people talk" is one of theirs.
+
+Two checks help. Could someone disagree with it? "Be high quality" is no use, because nobody would choose
+the other side. Would it settle an argument? If two versions of your idea are on the table and the
+principle cannot help you choose, it is still too vague.
+
+It can also be too small. "The logo should be blue" is a preference. So is "offer a discount". A principle
+holds even if you throw the current idea away.
+
+## A course that designed itself
+
+HBEH 748 was built this way, and Emily Skywark, Liz Chen and Vichitra Jagannathan wrote it up. Before the
+course existed, the team talked with faculty, graduate students, people who ran similar programs
+elsewhere, and community practitioners. They turned what they heard into principles for the course.
+
+One was that individual reflection belongs in the work. The course then had to make room for it. Another
+was that students, community partners and the teaching team should all learn and all benefit. That one
+rules out a project where the community partner gives time and gets a slide deck.
+
+A class slide lists seven in all. One says, "We want 5-star reviews." It is there to keep the team treating
+students as the people they are designing for.
+
+## Other ways to sort
+
+A simple picture can help when the piles will not hold still. Draw two overlapping circles, or a grid
+with four squares, or a rough map of who affects whom. The point of the drawing is to show you a pattern,
+or a gap. If it shows neither, try a different one.
+
+## Where it breaks
+
+Insights are made by the people doing the sorting. Two teams with the same notes will write different ones,
+and each will find what it was ready to see. Take your insights back to a few of the people you spoke to,
+and ask what you got wrong.
+
+The course team is open about its own gap. They write that community partners were not included as a group
+to learn from, and that the process took ten to fifteen hours a week, which many teams do not have.
+
+::: {.prompts}
+## To write or talk about
+
+- Take the last survey or set of interviews your organization ran. What decision came out of it, and can you trace the steps?
+- Write one sentence you know about the people you serve that surprised you when you learned it. What must your program do because of it?
+- Which rule does your team follow without ever having agreed to it? Would anyone disagree with it out loud?
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 7, UNC Chapel Hill, 2023, slides 8 to 18.
+- Skywark ER, Chen E, Jagannathan V (2022), Using the design thinking process to co-create a new, interdisciplinary design thinking course. *Frontiers in Public Health* 9:777869, [doi 10.3389/fpubh.2021.777869](https://doi.org/10.3389/fpubh.2021.777869).
+- IDEO.org (2015), *The Field Guide to Human-Centered Design*.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). Where the notes on the wall come from.
+- [Trying things 2: Make the idea testable](../trying/02-make-the-idea-testable.qmd). Turning a principle into an idea you can test.
+- [The maps 10: Read a map for action](../maps/10-read-a-map-for-action.qmd). The same step, for a map instead of a wall.
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). If your insights do not fit your problem statement, change the statement.
+:::

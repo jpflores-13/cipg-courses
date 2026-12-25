@@ -1,0 +1,107 @@
+---
+title: "Who governs and who manages"
+subtitle: "The organization 3"
+description: >-
+  The board looks after the mission. The director runs the place. Most trouble happens on the line between them.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What a board owes the organization, in three words.
+- A simple split of the work.
+- What to do when a founder will not let go.
+:::
+
+## Who approved the paint?
+
+A board spends forty minutes on the color of the waiting room. Then it approves a budget with a $90,000 hole in
+it, in five.
+
+Nobody was lazy. People talk about what they feel able to judge. A clear line between governing and managing helps
+a board spend its time on what only a board can do.
+
+## Three duties
+
+Board members carry legal duties. In plain words:
+
+- Care. Pay attention. Read the packet, come to the meeting, ask.
+- Loyalty. Put the organization ahead of yourself and your friends. Say so when you have a conflict.
+- Obedience. Keep it true to its mission and within the law.
+
+They hold the money and the mission in trust for the public. The second of those is easy to forget.
+
+## Two lists
+
+| The board | The director |
+|---|---|
+| Hires, supports and evaluates the director | Leads the staff |
+| Sets the mission and purpose | Makes the plan and carries it out |
+| Watches over programs | Runs them |
+| Oversees the money | Manages the money, and reports |
+| Asks whether | Decides how |
+
+The last row is mine, and it settles a lot of arguments. Should we open a second site? That is whether. Which
+building? That is how.
+
+The board has one employee. When a board member gives an instruction to the program manager, there are two
+directors.
+
+## How people get on a board
+
+Members may be **elected** by a membership. They may be chosen by the board itself, which is called
+**self-perpetuating**. Or they may be **appointed** from outside, or sit there because of another job they hold.
+
+It matters more than it seems. An elected board can turn over and change direction quickly. A board that chooses
+itself is steady, and it tends to choose people it already knows. If your board looks nothing like the people you
+serve, look at how seats get filled before you look at anyone's attitude.
+
+An advisory council is different. It has no legal authority. Tell its members that at the start.
+
+## When the founder stays
+
+You are the new director. The founder is on the board and is a friend of everyone there. She calls your staff.
+She remembers why each rule exists. You have not made a decision alone since March.
+
+This is called founder's syndrome, and it is not only about founders. It is what happens when one person has far
+too large a share of the decisions. The class suggests four steps.
+
+1. Limit the role. Write down what it is.
+2. Get regular coaching through the change.
+3. Expect conflict, and agree beforehand on how you will handle it.
+4. Take some time apart at first, so that people can settle.
+
+It helps to see the pattern. Each time the founder solves something, nobody else learns to. That is
+[shifting the burden](../system/07-shifting-the-burden.qmd), with a name on it. It also helps to be kind. She may have paid the first year's
+rent herself.
+
+## Where it breaks
+
+In a small nonprofit, the board also runs the bake sale. There, the split is about hats. Say "I am asking as a
+volunteer now", and mean it.
+
+The tidy line can hide things too. A director who controls what the board sees can keep a problem out of view for
+years. "That is an operations matter" is sometimes true, and sometimes it is a warning.
+
+::: {.prompts}
+## To write or talk about
+
+- What did your board spend the most time on at its last meeting? Was it a whether or a how?
+- Who fills an empty seat on your board, and whom do they call first?
+- Is there someone in your organization that nobody can say no to? What would happen if somebody did?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 4, UNC Chapel Hill, 2025, slides 4 to 26. The slides cite Hopkins (2019) on fiduciaries and guardians, and Springly (2024) on founder's syndrome.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The organization 4: Lead a change](../organization/04-lead-a-change.qmd). Changing things without breaking people.
+- [Working together 4: Ground rules](../together/04-ground-rules.qmd). Rules for hard conversations.
+- [The organization 9: Read a budget](../organization/09-read-a-budget.qmd). The five-minute item that deserved forty.
+- [The system 7: Shifting the burden](../system/07-shifting-the-burden.qmd). The pattern behind founder's syndrome.
+:::

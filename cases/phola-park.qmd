@@ -1,0 +1,103 @@
+---
+title: "Disaster resilience in Phola Park"
+subtitle: "The case atlas"
+description: >-
+  What helps a settlement of shacks get through fire and flood? A student spent three months asking.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How interviews can become a loop diagram.
+- What people in a hard place say makes them strong.
+- Why you should look at who pays for a conclusion.
+:::
+
+::: {.card-section}
+## The situation
+
+Phola Park is an informal settlement in South Africa's Western Cape, beside a main road. The homes are shacks that
+people have built from what they could find. Drainage is poor and the homes are close together, so floods and fires
+do great harm.
+
+The question was what shapes how well people there understand their own ability to get through a disaster, and
+recover.
+:::
+
+::: {.card-section}
+## Who was in the room
+
+Onyekachi Onyeagoziri did this as a master's student at the University of Cape Town, with Corrinne Shaw and Tom
+Ryan. A nonprofit already working there made the introductions.
+
+He visited every week for three months. He held a focus group of ten and did 30 interviews. Most were with young
+people, and the community leader was among them.
+:::
+
+::: {.card-section}
+## The tool
+
+He started from what people said, and sorted it until ten themes were left. Then he turned each theme into something
+that can go up or down, which is what a [loop diagram](../maps/08-build-a-loop-diagram.qmd) needs. "People take part" became "degree of
+community engagement".
+
+Next he compared the links between them with the known archetypes, and settled on one called relative achievement.
+This site calls it [success to the successful](../system/08-limits-to-growth.qmd).
+:::
+
+::: {.card-section .card-results}
+## What it showed
+
+Ten things that affect one another, in four reinforcing loops.
+
+Some are about people. Whether they take part. Whether they feel able to act. Whether they look ahead with some
+hope. Whether leadership is shared.
+
+Some are about how things are run. Whether those in charge are open about it. Whether plans for a disaster work.
+Whether they know who they are talking to. Whether anyone learns from the last one.
+
+One stood out, because it feeds all the others. That was public education and awareness.
+:::
+
+::: {.card-section .card-results}
+## What changed
+
+The study does not report a change. It gives people who plan for disasters a place to begin, and it takes seriously
+that residents already know a great deal.
+:::
+
+::: {.card-section .card-limits}
+## What it cannot tell you
+
+It measures understanding, and not survival. A settlement can understand floods perfectly well and still have no
+drains.
+
+That is my main worry about it. If the way in is education, then the people who have to change are the ones in the
+shacks. The paper says itself that poor drainage and housing put them at risk. Ask who would build the drains.
+
+Every loop reinforces, so the picture has no limits in it. And most of the voices are young. Older residents may
+have seen more fires.
+:::
+
+::: {.prompts}
+## To write or talk about
+
+- In your work, where is "raise awareness" the answer? What would have to be built if it were not?
+- What do people you serve already know about getting through a crisis? How would you find out?
+- Turn three things people told you this month into something that can go up or down. What got lost?
+:::
+
+::: {.sources}
+## Sources
+
+- Onyeagoziri OJ, Shaw C, Ryan T (2021), A system dynamics approach for understanding community resilience to disaster risk. *Jàmbá: Journal of Disaster Risk Studies* 13(1), a1037, [doi 10.4102/jamba.v13i1.1037](https://doi.org/10.4102/jamba.v13i1.1037). Open access under a Creative Commons Attribution license.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 11: Where to push](../system/11-where-to-push.qmd). Whether awareness is a strong place to push.
+- [The maps 8: Build a causal loop diagram, step by step](../maps/08-build-a-loop-diagram.qmd). Naming things so that they can go up or down.
+- [The maps 5: Community asset map](../maps/05-asset-map.qmd). Starting from what people have.
+- [Trying things 4: Support or strengthen](../trying/04-support-or-strengthen.qmd). Supporting people or changing what surrounds them.
+:::

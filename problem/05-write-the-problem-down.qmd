@@ -1,0 +1,128 @@
+---
+title: "Write the problem down"
+subtitle: "The problem 5"
+description: Seven ways a problem statement goes wrong, and a sentence that leaves room for the obstacle.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How the wording of a problem picks the answer before anyone has looked for one.
+- Seven ways a problem statement goes wrong, with a question to catch each.
+- A sentence frame that puts the obstacle in the sentence, so the person does not carry the blame.
+:::
+
+## A sentence that sounds fine
+
+> This neighborhood does not have a grocery store.
+
+It may well be true. It is also an order for a grocery store. The answer is already inside the
+problem, and nobody has been asked anything yet.
+
+Elizabeth Benninger and her colleagues studied food access in Cleveland, Ohio. They describe how the
+phrase "food desert" does the same work. It says the problem is a lack of nearby fresh food, so the
+projects that follow tend to be stores. They point to several studies in which projects like these did
+not improve health equity.
+
+Then the team interviewed 22 people who lived in, sold food in, or made decisions about the city's
+historically redlined neighborhoods. Safety kept coming up. Residents wanted to eat better, and they
+did not feel safe leaving home to do it. A sentence about a missing store has nowhere to put that.
+
+## Seven ways it goes wrong
+
+This list comes from *The Problem with Problems*, by Christine Ortiz's Equity Meets Design. Lauren
+Fidelak, Liz Chen and Cristina Leos taught it in HBEH 748 at UNC Chapel Hill. The questions below are
+in my words, and so is the reading of the grocery sentence.
+
+| What goes wrong | Ask yourself | The grocery sentence |
+|---|---|---|
+| The problem is a missing solution | Have I named the thing I already want to do? | Yes. It asks for a store. |
+| There are no people in it | Who lives with this? Who keeps it going? | It names neither. |
+| It blames the people living with it | Do I describe them by what they lack? | No. "Residents make poor choices" would. |
+| It treats a symptom as the cause | If I fixed this, would it come back? | It could. It never asks why there is no store. |
+| It stops at individuals | Which rules, institutions or beliefs are at work? | None are mentioned. |
+| It has no history | How did it get this way? | It starts today. In Cleveland, redlining and disinvestment came first. |
+| It is about everyone | Which group do I mean? | Anyone in the neighborhood, so no one in particular. |
+
+You will not clear all seven on the first try. The list is most useful on a sentence you already like.
+
+## A sentence that holds the obstacle
+
+The equityXdesign collaborative (Caroline Hill, Michelle Molitor and Christine Ortiz) published a frame
+with four parts.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 330" role="img" aria-labelledby="pf-t pf-d">
+<title id="pf-t">The four parts of the problem frame</title>
+<desc id="pf-d">Four stacked boxes read top to bottom. Someone needs a way to do something. Because of what they value. Surprisingly, there is already some effort to meet the need. But an institution or a social barrier is in the way. The last box is highlighted.</desc>
+<style>.pb{fill:var(--fig-panel);stroke:var(--fig-rule)}.pk{font-weight:700;font-size:17px}.pv{font-size:15.5px}</style>
+<g>
+<rect class="pb" x="4" y="4" width="372" height="68" rx="6"/><text class="pk" x="20" y="32">Someone needs a way to</text><text class="pv" x="20" y="55">do something that matters to them,</text>
+<rect class="pb" x="4" y="88" width="372" height="68" rx="6"/><text class="pk" x="20" y="116">because</text><text class="pv" x="20" y="139">of what they value or believe.</text>
+<rect class="pb" x="4" y="172" width="372" height="68" rx="6"/><text class="pk" x="20" y="200">Surprisingly,</text><text class="pv" x="20" y="223">somebody already means to meet that need,</text>
+<rect x="4" y="256" width="372" height="68" rx="6" fill="var(--fig-panel)" stroke="var(--ok-vermil)" stroke-width="2.5"/><text class="pk" x="20" y="284">but</text><text class="pv" x="20" y="307">an institution or a social barrier is in the way.</text>
+</g></svg>
+```
+
+The frame, after equityXdesign (2016). The last box is where the institution goes.
+:::
+
+Here is the Cleveland problem in that frame. The wording is mine, and the facts are from the study.
+
+> Residents of Cleveland's historically redlined neighborhoods need a way to buy fresh food and get
+> home safely, because they want to eat better and to stop worrying about the trip. Surprisingly,
+> some neighbors already run block clubs and safety committees, but the public response they see most often
+> is incarceration, which leaves families poorer.
+
+Read it against the table. It names people. It points at an institution. It does not tell you what to
+build. It still leaves someone out, because the store owners who were robbed are in the study and not
+in the sentence.
+
+The "because" is the part you cannot write from your desk. Someone has to have told you.
+
+## Expect the question to change
+
+HBEH 748 pairs the statement with Frame Your Design Challenge, a method IDEO.org publishes. You turn
+the problem into a question, name the outcome you want, list the constraints, and sketch a few possible
+answers. The last step asks whether the question still fits. If the answers all look alike, go back and
+check whether one of them was hiding in the question.
+
+## Where it breaks
+
+A better sentence is still written by somebody. The equityXdesign authors warn that whoever frames the
+problem brings their own bias to it. They ask that people who live with the problem help find its
+causes. A statement that passes all seven questions, written by staff alone, has not met that test.
+
+The seven questions also pull against each other. Adding the institutions and the history makes the
+sentence longer. Naming one group makes it narrower. You are choosing what to leave out, so say what
+you left out and why.
+
+::: {.prompts}
+## To write or talk about
+
+- Open the last grant you submitted and read the need statement aloud. Is the problem written as the
+  absence of the thing you asked money for?
+- In that same statement, find every person or group. Who keeps the problem going, and are they in
+  there?
+- Now look for the "because". Who told you what those people value? Write down a name, or write
+  "nobody yet".
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 2, UNC Chapel Hill, 2023, slides 29 to 37.
+- Equity Meets Design, [*The Problem with Problems*](https://shop.equitymeetsdesign.com/products/problem-with-problems-workbook), the source of the seven problems.
+- equityXdesign (2016), [Racism and inequity are products of design. They can be redesigned](https://medium.com/@equityXdesign/racism-and-inequity-are-products-of-design-they-can-be-redesigned-12188363cc6a).
+- Benninger E, Donley G, Schmidt-Sane M, and others (2021), Fixes that fail: a system archetype for examining racialized structures within the food system. *American Journal of Community Psychology*, [doi 10.1002/ajcp.12534](https://doi.org/10.1002/ajcp.12534).
+- IDEO.org (2015), *The Field Guide to Human-Centered Design*, p. 31.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 6: Fixes that fail](../system/06-fixes-that-fail.qmd). The same Cleveland study, and what its authors found when they followed the safety problem around.
+- [The system 2: The iceberg](../system/02-the-iceberg.qmd). A way to check which level your sentence is written at.
+- [The people 4: Who is at the table](../people/04-who-is-at-the-table.qmd). Where the "because" comes from.
+:::

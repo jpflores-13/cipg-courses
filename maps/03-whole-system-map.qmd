@@ -1,0 +1,95 @@
+---
+title: "Whole system map"
+subtitle: "The maps 3"
+description: >-
+  Every program for one group of people in one table, filled in by the people who run them.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Seven questions that fit on one row.
+- When this is the right first map.
+- How to read a finished table.
+:::
+
+## Who is doing what?
+
+A county has eleven programs for families with young children. A pediatrician knows two of them. She refers
+everybody to those two, and both have waiting lists.
+
+A whole system map is the least clever tool on this site, and one of the most useful. It is a table. Each
+partner fills in one row for a program it runs.
+
+HPM 797 suggests it for the start of work across several partners or sectors, when no one can yet say who does
+what.
+
+## Seven columns
+
+| Question | What you are after |
+|---|---|
+| What is the program? | One to a row |
+| Who exactly is it for? | Age, place, income, diagnosis |
+| Where does it happen? | Home, clinic, school, online |
+| When? | What gets someone in, how often, what ends it |
+| Who delivers it? | The person the family meets |
+| What are the outcomes? | What changes for them |
+| Who pays? | The fund, and when it ends |
+
+First agree on the group of people. "Children from birth to five in this county" will work. "Families" will not.
+
+Send the table before the meeting so that people can ask a colleague. Then read it out together.
+
+## What the finished table shows
+
+Read it by column.
+
+**For whom.** Mark the ages and places nobody covers. Gaps are easier to see than you expect. They tend to be at
+the edges, where someone turns three and one program ends.
+
+**When.** Look at what gets people in. If every program needs a referral, a family with no doctor cannot reach
+any of them.
+
+**Who pays.** Several rows with the same fund and the same end date are one decision away from being empty.
+
+Read it by row last. Two alike are not always waste. They may serve people who do not trust each other's
+buildings.
+
+## What others did with it
+
+Kentucky's early childhood map helped providers know where to send people. Louisiana was building screening and
+early help for young children. Maryland wanted shared standards for coordinating care, and turned the table into
+a survey. One person answered for each organization. They added questions about referrals, partners, and what
+people most wanted to see change.
+
+A survey reaches more organizations. A meeting gets them talking. Maryland had a whole state to cover.
+
+## Where it breaks
+
+It shows programs and nothing else. An aunt who takes in three cousins is not a program. Neither is a church
+that pays electric bills. If you stop here, you will think a neighborhood is empty when it is not. The
+[asset map](../maps/05-asset-map.qmd) is the remedy.
+
+It is out of date the day after you finish. Give it an owner and a month in the year when it gets checked.
+
+::: {.prompts}
+## To write or talk about
+
+- How many programs in your area serve the same people you do? How many could you describe to a parent?
+- Where does one program end and the next not begin? Who falls there?
+- Which three rows in your county would vanish if one fund ended?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 4, slides 65 to 73, and session 8, slides 40 to 45, UNC Chapel Hill, 2024.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The maps 5: Community asset map](../maps/05-asset-map.qmd). What a list of programs leaves out.
+- [Working together 2: Collective impact](../together/02-collective-impact.qmd). What this table is often a first step toward.
+- [The maps 4: Process flow diagram](../maps/04-process-flow.qmd). Following one person between the rows.
+:::

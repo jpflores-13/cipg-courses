@@ -1,0 +1,106 @@
+---
+title: "Staff and volunteers"
+subtitle: "The organization 13"
+description: >-
+  Fair pay keeps people from being unhappy. It does not, by itself, make them want to stay.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Two lists that explain why a raise did not fix it.
+- Eight things a volunteer program needs.
+- Four kinds of volunteer, and why it matters which you have.
+:::
+
+## The exit interview
+
+She said it was the commute. You wrote down "commute". Six months later you hear that she drives farther to the new
+job.
+
+Frederick Herzberg found that what makes people unhappy at work and what makes them want to be there are two
+different lists. You cannot fix the second by fixing the first.
+
+| Without these, people are unhappy | These make people want to be there |
+|---|---|
+| Fair pay | Achieving something |
+| Decent conditions | Being recognized for it |
+| Sensible policies | The work itself |
+| Getting on with your manager and colleagues | Responsibility |
+| Security | Growing, and moving up |
+
+Nonprofits often rely on the right-hand list. The work matters, so people put up with the rest. For a while. Then
+the left-hand list catches up, and they go, and they say it was the commute.
+
+So do both. Get the left to "good enough", in actual dollars. Then look at the right. A person who has done the same
+job well for four years and has been given nothing new to be responsible for is already reading the listings.
+
+## Ask while they are still here
+
+Do not wait for the exit interview. Ask people twice a year what made them glad they work here, what nearly made
+them leave, and what they want to be doing in two years. Then do something about one of their answers, soon enough
+that they can see the link.
+
+People differ. The class covers David McClelland, who found that some of us are driven by achievement, some by
+belonging, and some by influence. The reward that thrills one person will embarrass another.
+
+## Volunteers are not free
+
+They need someone's time, a desk, a plan, and thanks. Work by Jeffrey Brudney and by Steve McCurley and Rick Lynch
+points to eight things that good programs do.
+
+1. Work out whether you need volunteers, and for what.
+2. Decide who runs it.
+3. Write descriptions of the jobs.
+4. Have policies.
+5. Pay for it.
+6. Recruit and choose people as carefully as staff.
+7. Train them.
+8. Set goals, give feedback, and thank people.
+
+If you read that and thought that it sounds like employing people, that is the point.
+
+## Who is volunteering?
+
+| Kind | Example | What they need |
+|---|---|---|
+| One time | A park cleanup | A clear job and a snack |
+| Now and then | Every December | A call in October |
+| Regular | Tuesdays, for six years | Trust, and more to do |
+| Required | School or court hours | Respect, and a real task |
+
+The first two are growing in number, by many accounts, and many programs are still built for the third. Look at one
+role that needs a year's commitment. Could it be cut into pieces that take an afternoon?
+
+## Where it breaks
+
+"Meaningful work" gets used as a reason to pay less. When someone says that people are not here for the money, look
+at who is saying it.
+
+Volunteers can also cover for a job that ought to exist. If the program would stop without one unpaid person, you
+have an employee whom you are not paying.
+
+Employment law is not on this page. It changes by state and by year. Ask someone who knows yours.
+
+::: {.prompts}
+## To write or talk about
+
+- Why did the last good person leave? How do you know?
+- Who on your team has been doing the same job, well, for years? What could you hand them?
+- What would break if your most loyal volunteer moved away?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 10, UNC Chapel Hill, 2025, slides 9 to 12 and 20 to 30. The slides cite Herzberg (1968), Brudney (2016), McCurley and Lynch (2006) and Worth.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The organization 8: Five kinds of capacity](../organization/08-five-kinds-of-capacity.qmd). Organizational capacity, in full.
+- [The system 7: Shifting the burden](../system/07-shifting-the-burden.qmd). When one person holds it all up.
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). Asking so that you find out.
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). Why there is no money for the left-hand list.
+:::

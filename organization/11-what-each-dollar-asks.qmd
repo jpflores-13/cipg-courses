@@ -1,0 +1,104 @@
+---
+title: "What each dollar asks for"
+subtitle: "The organization 11"
+description: >-
+  Gifts, fees, grants and contracts each want something. Know what before you say yes.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What each kind of money expects.
+- Two theories that explain why missions bend.
+- How to say no, or yes with your eyes open.
+:::
+
+## The after-school program that became a testing program
+
+A literacy group ran book clubs. It won a large grant that required reading scores every six weeks. Within two
+years, the clubs were test preparation. Children stopped coming for fun, because it was not fun. Everyone had
+acted in good faith. The scores went up a little.
+
+Money comes with a shape, and organizations take on the shape of what they are filled with.
+
+## What each one asks
+
+| Money | What it asks of you | Watch for |
+|---|---|---|
+| Gifts | Thanks, and a sense that it mattered | Going where donors' hearts are |
+| Foundation grants | A project, a report, something new | An end date |
+| Government grants | Rules, records, public purpose | Slow payment |
+| Government contracts | A set service, on time, to a measure | Losing the right to change it |
+| Fees and sales | Something people will pay for | Drifting to those who can |
+| Company sponsorship | Their name beside yours | What the name will come to mean |
+
+National figures used in class, for 2019, may surprise you. Fees from private sources made up 49% of income across
+the sector. Government grants and contracts were nearly 32%. Gifts from individuals were under 9%, and
+foundations under 3%. Hospitals and universities weigh heavily in totals like these, so your own mix may look
+nothing like it.
+
+## Why missions bend
+
+**Resource dependence.** You depend on whoever supplies what you cannot do without. That gives them power,
+whether or not they use it.
+
+**Goal displacement.** Slowly, what pleases the supplier becomes the goal.
+
+There is also a pull to look alike. Organizations in the same field grow similar because of rules they all face,
+because they copy whoever seems successful, and because their staff trained in the same places. The word for it is
+isomorphism. It is why every website says "innovative".
+
+## A grant is three things
+
+The [Five Rs](../system/05-the-five-rs.qmd) help here. A grant is a resource. It is also a relationship, with a person who has a boss.
+And it is a set of rules. Before you accept one, fill in all three. If the relationship is poor and the rules do
+not fit, no amount of money makes it a good grant. This use of the framework is mine.
+
+## Government money
+
+A grant gives you money for a public purpose. A contract buys a service from you. A cooperative agreement sits
+between them, with both sides working on it.
+
+In a contract, the agency has the money, and you have the skill. It can never see everything you do. You have
+values of your own. So it writes rules, and you live with them. If you understand that worry, you can often answer
+it with a phone call every month, which is lighter than another report.
+
+## Before you say yes
+
+1. Would we do this work if nobody paid us to?
+2. What will it cost beyond what it pays?
+3. What will we have to stop?
+4. Who will we be when it ends?
+
+If you have several sources, none can bend you alone. But remember the [second proverb](../organization/09-read-a-budget.qmd). Each
+one costs something to have.
+
+## Where it breaks
+
+Turning money down is easier with money in the bank. It is unkind to lecture a small group about mission drift when
+rent is due.
+
+And not all bending is bad. A funder who insisted that you talk to parents may have been right.
+
+::: {.prompts}
+## To write or talk about
+
+- Which funder has changed what you do? Would you have made the change anyway?
+- What would you turn down? Has your board ever agreed on that, in writing?
+- Which part of your work exists because of a grant that ended years ago?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 2, slides 51 to 53, week 12, slide 10, and week 13, slides 5 to 34, UNC Chapel Hill, 2025. Income figures are from the National Council of Nonprofits (2019), as shown in week 12.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The organization 12: Ask for money](../organization/12-ask-for-money.qmd). Asking individuals.
+- [The Five Rs 2: Ask the questions](../five-rs/02-ask-the-questions.qmd). Three questions about one grant.
+- [The organization 7: Strategy before the plan](../organization/07-strategy-before-the-plan.qmd). Deciding what you will not do.
+- [The system 8: Limits to growth, and success to the successful](../system/08-limits-to-growth.qmd). Why the same groups keep winning.
+:::

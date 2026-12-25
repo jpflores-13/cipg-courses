@@ -1,0 +1,99 @@
+---
+title: "Ground rules"
+subtitle: "Working together 4"
+description: >-
+  Five beliefs to walk in with, and a way to set rules people will keep.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- The mindset that makes disagreement useful.
+- How to write ground rules that are not wallpaper.
+- What to do the first time one is broken.
+:::
+
+## "Be respectful"
+
+It was on the flip chart at the start of every meeting. Everyone was respectful. Nobody said that the plan was
+not going to work until it did not.
+
+Ground rules fail because they describe manners. What a hard conversation needs is a way of thinking about the
+other people in it.
+
+## Five beliefs
+
+Roger Schwarz, who writes about how teams work, sets out five assumptions. HPM 797 uses them to start
+collaborations. In my words:
+
+1. I know some things, and so do you.
+2. You may see something that I have missed.
+3. I might be part of the problem.
+4. When we differ, there is something to learn.
+5. You can disagree with me and still mean well.
+
+The third is the hard one. Most of us walk into a partnership with a clear idea of whose fault things are. If
+your funder is slow, have you been sending them late reports? If parents do not come, what happened the last
+time they did?
+
+Try saying it aloud, with an example, early in the meeting. "I think we have made this harder by changing the
+form twice." When the person with the most power goes first, others can.
+
+## Rules that do something
+
+A useful rule tells you what to do at a particular moment. Compare them.
+
+| Wallpaper | Does something |
+|---|---|
+| Be open | If you disagree, say so here and not in the parking lot |
+| Respect everyone's time | We end at 3, even if we are not finished |
+| No jargon | Anyone can ask what an acronym means, and we thank them |
+| Share the air | If you have spoken twice, wait for two others |
+| Assume good intent | Say what you heard before you answer |
+
+The table is mine. The point behind it is from the class, which asks three questions. Which rules are already at
+work here, spoken or not? Which ones matter most? Which ones that we have are doing harm?
+
+That last question is worth an hour. Many groups have a silent rule, such as "we do not bring up the money", that
+runs everything.
+
+## Make them together
+
+Rules handed out by the host belong to the host. Ask each person to finish a sentence: "I do my best work in a
+group when…". Build from those. Five is plenty.
+
+Then agree on what happens when one gets broken, because it will. Pick a phrase anyone can use, such as "can we
+go back to rule two?" The first time it is used on the most senior person in the room, and that person says
+thank you, you have ground rules.
+
+## Where it breaks
+
+"Assume good intent" can be used to silence someone who has been harmed. Intent and effect are different things,
+and both can be talked about.
+
+The five beliefs also suppose that people are more or less equal in the room. When one partner pays the others,
+saying "I might be part of the problem" is much safer for some than for others. Whoever holds the money should
+go first.
+
+::: {.prompts}
+## To write or talk about
+
+- What is the unwritten rule in your group that everyone follows? Who does it protect?
+- Think of a partner you find difficult. What might you be doing that makes it worse?
+- Which ground rule did your group agree to and never use? What would it take to use it once?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 9, slides 65 to 69, and session 11, slide 13, UNC Chapel Hill, 2024.
+- Schwarz R (2013), [*Eight Behaviors for Smarter Teams*](https://www.csu.edu.au/__data/assets/pdf_file/0008/917018/Eight-Behaviors-for-Smarter-Teams-2.pdf). Roger Schwarz & Associates.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 3: What a working collaboration has](../together/03-what-a-collaboration-has.qmd). Where this fits.
+- [The organization 3: Who governs and who manages](../organization/03-who-governs.qmd). The same trouble between a board and a director.
+- [The system 2: The iceberg](../system/02-the-iceberg.qmd). Beliefs that hold a system in place.
+:::

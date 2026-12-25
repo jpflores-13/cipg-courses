@@ -1,0 +1,106 @@
+---
+title: "Say it to someone"
+subtitle: "The organization 14"
+description: >-
+  Decide who you are talking to before you decide what to say. And write the crisis statement on a calm day.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Three ways of thinking about an audience. Two of them are about you.
+- A four-letter check for any message.
+- What decides how much a crisis will hurt.
+:::
+
+## "Raising awareness"
+
+The campaign had a hashtag, a logo and a video. It was meant for the general public. The general public did not
+notice.
+
+There is no general public. There is a school secretary who decides which flyers go home. There is a landlord with
+three units. You can talk to each of those. You cannot talk to both at once.
+
+## Three mindsets
+
+The class describes three ways organizations think.
+
+**The product.** We made something good. People will come.
+
+**The sale.** Ours is the best. Let us tell them.
+
+**The audience.** Who are they? What do they worry about? What do they hope for?
+
+The first two begin with you. Nonprofits are prone to the first, because the work is so obviously good.
+
+So fill in the third. Pick one kind of person. Write what they worry about at eleven at night. Write what they
+would have to believe before they did what you ask. Then write your message. You will find that most of the
+sentences you had ready were about your organization.
+
+Marketing in a nonprofit serves the mission. It is there to help people do something, such as get a test, sign up,
+or give. If you cannot say what you want someone to do, you are not ready to write.
+
+## CRAM
+
+A check for anything you send. Does it
+
+- connect with what they already care about?
+- promise them something they want?
+- ask them to do one thing?
+- stay with them?
+
+"Learn more" is not one thing. "Text SHOTS to this number by Friday" is.
+
+::: {.callout-tip appearance="simple"}
+## Try it on this
+
+"Our organization is committed to promoting health equity through innovative community partnerships." It connects
+with nobody, offers nothing, asks for nothing, and has left your head already.
+:::
+
+## Before the crisis
+
+It will come. A driver has an accident. A staff member is arrested. A photograph is misread.
+
+There are two jobs, and different people should do them. **Managing** the crisis is dealing with what happened.
+**Communicating** is telling people about it. If one person has both, one will be done badly.
+
+How much it hurts depends on three things. How far were you responsible? Has it happened before? What did people
+think of you already?
+
+You cannot change the first on the day. You can work on the other two now, in ordinary weeks.
+
+Decide these four things on a calm afternoon. Who speaks? Who gets called first, and in what order? What do we say
+in the first hour, when we do not know much? Who checks on the people who were hurt? The four are mine. Put the
+fourth at the top.
+
+## Where it breaks
+
+Choosing an audience means leaving people out, and it matters who. If every message is in English and online, you
+have chosen.
+
+Good communication can also cover for a poor program. If you are getting better at describing the work, check that
+you are getting better at the work.
+
+::: {.prompts}
+## To write or talk about
+
+- Who, by name or by job, did your last newsletter want to reach? What did it ask them to do?
+- Read your home page as the person you most want to reach. What is the first sentence about?
+- If something went wrong tonight, who would speak for you at eight tomorrow morning? Do they know?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 11, UNC Chapel Hill, 2025, slides 4 to 18.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). Finding out what they worry about.
+- [The organization 12: Ask for money](../organization/12-ask-for-money.qmd). The same thing, with a number in it.
+- [The organization 15: Advocacy and lobbying](../organization/15-advocacy-and-lobbying.qmd). Talking to people who make the rules.
+- [Trying things 1: Prototype early](../trying/01-prototype-early.qmd). Testing a message on brown paper first.
+:::

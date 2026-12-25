@@ -1,0 +1,110 @@
+---
+title: "What makes a problem hard"
+subtitle: "The problem 1"
+description: >-
+  Many parts is one kind of difficulty. Parts that change each other over time is another, and it needs a different response.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Two kinds of complexity, and why the second one catches good people out.
+- Seven signs that your problem has the second kind.
+- Why the obvious answer can feed the problem it was meant to solve.
+:::
+
+## A problem with an obvious answer
+
+Infants are being born exposed to drugs, and people want it to stop. One line of thinking runs like
+this. There are no consequences for the mothers. Add consequences, and the number will fall.
+
+Kristen Hassmiller Lich shows her students where that line can lead. New penalties become law. Women
+who are using drugs learn that a clinic visit could cost them their child. They trust doctors less, so
+fewer of them get treatment. More infants are born exposed. That brings calls for tougher penalties.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 360 330" role="img" aria-labelledby="p1-t p1-d">
+<title id="p1-t">A penalty that feeds its own problem</title>
+<desc id="p1-d">Four boxes in a circle, each leading to the next. More infants born exposed leads to more penalties. More penalties lead to less trust in doctors. Less trust leads to fewer women in treatment. Fewer women in treatment leads back to more infants born exposed.</desc>
+<defs><marker id="p1m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<style>.pa{fill:var(--fig-panel);stroke:var(--fig-rule)}.pt{font-size:15px;text-anchor:middle}</style>
+<rect class="pa" x="95" y="6" width="170" height="54" rx="6"/><text class="pt" x="180" y="29">More infants</text><text class="pt" x="180" y="48">born exposed</text>
+<rect class="pa" x="214" y="136" width="142" height="54" rx="6"/><text class="pt" x="285" y="159">More penalties</text><text class="pt" x="285" y="178">for mothers</text>
+<rect class="pa" x="95" y="268" width="170" height="54" rx="6"/><text class="pt" x="180" y="291">Less trust</text><text class="pt" x="180" y="310">in doctors</text>
+<rect class="pa" x="4" y="136" width="142" height="54" rx="6"/><text class="pt" x="75" y="159">Fewer women</text><text class="pt" x="75" y="178">in treatment</text>
+<g fill="none" stroke="var(--ok-vermil)" stroke-width="2.5"><path d="M268 38C292 50 300 85 296 132" marker-end="url(#p1m)"/><path d="M294 194C296 240 290 275 269 292" marker-end="url(#p1m)"/><path d="M92 292C68 278 62 240 66 194" marker-end="url(#p1m)"/><path d="M64 132C60 85 68 50 91 38" marker-end="url(#p1m)"/></g>
+</svg>
+```
+
+A possible story, drawn as a loop. After Kristen Hassmiller Lich, HPM 797, session 1.
+:::
+
+This is a possible story and not a study result. Its use is to show how a reasonable step can come back
+around. The straight-line version never asks what the mothers will do next.
+
+## Two kinds of complexity
+
+Detail complexity means there are many parts. Think of every office a family with a disabled child
+deals with. It is hard to hold in your head, but it stays still while you study it. A good list or a
+map helps a great deal.
+
+Dynamic complexity means the parts act on each other, over time. The effect of what you do depends on
+what everyone else does in reply. A list will not help much here, because the list changes as you act.
+
+Most hard social problems have both. The mistake is to treat the second kind as if it were the first,
+and answer it with a longer list.
+
+## Seven signs
+
+John Sterman describes what makes a problem dynamically complex. Hassmiller Lich teaches from his 2006
+paper. In plain terms, look for these.
+
+1. The problem keeps changing.
+2. There is a wait between what you do and what happens.
+3. Something builds up, such as debt, a waiting list or distrust.
+4. A small push does nothing for a while, and then a lot.
+5. An effect circles back and becomes a cause.
+6. Several groups want different things, and each one's choices change the others' options.
+7. Past fixes had effects nobody planned.
+
+You do not need all seven. Two or three are enough to make a straight-line plan risky.
+
+## What to do about it
+
+Naming the kind of complexity tells you what help to look for. Detail complexity calls for a good
+inventory. Dynamic complexity calls for a picture of how the parts affect each other, and
+[drawing that loop](../system/04-draw-the-loop.qmd) is a skill you can learn in an afternoon.
+
+It also changes what you ask before you act. Next to "Will this work?" put a second question. "Who will
+do something different because of this, and what will that do to us?"
+
+## Where it breaks
+
+The label can become an excuse. Calling a problem complex does not settle anything, and some problems
+really are simple. A broken heater is a broken heater. Try the simple answer first when you can test it
+quickly and undo it cheaply.
+
+::: {.prompts}
+## To write or talk about
+
+- Take a decision your organization made in the last two years. Who changed what they were doing because of it, and did anyone expect them to?
+- Read the seven signs again with your hardest current problem in mind. Which two fit best, and what did you see that tells you so?
+- What is building up in your work right now that nobody is counting?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 1, UNC Chapel Hill, 2024, slides 22 to 32, and session 5, slide 6.
+- Sterman JD (2006), Learning from evidence in a complex world. *American Journal of Public Health* 96(3), 505–514, [doi 10.2105/AJPH.2005.066043](https://doi.org/10.2105/AJPH.2005.066043). Used here as cited in session 5.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The problem 2: Wicked, messy, adaptive](../problem/02-wicked-messy-adaptive.qmd). Three more words for hard problems, and what each one points at.
+- [The problem 3: Match the response to the problem](../problem/03-match-the-response.qmd). What to do first, depending on the kind of problem.
+- [The system 4: Draw the loop](../system/04-draw-the-loop.qmd). How to draw the circle on this page for your own work.
+- [The system 6: Fixes that fail](../system/06-fixes-that-fail.qmd). The most common way a reasonable step comes back around.
+:::

@@ -1,0 +1,102 @@
+---
+title: "Use it to watch for change"
+subtitle: "The Five Rs 4"
+description: >-
+  Changing one R is not the same as changing the system. Watch all five.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Why your numbers can be good while nothing has shifted.
+- Three ways to notice change.
+- Twenty years of family planning in Nicaragua, seen through the Five Rs.
+:::
+
+## The trained nurses
+
+A project trains 200 nurses. The report says 200 nurses were trained. Two years on, patients wait as long as
+they did.
+
+The project improved a role. Nothing else moved. The clinics still had no transport budget, and the rule about
+who may prescribe was the same.
+
+USAID's note says it plainly. Changing a single R is unlikely to change the system. System change shows up when
+several of them shift and start to act on each other.
+
+## Watch for all five
+
+After you act, go round the Rs again. For each one, ask what is different, and then ask whether one change has
+set off another.
+
+| | A sign that something moved |
+|---|---|
+| Results | More of the result, and somebody is asking for it to continue |
+| Roles | A job is being done by someone who will still be here next year |
+| Relationships | People call each other without you |
+| Rules | A new practice has been written down, or an old one is openly ignored |
+| Resources | Money or time is coming from a new place |
+
+The examples in the table are mine. The habit of checking all five is the framework's.
+
+## Three ways to notice
+
+The note sorts methods into three kinds, and says you will probably need more than one.
+
+**Pictures.** Draw the [loop diagram](../system/04-draw-the-loop.qmd) or the [network map](../maps/06-network-map.qmd) again and compare it with the
+first.
+
+**Stories.** Ask people inside the system what has changed and what they think did it. They see things your
+indicators were not built for.
+
+**Numbers.** Pick a few that follow the system and not just your program.
+
+Whichever you choose, ask people in the system whether you are measuring what matters to them.
+
+## Nicaragua, over twenty years
+
+In the early 1990s, family planning in Nicaragua was run by donors. By the time of USAID's note it was led by
+the country and mostly paid for itself. Staff went back and took a picture of the system at several points
+along the way, using the Five Rs each time.
+
+Three things stood out.
+
+Relationships came first. Committees on contraceptive supply began in 1999 and brought different groups into
+a working coalition. That coalition later shaped the national supply plans of 2006 and 2009. The early work on
+relationships would have looked like a lot of meetings.
+
+People valued the result. Demand grew, and politicians felt it. In time, support for family planning was part of
+the platform of both political parties.
+
+Some of it could not be explained. Certain efforts clearly led to others, and some did not have a clear path.
+The authors took that as a reason to try several things and keep watching.
+
+## Where it breaks
+
+The Nicaragua review was done by the agency that paid for the work, looking back. That is a good way to learn
+and a weak way to prove. It cannot say what would have happened without them.
+
+System change is also slow. A funder with an eighteen-month grant may want to know what to look at in month
+nine. Relationships are an honest answer, since they often move first.
+
+::: {.prompts}
+## To write or talk about
+
+- Which R did your last project change? Which ones did it assume would follow?
+- Who in your system now calls whom, without you? Was that true a year ago?
+- What would you have to see to believe your work will last when you leave?
+:::
+
+::: {.sources}
+## Sources
+
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, pp. 14 and 16 to 19.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Trying things 6: Act, then listen again](../trying/06-act-then-listen.qmd). What to do with what you notice.
+- [The organization 6: What changed because of you](../organization/06-what-changed.qmd). Outputs, outcomes and what your program can claim.
+- [Trying things 4: Support or strengthen](../trying/04-support-or-strengthen.qmd). The difference between supporting a system and strengthening it.
+:::

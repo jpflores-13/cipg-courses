@@ -1,0 +1,110 @@
+---
+title: "Limits to growth, and success to the successful"
+subtitle: "The system 8"
+description: >-
+  Growth meets a limit, or one group's growth is paid for by another's. Pushing harder is the wrong answer to both.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Why the effort that made you grow stops working.
+- How early luck turns into permanent advantage.
+- What to do in each case.
+:::
+
+## Nothing changed, and it stopped working
+
+For three years a program doubles. Word spreads, volunteers bring friends, and funders call. In the fourth
+year it stalls. The director does more of what worked. More outreach, more events. The numbers do not move,
+and people start to quit.
+
+In a system, growth has an engine and a brake. The engine is a reinforcing loop. The brake is a balancing
+loop, and it was there all along.
+
+## Limits to growth
+
+At the Jatiluhur reservoir in Indonesia, better harvests led farmers to plant more land. More land gave
+bigger harvests. That was the engine. Every new field also needed water, and the reservoir is one
+reservoir. Planting more cannot make more water.
+
+The generic story, as isee systems tells it, goes in three parts. First there is a boom, and everyone
+credits the effort. Then things slow for no clear reason. Then people push harder on what used to work, and
+the pushing uses up the limit even faster.
+
+The way out is to leave the engine alone and look for the brake. What is the one thing you would run out of
+first? It is often something nobody put in the plan. The attention of one good supervisor. Parking. Trust.
+Then either raise the limit or slow down on purpose while you do. In the reservoir's case, one suggestion was
+drip irrigation, which grows more with the same water.
+
+## Success to the successful
+
+The second pattern has two parties and one source. Homes and factories both grow on the reservoir's power.
+Whichever grows faster claims more of it, and that helps it grow faster still.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 390 230" role="img" aria-labelledby="su-t su-d">
+<title id="su-t">Success to the successful</title>
+<desc id="su-d">Two groups, A and B, share one source in the middle. A's success gives A a larger share, which leads to more success for A. The same share is taken from B, which leads to less success for B, which leads to a smaller share for B.</desc>
+<defs><marker id="sua" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-green)"/></marker><marker id="sub" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<style>.ub{fill:var(--fig-panel);stroke:currentColor;stroke-width:1.4}.ut{font-size:15px;text-anchor:middle}</style>
+<rect class="ub" x="132" y="84" width="126" height="60" rx="6"/><text class="ut" x="195" y="109" style="font-weight:700">Who gets</text><text class="ut" x="195" y="129" style="font-weight:700">the next share</text>
+<rect class="ub" x="4" y="88" width="80" height="52" rx="6"/><text class="ut" x="44" y="110">A does</text><text class="ut" x="44" y="129">well</text>
+<rect class="ub" x="306" y="88" width="80" height="52" rx="6"/><text class="ut" x="346" y="110">B does</text><text class="ut" x="346" y="129">poorly</text>
+<g fill="none" stroke-width="2.5"><path d="M48 84C70 34 140 30 176 80" stroke="var(--ok-green)" marker-end="url(#sua)"/><path d="M176 148C140 200 70 194 48 144" stroke="var(--ok-green)" marker-end="url(#sua)"/><path d="M214 148C250 200 320 194 342 144" stroke="var(--ok-vermil)" marker-end="url(#sub)"/><path d="M342 84C320 34 250 30 214 80" stroke="var(--ok-vermil)" marker-end="url(#sub)"/></g>
+<g class="ut"><text x="112" y="26">more for A</text><text x="278" y="214">less for B</text></g>
+</svg>
+```
+
+Two loops through one shared source. A small early lead grows. Redrawn after Kim (2000).
+:::
+
+You see this in grants. An organization with a good first year hires a grant writer, which brings a better
+second year. The one next door had the same idea and a worse month. Five years later, the first one looks
+better run. It is, by now.
+
+The pattern makes luck look like merit. That matters when you are the one handing out the shares. If you fund
+"proven" organizations, ask who could afford to prove it.
+
+There are three ways to loosen it. Share the source by some rule other than past success. Give each party
+its own source. Or change the goal, so that A does well only if B does too.
+
+## Telling them apart
+
+If you alone have slowed down, look for a limit. If you have slowed down and someone near you is speeding
+up, look at what you both draw on.
+
+## Where it breaks
+
+Some growth should stop. A limit can be good news about how big a thing ought to be.
+
+The second pattern has several names. isee systems and Kim call it success to the successful. A paper from
+South Africa calls it relative achievement. The Jatiluhur study describes the competition for power and
+does not measure how the shares moved, so treat it as an illustration.
+
+::: {.prompts}
+## To write or talk about
+
+- What would your program run out of first if it doubled next year? Who already knows that?
+- Think of an organization that always gets the grant. What did it have in its first two years that others did not?
+- Where are you pushing harder on something that used to work? What would you do if you were told to push less?
+:::
+
+::: {.sources}
+## Sources
+
+- Bahri M (2020), Analysis of the water, energy, food and land nexus using the system archetypes. *Science of the Total Environment* 716:137025, [doi 10.1016/j.scitotenv.2020.137025](https://doi.org/10.1016/j.scitotenv.2020.137025).
+- isee systems, *Applying Systems Thinking and Common Archetypes to Organizational Issues*, module 6, "Limits to Success".
+- Onyeagoziri OJ, Shaw C, Ryan T (2021), A system dynamics approach for understanding community resilience to disaster risk. *Jàmbá: Journal of Disaster Risk Studies* 13(1), a1037, [doi 10.4102/jamba.v13i1.1037](https://doi.org/10.4102/jamba.v13i1.1037), on the relative achievement pattern.
+- Kim DH (2000), [*Systems Archetypes I*](https://thesystemsthinker.com/wp-content/uploads/2016/03/Systems-Archetypes-I-TRSA01_pk.pdf). Pegasus Communications, pp. 20 to 21 and 24 to 25. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The Jatiluhur reservoir](../cases/jatiluhur.qmd). Both patterns in one place.
+- [The organization 8: Five kinds of capacity](../organization/08-five-kinds-of-capacity.qmd). Finding out which capacity is your limit.
+- [The system 10: Tragedy of the commons, and growth and underinvestment](../system/10-tragedy-of-the-commons.qmd). What happens when nobody builds capacity, or nobody owns the source.
+- [The organization 11: What each dollar asks for](../organization/11-what-each-dollar-asks.qmd). How funding choices favor whoever is already ahead.
+:::

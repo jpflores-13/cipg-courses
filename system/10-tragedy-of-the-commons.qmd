@@ -1,0 +1,108 @@
+---
+title: "Tragedy of the commons, and growth and underinvestment"
+subtitle: "The system 10"
+description: >-
+  Everyone's gain drains what all of them share, or growth stalls because nobody built for it in time.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Why asking individuals to behave better rarely saves a shared resource.
+- How a slowdown gets used as the reason not to invest.
+- What to put in place before you need it.
+:::
+
+::: {.callout-tip appearance="simple"}
+## From outside the coursework
+
+My course files give these two patterns a line each. This page is based on Daniel Kim's *Systems Archetypes
+I*. The social-sector examples are mine, except the reservoir.
+:::
+
+## Tragedy of the commons
+
+Six agencies in a county want feedback from young people. Each runs its own survey, and each survey is
+short. The same four hundred teenagers get all six. By the third year they click through without reading.
+Now nobody has good data.
+
+No agency did anything wrong. Each took a little of something they all shared, which was the patience of
+those teenagers. Nobody owned it, so nobody saw it running out.
+
+Kim's storyline has two parts. Each person's action pays off for that person. Added together, the actions
+overload the shared thing, until it stops paying off for anyone.
+
+The farmers at the [Jatiluhur reservoir](../cases/jatiluhur.qmd) are a harder case. Every new fish cage earned its
+owner money. All the cages together used up the oxygen.
+
+## Why good behavior is not enough
+
+The usual response is to ask people to hold back. Kim is direct about this. The answer does not lie with the
+individuals. The agency that skips its survey has no data, and the other five fill the gap.
+
+So work on the whole.
+
+1. Name the shared thing. People argue about who should stop until someone says what is being used up.
+2. Make the loss visible now. A shared response rate, shown to all six agencies each quarter, brings the
+   future closer.
+3. Agree on who looks after it. It could be a rule, a calendar, or one group with the authority to say no.
+
+The third is the step groups avoid, because it means each of them giving up some freedom. It is usually the
+one that works.
+
+## Growth and underinvestment
+
+A clinic gets busy. Waits grow longer. The director asks the board for another nurse. By the time the board
+meets, some patients have given up and gone elsewhere, and the numbers are down. "Demand is softening," says
+a board member. The nurse is not approved. Waits grow longer.
+
+Growth ran into a limit, as in [limits to growth](../system/08-limits-to-growth.qmd). This time the limit could have been raised with
+money. But the slow service caused by not investing was read as evidence that investing was not needed.
+
+Kim adds an important turn. Standards often slip at the same moment. If a longer wait becomes normal, even
+the pressure to ask for a nurse goes away. That is [drift](../system/09-drifting-goals.qmd), joining in.
+
+What helps is to decide before you need it. Agree now that when waits pass a certain number of days for two
+months, you hire. Then the slowdown is a trigger and cannot be turned into an excuse. Also ask of any fall in
+demand whether you caused it.
+
+## Which one is it?
+
+| | Commons | Underinvestment |
+|---|---|---|
+| Who uses the thing | Many separate groups | One organization |
+| What runs out | Something shared that nobody owns | Your own capacity |
+| What people say | "We only use a little" | "Demand is down anyway" |
+| What helps | A shared rule and someone to keep it | A trigger agreed in advance |
+
+## Where it breaks
+
+Not every shared resource ends in tragedy. Groups do manage forests, fisheries and meeting rooms well, for a
+long time, when they have rules they made themselves. The pattern warns you about what happens with no
+arrangement. It does not say that people cannot make one.
+
+And not every slowdown is underinvestment. Sometimes fewer people need you, which was the idea.
+
+::: {.prompts}
+## To write or talk about
+
+- What do you and other organizations in your area all draw on? Who would be the first to notice it running low?
+- Think of the last request for staff that was turned down. What were the reasons, and were any of them caused by not having the staff?
+- What did your organization ask of the people you serve last year, all added up? What did they get back?
+:::
+
+::: {.sources}
+## Sources
+
+- Kim DH (2000), [*Systems Archetypes I*](https://thesystemsthinker.com/wp-content/uploads/2016/03/Systems-Archetypes-I-TRSA01_pk.pdf). Pegasus Communications, pp. 7, 18 to 19 and 26 to 27.
+- Bahri M (2020), *Science of the Total Environment* 716:137025, [doi 10.1016/j.scitotenv.2020.137025](https://doi.org/10.1016/j.scitotenv.2020.137025), for the reservoir. The author does not use this pattern's name.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 8: Limits to growth, and success to the successful](../system/08-limits-to-growth.qmd). The two patterns these grow out of.
+- [Working together 2: Collective impact](../together/02-collective-impact.qmd). What agreeing to look after something together takes.
+- [The organization 9: Read a budget](../organization/09-read-a-budget.qmd). Putting the trigger in the budget.
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). Underinvestment with a funder's encouragement.
+:::

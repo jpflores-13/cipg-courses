@@ -1,0 +1,154 @@
+---
+title: "Care coordination in Minnesota"
+subtitle: "The case atlas"
+description: A state asked parents and care coordinators to map their own roles, then put the maps together.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What a system support map asks, ring by ring.
+- How many people's maps became one picture of a state's care system.
+- Why the meeting itself did some of the work.
+- What this case leaves unproven.
+:::
+
+::: {.card-section}
+## The situation
+
+A child with special health needs may have a clinic, a specialist, a school, a county worker and a
+health plan. Each may have someone whose job is to coordinate care. In Minnesota, parents said they had
+ended up coordinating the coordinators.
+
+One parent described everyone sitting in the same boat, all rowing hard, each in a different direction.
+
+National survey data from 2011 and 2012 suggested the size of the gap. Around 56% of the Minnesota
+children who needed care coordination were getting it effectively, against 59% nationally. What the
+state did not know was who was doing which part of the work.
+:::
+
+::: {.card-section}
+## Who was in the room
+
+The Minnesota Department of Health and Family Voices of Minnesota held five regional meetings in June
+and July of 2015. They met in Duluth, Bemidji and Willmar, and twice in the Twin Cities. Eighty-nine
+people came. Two more regions followed, which brought the total to 125.
+
+Primary care sent the most people, with 35. Parents were next, with 21. The rest came from public
+health, specialty care, schools, health plans, county services and others.
+
+Personal invitations worked best. Parents who already helped other parents spread the word, and email
+lists and flyers filled in behind them.
+:::
+
+::: {.card-section}
+## The tool
+
+Each region began with a family member presenting their own map. Then everyone drew one.
+
+A system support map is a set of rings with you in the middle. Kristen Hassmiller Lich, who worked with
+the state on this project, developed it, and she teaches it in HPM 797 at UNC Chapel Hill.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="8 0 424 490" role="img" aria-labelledby="sm-t sm-d">
+<title id="sm-t">The rings of a system support map</title>
+<desc id="sm-d">Four concentric rings with wishes outside them. From the center outward: role, responsibilities, needs, resources. One chain is drawn from the center to the outside, linking a responsibility to a need, the need to a resource, and a wish back to the resource.</desc>
+<defs><marker id="smk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<style>.r{fill:none;stroke:var(--fig-rule);stroke-width:1.5}.n{font-weight:700;font-size:17.5px;text-anchor:middle}.q{font-size:15.5px;text-anchor:middle}</style>
+<circle class="r" cx="220" cy="270" r="206"/><circle class="r" cx="220" cy="270" r="156"/><circle class="r" cx="220" cy="270" r="106"/><circle cx="220" cy="270" r="50" fill="var(--fig-panel)" stroke="var(--fig-rule)" stroke-width="1.5"/>
+<text class="n" x="220" y="268">Role</text><text class="q" x="220" y="286">Who are you?</text>
+<text class="n" x="220" y="197">Responsibilities</text><text class="q" x="220" y="213">What must you do?</text>
+<text class="n" x="220" y="138">Needs</text><text class="q" x="220" y="155">What would help?</text>
+<text class="n" x="220" y="88">Resources</text><text class="q" x="220" y="105">What have you tried?</text>
+<text class="n" x="220" y="24">Wishes</text><text class="q" x="220" y="42">What should change?</text>
+<g stroke="currentColor" stroke-width="1.8" fill="none"><path d="M258 308L280 330" marker-end="url(#smk)"/><path d="M304 354L322 372" marker-end="url(#smk)"/><path d="M340 390L356 406" marker-end="url(#smk)"/><path d="M400 460L377 429" marker-end="url(#smk)"/></g>
+<rect x="280" y="330" width="22" height="22" rx="3" fill="var(--ok-blue)"/><rect x="320" y="370" width="22" height="22" rx="3" fill="var(--ok-green)"/><rect x="356" y="406" width="22" height="22" rx="3" fill="var(--ok-orange)"/><rect x="396" y="460" width="22" height="22" rx="3" fill="var(--ok-purple)"/>
+</svg>
+```
+
+A system support map. The colored squares show one chain: a responsibility, what it needs, a resource
+that was tried, and a wish. Redrawn from Kristen Hassmiller Lich, HPM 797, session 9.
+:::
+
+You take one responsibility at a time. You write what it needs, then what you have tried, and you mark
+whether each thing helped or got in the way. Wishes come last.
+:::
+
+::: {.card-section .card-results}
+## What it showed
+
+Put together, the maps held 14 kinds of responsibility. The most common was giving out education and
+resources, at 17%. Arranging and tracking tests, referrals and treatment came next, at 15%, and helping
+families find their way through the system was third, at 10%. The rest was spread across 11 others.
+
+The wishes were specific. People asked for more services, especially outside the cities. They asked for
+steadier funding, one release form that everyone would accept, and records that could move between
+systems. They asked for one person to coordinate the coordinators.
+
+The state drew the result as one picture, with the family at the center and the kinds of providers,
+their responsibilities and the wishes in rings around them.
+:::
+
+::: {.card-section .card-results}
+## What changed
+
+Each meeting ended with four questions. What can I do in the next month? What can I take back to my
+organization this year? What can I do with someone else in the region? What needs the state?
+
+Some of the change was quicker than any plan. A coordinator from a specialty hospital unit met one from
+a primary care clinic. About a week later the two teams found they shared a patient, and held a call to
+plan the child's return home. The coordinator did not think it would have happened without the meeting.
+
+Hassmiller Lich and Sarah Cox, of the state health department, drew a lesson from this. An assessment
+that brings people together is already an intervention.
+:::
+
+::: {.card-section .card-limits}
+## What it cannot tell you
+
+It does not show that children got better care. No source I read measured that.
+
+The state's own annual report calls the evidence for stronger connections anecdotal. The project's
+slides show opinions shifting after the meetings, but give no number of people and no scale, so I have
+left those figures out.
+
+The percentages describe how often a responsibility was named. They do not say how many hours it took.
+
+And parents were 21 of 125. The picture has the family at the center, drawn mostly by people who work
+for the family.
+:::
+
+::: {.prompts}
+## To write or talk about
+
+- Name the three responsibilities that would go in your own second ring. Which one would surprise the
+  person you work with most closely?
+- Think of a family or client you serve. What do they carry from one office to the next because the
+  offices do not talk?
+- At the last meeting you hosted, who got a personal invitation and who got an email blast? Who came?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 9, UNC Chapel Hill, 2024, slides 12 to 21 (the tool) and 23 to 44 (the case, first presented with Sarah Cox at the AMCHP conference in 2016).
+- Calancie L, Margolis L, Chall SA, Mullenix A, Chaudhry A, Hassmiller Lich K (2020), System Support Mapping: a novel systems thinking tool. *Journal of Public Health Management and Practice* 26(4), E42–E53, [doi 10.1097/PHH.0000000000000941](https://doi.org/10.1097/PHH.0000000000000941). The published account of the tool.
+:::
+
+::: {.callout-tip appearance="simple"}
+## From outside the coursework
+
+The attendance numbers, the dates and the shares of responsibilities come from the Minnesota Department
+of Health, [*Mapping Care Coordination for Children in Minnesota: Statewide Report*](https://www.health.state.mn.us/docs/people/childrenyouth/cyshn/ccmapstate.pdf), pp. 6 to 16. It covers seven regions, so
+its shares differ by a point or two from the slides, which cover five. "Anecdotal" is from the
+department's [Community and Family Health Annual Report 2016](https://www.health.state.mn.us/docs/about/org/cfh/cfhannualreport.pdf), pp. 24 to 25.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The maps 2: System support map](../maps/02-system-support-map.qmd). The tool on its own page, with what to do at each ring.
+- [The maps 9: Put many maps together](../maps/09-put-many-maps-together.qmd). How individual maps became the state's picture.
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). "Parents are coordinating the coordinators" passes several of the seven questions. See which ones it does not.
+:::

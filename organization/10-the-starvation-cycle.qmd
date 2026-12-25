@@ -1,0 +1,107 @@
+---
+title: "The starvation cycle"
+subtitle: "The organization 10"
+description: >-
+  Low overhead gets praised, so it gets underreported, so funders expect it to be lower still.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- The five steps of the cycle.
+- What it looks like from inside an organization.
+- Where a funder, a board or you could break it.
+:::
+
+## Thirteen percent
+
+The application asks for your overhead rate. The real answer is 22%. You have heard that they like it under 15%.
+So the finance person moves half of the director's salary into programs, which is sort of true, and you write
+13%.
+
+You get the grant. The program officer now knows that it is possible to run an organization like yours on 13%. Next
+year the form says 12%.
+
+Ann Goggins Gregory and Don Howard described this in 2009, in *Stanford Social Innovation Review*, and called it
+the nonprofit starvation cycle. PUBA 756 teaches it in five steps.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 390" role="img" aria-labelledby="sv-t sv-d">
+<title id="sv-t">The nonprofit starvation cycle</title>
+<desc id="sv-d">Five boxes in a ring joined by arrows. Funders expect low overhead. Nonprofits feel they must match it. They spend less, and report less than they spend. The reports make it look possible. Funders expect more for less. Then back to the first.</desc>
+<defs><marker id="svm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<g fill="var(--fig-panel)" stroke="currentColor" stroke-width="1.4"><rect x="110" y="6" width="160" height="52" rx="6"/><rect x="232" y="118" width="144" height="52" rx="6"/><rect x="204" y="262" width="160" height="62" rx="6"/><rect x="16" y="262" width="160" height="62" rx="6"/><rect x="4" y="118" width="144" height="52" rx="6"/></g>
+<g fill="none" stroke="var(--ok-vermil)" stroke-width="2.7"><path d="M273 34C300 44 312 76 312 114" marker-end="url(#svm)"/><path d="M312 173C314 204 306 232 292 258" marker-end="url(#svm)"/><path d="M202 293H180" marker-end="url(#svm)"/><path d="M84 260C70 232 66 204 72 174" marker-end="url(#svm)"/><path d="M72 116C72 76 84 44 106 35" marker-end="url(#svm)"/></g>
+<g style="font-size:15px" text-anchor="middle"><text x="190" y="28">Funders expect</text><text x="190" y="47">low overhead</text><text x="304" y="140">Nonprofits feel</text><text x="304" y="159">they must match</text><text x="284" y="288">They spend less, and</text><text x="284" y="307">report even less</text><text x="96" y="288">Reports make it</text><text x="96" y="307">look possible</text><text x="76" y="140">Funders expect</text><text x="76" y="159">more for less</text><text x="190" y="214" style="font-size:26px;font-weight:700" fill="var(--ok-vermil)">R</text><text x="190" y="364" style="font-size:14px">R: a reinforcing loop. It tightens by itself.</text></g>
+</svg>
+```
+
+After Gregory and Howard (2009), as taught in PUBA 756, weeks 6 and 12. The R is added here.
+:::
+
+## From inside
+
+You can tell when you are in it. The computers are nine years old. One person does payroll, grants and the front
+door. Good people leave after two years, and you are relieved, because the next one will be cheaper. Nobody has
+had time to ask whether the program works.
+
+None of this appears in the report. The report says 13%.
+
+The class lists what follows: thin capacity, burnout and turnover, nothing spent on learning, and a mission that
+begins to bend toward whatever will pay.
+
+## It is a loop, so draw it
+
+I find it the best bridge between the two halves of this site. It is nonprofit finance, and it is a
+[reinforcing loop](../system/04-draw-the-loop.qmd), where no one has to be greedy or foolish for everyone to end up worse off.
+[Escalation and drift](../system/09-drifting-goals.qmd) are both in it.
+
+Seeing it as a loop also tells you what will not work. One organization that reports its true costs alone will
+lose the grant. The class puts the way out in the first box. What funders, donors and nonprofits believe has to
+change.
+
+## Where it can be broken
+
+**A funder** can pay the real cost, ask what it is, and not punish the answer. Money with no restrictions does it
+in a single step.
+
+**A board** can stop praising a low number. Ask "is it enough?" where you used to ask "is it low?" Fund a reserve.
+
+**You** can know your real number. Most organizations do not. Then tell it to one funder who already trusts you.
+Better, find five others like you and go together, because the loop runs on everybody thinking they are the only
+one.
+
+And stop bragging. "Ninety-five cents of every dollar goes to programs" feeds it.
+
+## Where it breaks
+
+Overhead can be too high. There are organizations where the money stays in the office. The ratio is a poor way to
+find them. Ask what they achieved.
+
+A single number for all nonprofits is part of the trouble. A hotline and a land trust should not cost the same to
+run.
+
+::: {.prompts}
+## To write or talk about
+
+- What is your true overhead? What did you last report? What would happen if the two matched?
+- What have you gone without for so long that you no longer notice?
+- Which funder would you tell first, and what would you need in order to say it?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 6, slide 25, and week 12, slides 31 to 33, UNC Chapel Hill, 2025.
+- Gregory AG, Howard D (2009), [The nonprofit starvation cycle](https://www.bridgespan.org/insights/the-nonprofit-starvation-cycle). *Stanford Social Innovation Review*, fall 2009. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 4: Draw the loop](../system/04-draw-the-loop.qmd). How to read a loop like this one.
+- [The organization 9: Read a budget](../organization/09-read-a-budget.qmd). Finding your real number.
+- [The organization 8: Five kinds of capacity](../organization/08-five-kinds-of-capacity.qmd). What goes missing.
+- [Working together 2: Collective impact](../together/02-collective-impact.qmd). Another place where nobody funds the backbone.
+:::

@@ -1,0 +1,110 @@
+---
+title: "Learning from people"
+subtitle: "The people 6"
+description: >-
+  Four ways to learn from people before you design anything, and how to choose between them.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How a listening session differs from an interview.
+- Four methods, with what each one is good at finding.
+- What to do in the room, from people who coach beginners.
+:::
+
+## Ask, or watch, or neither
+
+If you ask people how they use your food pantry, they will tell you politely. If you stand in the line for
+an hour, you will learn that everyone arrives forty minutes early, because it runs out of eggs.
+
+People are not hiding this. They have stopped noticing it, or they do not think it is the kind of thing
+you want. So it helps to have more than one way to learn.
+
+## Listening sessions
+
+Indi Young, who writes about empathy in research, makes a distinction that HBEH 748 builds on. An
+interview has a list of questions. A listening session has a scope. You say what you would like to
+understand, and then you let the person take you through their thinking, in the order it comes to them.
+
+She also separates two kinds of empathy. One is feeling what the other person feels. The other is
+understanding how they think. The first can happen or not, and it can be overwhelming. The second you can
+practice, and it is the one that helps you design.
+
+A scope sounds like this. "I would like to hear what went through your mind the last time you decided
+whether to go to the clinic." Then stop talking.
+
+## Going to where it happens
+
+Immersion means being there. You can observe from the side, shadow one person through a day, or visit the
+place on your own. Observing shows you what people do. Shadowing shows you what comes before and after the
+part you know about.
+
+Ask first, and say plainly why you are there.
+
+## People studying their own community
+
+Peers will tell each other things they will not tell you. So hand over the work. In this method, people
+from the community do the interviews, or take photographs, or keep a journal or a recording of what they
+notice. You train them, pay them, and then listen to what they thought was worth reporting.
+
+It takes longer, and you lose some control of the questions. That is much of its value.
+
+## Borrowing from somewhere else
+
+Analogous inspiration means looking at a different situation that feels the same. If you want to make
+airport check-in less stressful, look for other places where people arrive, wait in line and feel anxious.
+A clinic waiting room has all three. So does the first day of school. See who does it well.
+
+| If you want to find out | Try |
+|---|---|
+| How someone decides | A listening session |
+| What people do without mentioning it | Immersion |
+| What people say when you are not there | Peers observing peers |
+| Whether someone has already solved this feeling | Analogous inspiration |
+
+Before any of them, spend a day on what is already written. Do not ask people to tell you something that
+is in a report they contributed to last year.
+
+## In the room
+
+The course's design coaches gave students notes after their first sessions with community members. The good
+habits were open questions, active listening, and short summaries of what they had heard. The things to
+work on will sound familiar. Say more at the start about why you are here. Leave more silence. Explain
+less. Do not use acronyms.
+
+If you remember one, make it the silence. Count to five before you fill it.
+
+## Where it breaks
+
+A handful of conversations cannot tell you how common something is. They tell you that it exists and what
+it is like. If you need to know how many, you need a count.
+
+Listening also makes a promise, whether you say so or not. If people give you an hour and never hear from
+you again, the next group who asks will find it harder. Decide how you will report back before you begin.
+This page is also thin on interviewing itself, because my notes for that class are missing.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of the last time you asked the people you serve for their views. When did they hear what you did with them?
+- Where could you spend two hours this month without a clipboard? What are you a little afraid you would see?
+- What feeling is at the center of your service, such as waiting or being judged? Where else have you felt it handled well?
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748, UNC Chapel Hill, 2023, class 2, slides 14 and 46 to 52, and class 10, slides 33 and 34.
+- Young I, [A new way to listen](https://alistapart.com/article/a-new-way-to-listen). *A List Apart*, from her book *Practical Empathy*.
+- IDEO.org (2015), *The Field Guide to Human-Centered Design*.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 7: From what you heard to a principle](../people/07-from-what-you-heard.qmd). What to do with everything you heard.
+- [The people 8: The design methods table](../people/08-design-methods.qmd). More ways to learn from people, including card sorts and guided tours.
+- [The maps 1: Journey map](../maps/01-journey-map.qmd). A way to lay one person's experience out from start to end.
+- [The people 5: The designer’s gaze](../people/05-the-designers-gaze.qmd). What gets in the way of hearing it.
+:::

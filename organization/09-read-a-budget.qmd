@@ -1,0 +1,112 @@
+---
+title: "Read a budget"
+subtitle: "The organization 9"
+description: >-
+  A budget says what you mean to do, in dollars. Learn to read yours in ten minutes.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Four kinds of budget and what each one hides.
+- Two ways to build one, and what each does to people.
+- Four common money rules that are half true.
+:::
+
+## Read it like a letter
+
+People who are fluent in everything else go quiet when the budget comes up. They nod. They ask one question about
+the printer.
+
+It is a plan. It says who you will hire, what you will stop, and what you are hoping for, and it says it more
+honestly than the strategic plan does. If the strategy says "equity" and the budget has no line for interpreters,
+you have learned something.
+
+## Three budgets
+
+**Operating.** The year. What comes in and what goes out, by category.
+
+**Capital.** Big things that last, like a van or a roof. Keep it separate, or it will make an ordinary year look
+like a disaster.
+
+**Cash.** When the money moves. You can have a balanced year and be unable to make payroll in March, because the
+grant pays in June.
+
+The third is the one that closes organizations, and boards often never see it. Ask for it.
+
+## Ten minutes
+
+1. Which line is the biggest source of income? What if it stopped?
+2. How much of the money can be spent only on one thing? Money that comes with donor restrictions is like a gift
+   card for one store.
+3. How many weeks could you run on what is in reserve?
+4. Which lines are hopes? A grant you have applied for is a hope.
+5. What changed most since last year, and who can tell you why?
+
+A budget should come with a page of plain writing that answers these. If yours does not, ask for one.
+
+## Two ways to build it
+
+**Incremental.** Take last year and add a bit. It is quick and calm. It also keeps everything you ever started,
+and teaches people to spend what is left before June.
+
+**From zero.** Every line must be argued for again. It finds waste. It also eats weeks, and sets managers against
+each other.
+
+There are ways in between. You can fund by results, by activity, or by priority. One that small organizations can
+manage is to do most of it the first way and argue one program a year from zero.
+
+## Four proverbs
+
+George Mitchell and Thad Calabrese looked at four rules that everyone in the sector repeats. Each has something
+in it, and each can hurt you.
+
+**Keep overhead low.** Some of it is waste. A lot of it is the bookkeeper who catches the mistake.
+[The next page](../organization/10-the-starvation-cycle.qmd) is about this.
+
+**Have many sources of income.** It can protect you. Each source also needs someone who knows how to win it and
+report on it. Six small grants may cost more than they bring in.
+
+**Be lean.** Until the only person who knows the system goes on leave.
+
+**Never borrow.** Debt you can repay, for something that serves the mission, can be sensible. Refusing it may
+mean you never fix the roof.
+
+## Signs of trouble
+
+There is a stretch before insolvency when careful people could see it coming. You owe more than you own. Cash is
+always late. If you closed tomorrow, you could not pay everyone.
+
+If you are there, the options are plain and all unpleasant: a short loan, an urgent appeal to donors, reserves,
+later payments to suppliers, or cuts. Choose early, with the board. The choices get worse each month.
+
+## Where it breaks
+
+A tidy budget can be a tidy mistake. It shows money and nothing else. It does not show that three people are
+doing five jobs, or that the free building is free because of one friendship.
+
+This page is a way in. It is not accounting advice, and your treasurer will have a better answer than I do.
+
+::: {.prompts}
+## To write or talk about
+
+- What does your budget say you care about most? Would your staff agree?
+- Which line has been the same for five years? When did anyone last ask about it?
+- How many weeks could you run if nothing came in? Who knows that number?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 12, UNC Chapel Hill, 2025, slides 5 to 15 and 36 to 52. The slides cite Zietlow and others (2018) and Mattocks (2008).
+- Mitchell GE, Calabrese TD (2019), Proverbs of nonprofit financial management. *American Review of Public Administration* 49(6), 649–661, [doi 10.1177/0275074018770458](https://doi.org/10.1177/0275074018770458). Published online in 2018, and cited that way in the slides.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The organization 10: The starvation cycle](../organization/10-the-starvation-cycle.qmd). The first proverb, and the damage it does.
+- [The organization 11: What each dollar asks for](../organization/11-what-each-dollar-asks.qmd). What comes attached to each source.
+- [The system 10: Tragedy of the commons, and growth and underinvestment](../system/10-tragedy-of-the-commons.qmd). Agreeing in advance on when to invest.
+- [The organization 3: Who governs and who manages](../organization/03-who-governs.qmd). Getting the board to spend time on this.
+:::

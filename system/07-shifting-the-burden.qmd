@@ -1,0 +1,119 @@
+---
+title: "Shifting the burden"
+subtitle: "The system 7"
+description: >-
+  The quick fix works, and each time you use it you get a little worse at the real one.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- How to tell this pattern from its close cousin, fixes that fail.
+- What happens when the helper becomes the problem.
+- How to use a quick fix without getting hooked on it.
+:::
+
+## "It is faster if I do it"
+
+A program has two experienced managers and four new ones. Whenever something serious happens, the
+experienced ones step in. They are good at it. The crisis passes.
+
+Two years later, the new managers still cannot handle a crisis. They have never been allowed near one. The
+most promising of them have left. The experienced managers are exhausted, and they are more certain than
+ever that nobody else can do it.
+
+This story comes from a training module by isee systems, where the setting is an operations department. It
+could be a nonprofit just as easily.
+
+## Two ways to solve it
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 390 370" role="img" aria-labelledby="sb-t sb-d">
+<title id="sb-t">Shifting the burden</title>
+<desc id="sb-d">The problem is in the middle. Above it, the quick fix relieves the problem, forming a fast balancing loop. Below it, the deeper answer also relieves the problem, with a delay, forming a slow balancing loop. On the right, the quick fix leads to a side effect, which weakens the deeper answer.</desc>
+<defs><marker id="sbb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-blue)"/></marker><marker id="sbg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-green)"/></marker><marker id="sbv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-vermil)"/></marker></defs>
+<style>.sr{fill:var(--fig-panel);stroke:currentColor;stroke-width:1.4}.sk{font-weight:700;font-size:15.5px;text-anchor:middle}.st{font-size:13.5px;text-anchor:middle}</style>
+<rect class="sr" x="40" y="6" width="176" height="54" rx="6"/><text class="sk" x="128" y="28">Quick fix</text><text class="st" x="128" y="48">experts step in</text>
+<rect class="sr" x="40" y="156" width="176" height="54" rx="6"/><text class="sk" x="128" y="178">The problem</text><text class="st" x="128" y="198">a crisis</text>
+<rect class="sr" x="40" y="308" width="176" height="54" rx="6"/><text class="sk" x="128" y="330">Deeper answer</text><text class="st" x="128" y="350">new managers learn</text>
+<rect class="sr" x="256" y="150" width="130" height="66" rx="6"/><text class="sk" x="321" y="173">Side effect</text><text class="st" x="321" y="192">no practice,</text><text class="st" x="321" y="208">and people leave</text>
+<g fill="none" stroke-width="2.5"><path d="M92 152C60 126 60 92 90 64" stroke="var(--ok-blue)" marker-end="url(#sbb)"/><path d="M164 63C196 92 196 126 166 153" stroke="var(--ok-blue)" marker-end="url(#sbb)"/><path d="M90 213C60 244 60 278 92 305" stroke="var(--ok-green)" marker-end="url(#sbg)"/><path d="M164 305C196 278 196 244 166 213" stroke="var(--ok-green)" marker-end="url(#sbg)"/><path d="M219 34C280 38 318 80 320 146" stroke="var(--ok-vermil)" marker-end="url(#sbv)"/><path d="M320 219C318 290 280 328 220 334" stroke="var(--ok-vermil)" marker-end="url(#sbv)"/></g>
+<text class="st" x="128" y="112">fast</text><text class="st" x="128" y="264">slow</text><text class="sk" x="338" y="292">&#8722;</text>
+</svg>
+```
+
+Both loops relieve the problem. The side effect of the first makes the second harder. Redrawn from the isee systems module.
+:::
+
+There are always two ways to deal with the crisis. The fast one is to have an expert handle it. The slow
+one is to build the ability in more people. Both work. The fast one works today, and it removes the
+pressure that would have made anyone do the slow one.
+
+Then the side effect sets in. The more often the experts step in, the less anyone else can.
+
+[Fixes that fail](../system/06-fixes-that-fail.qmd) is a close cousin. There, the fix makes the problem itself worse. Here, the fix
+keeps working, and what gets worse is your ability to do without it.
+
+## When the helper is the fix
+
+The module asks readers to look at outside help. An agency that steps in every time can keep a problem
+under control for years, and never mean to, while the people it helps lose the means to deal with the
+cause.
+
+This is an uncomfortable page for our sector. A consultant who writes all your grants is a quick fix. So is
+a national organization that flies in after every storm. Neither is doing wrong. The question is whether
+you can do more or less for yourselves each year.
+
+## What people say when they are in it
+
+The module lists the thoughts that keep it going. We will deal with the real issue later. The cause is in
+someone else's department. This is just a one-time thing. We can stop whenever we want. I will not be here
+long enough to see the results of a bigger change.
+
+If that sounds like the language of addiction, it is meant to. Daniel Kim treats addiction as a special
+case of the same pattern, in which the side effect ends up larger than the first problem.
+
+## Getting out
+
+1. Say what the longer-term goal is, out loud, before the next crisis. Without one, relief always wins.
+2. Use as little of the quick fix as you can.
+3. Change it so that it builds something. The experts still step in, and a new manager stands beside them
+   and talks it through afterward.
+4. Put time and money into the slow answer while the fast one is still working.
+5. Ask whether your "real answer" is itself a quick fix for something deeper.
+
+The third is often the way through. You keep the relief and lose some of the harm.
+
+## Where it breaks
+
+People tend to write their favorite solution in the bottom box. The module warns about this, and asks you
+to name the cause there and not your proposal.
+
+Some burdens should be shifted. If a hospital has the surgeon, a clinic does not need one. The pattern is a
+problem only when the ability you are losing is one you need.
+
+::: {.prompts}
+## To write or talk about
+
+- What do you do for a colleague or a partner because it is faster? What have they stopped being able to do?
+- Who would your organization struggle without for a month? What has been tried in the last year to change that?
+- Think of outside help you give. What would the people you help say they do better now than three years ago?
+:::
+
+::: {.sources}
+## Sources
+
+- isee systems, *Applying Systems Thinking and Common Archetypes to Organizational Issues*, module 6, "Shifting the Burden".
+- Mohammadi A, Tavakolan M, Khosravi Y (2018), Developing safety archetypes of construction industry at project level using system dynamics. *Journal of Safety Research* 67, 17–26, [doi 10.1016/j.jsr.2018.09.010](https://doi.org/10.1016/j.jsr.2018.09.010), on strengthening the deeper response and weakening the quick one.
+- Kim DH (2000), [*Systems Archetypes I*](https://thesystemsthinker.com/wp-content/uploads/2016/03/Systems-Archetypes-I-TRSA01_pk.pdf). Pegasus Communications, pp. 8 to 9, on addiction. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 6: Fixes that fail](../system/06-fixes-that-fail.qmd). The cousin.
+- [Trying things 4: Support or strengthen](../trying/04-support-or-strengthen.qmd). Filling a gap compared with changing how the system works.
+- [The organization 3: Who governs and who manages](../organization/03-who-governs.qmd). The founder who cannot let go is this pattern with a name on it.
+- [The organization 8: Five kinds of capacity](../organization/08-five-kinds-of-capacity.qmd). How to build the ability on purpose.
+:::

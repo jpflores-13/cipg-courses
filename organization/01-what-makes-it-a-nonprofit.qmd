@@ -1,0 +1,109 @@
+---
+title: "What makes it a nonprofit"
+subtitle: "The organization 1"
+description: >-
+  It can make a profit. It cannot hand the profit to anyone.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Five features that make an organization a nonprofit.
+- What "tax-exempt" covers and what it does not.
+- Why a surplus is good news.
+:::
+
+## "But you're a nonprofit"
+
+You ended the year with $40,000 left over. At the board meeting, someone looks worried. Are we allowed to do
+that?
+
+You are. You should probably do it more often. The word "nonprofit" is misleading, and it causes a surprising
+amount of harm.
+
+## Five features
+
+PUBA 756 uses a definition from Lester Salamon. A nonprofit is
+
+1. organized. It has a structure and lasts beyond one meeting.
+2. private. It is separate from government, even when government pays for its work.
+3. self-governing. Its own board controls it.
+4. voluntary. Nobody is made to join, and people give time and money freely.
+5. nondistributing. This is the one that matters most.
+
+Nondistributing means that whatever is left at the end of the year stays in the mission. It cannot go to
+owners, because there are none. It cannot go to the board or to insiders either.
+
+So the test is what happens to a surplus, and not whether there is one. A surplus pays for the month when a grant
+arrives late. It fixes the roof. It lets you say no to money that would pull you off course.
+
+## The letters
+
+In the United States, tax law sorts nonprofits into types. Two will come up often.
+
+| | 501(c)(3) | 501(c)(4) |
+|---|---|---|
+| Known as | Charitable organizations | Social welfare organizations |
+| Gifts are tax-deductible for donors | Generally yes | Generally no |
+| Lobbying | [Allowed, within limits](../organization/15-advocacy-and-lobbying.qmd) | Much more room |
+| Examples | Charities, schools, foundations | Many advocacy groups |
+
+A 501(c)(3) is either a public charity, which draws support from many places, or a private foundation, which
+usually has one main source. Some organizations run one of each type side by side, one for service and
+education and one for lobbying.
+
+## Does a nonprofit pay taxes?
+
+Sometimes. The exemption covers income from the work you exist to do. A museum's admission fees are the example
+used in class. If you regularly run a business that is not substantially related to your purpose, the income
+from it can be taxed.
+
+The [IRS calls this unrelated business income](https://www.irs.gov/charities-non-profits/unrelated-business-income-tax).
+An organization with $1,000 or more in gross income from such a business has to file an extra form, the 990-T.
+
+::: {.callout-important appearance="simple"}
+## Checked in December 2026
+
+The tax statements on this page were compared with IRS pages updated in June 2026. This is not legal or tax
+advice. The rules have exceptions, and a short talk with an accountant costs less than a mistake.
+:::
+
+## What it is for
+
+Salamon also describes what the sector does. It serves people. It speaks up. It gives people a way to express who
+they are. It builds community. And it holds on to values that neither a market nor a government will protect.
+
+Most organizations do two or three. It is worth knowing which are yours, because funders tend to pay for the
+first and assume the rest.
+
+## Where it breaks
+
+The five features describe a legal shape. They say nothing about whether the work is any good. An
+organization can meet all five and serve nobody but its staff.
+
+Plenty of good work happens with no legal shape at all. A neighbor who feeds eleven children on Fridays is not a
+501(c)(3), and may not need to be.
+
+::: {.prompts}
+## To write or talk about
+
+- What did your organization do with its last surplus? What did it do with its last deficit?
+- Which of the five functions do you serve that nobody pays you for?
+- Who in your organization believes you are not allowed to make money? What has that belief cost?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 2, UNC Chapel Hill, 2025, slides 9 to 30, citing Salamon and Worth.
+- Internal Revenue Service, [Unrelated business income tax](https://www.irs.gov/charities-non-profits/unrelated-business-income-tax) and [Exemption requirements, 501(c)(3) organizations](https://www.irs.gov/charities-non-profits/charitable-organizations/exemption-requirements-501c3-organizations), both updated June 2026. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The organization 2: Why nonprofits exist](../organization/02-why-nonprofits-exist.qmd). Why this shape exists at all.
+- [The organization 9: Read a budget](../organization/09-read-a-budget.qmd). Where the surplus shows up.
+- [The organization 15: Advocacy and lobbying](../organization/15-advocacy-and-lobbying.qmd). How much a 501(c)(3) can lobby.
+- [The organization 11: What each dollar asks for](../organization/11-what-each-dollar-asks.qmd). Where the money comes from.
+:::

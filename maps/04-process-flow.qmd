@@ -1,0 +1,104 @@
+---
+title: "Process flow diagram"
+subtitle: "The maps 4"
+description: >-
+  The work as it really happens, step by step, with the waits marked.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Five shapes and what they mean.
+- Why you should go and look before you draw.
+- Six things to search for in the finished diagram.
+:::
+
+## The procedure manual is not the process
+
+Ask how a referral works and someone will hand you a document. Sit by the desk for a morning and you will see
+something else. The fax is out of toner. The form is entered twice. Nothing moves on Thursday, because the one
+person who can approve it does not work Thursdays.
+
+A process flow diagram shows the second version. HPM 797 is plain about it: go and see the actual process.
+
+## Before you draw
+
+1. Pick one process and say why you are drawing it.
+2. Choose where it starts and where it stops.
+3. Decide how close to stand. A wide view shows how agencies connect. A close one shows one desk.
+4. Work out who has to be there. Include whoever does the step that everyone complains about.
+
+## The shapes
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 440" role="img" aria-labelledby="pf-t pf-d">
+<title id="pf-t">A referral drawn as a process flow diagram</title>
+<desc id="pf-d">An oval start: family is referred. A rectangle: clinic faxes the form. A triangle: waits nine days. A diamond: is the form complete? If no, an arrow goes back to the clinic. If yes, a rectangle: worker calls the family. Then an oval end: first visit.</desc>
+<defs><marker id="pfm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<style>.pb{fill:var(--fig-panel);stroke:currentColor;stroke-width:1.5}.pt{font-size:15px;text-anchor:middle}.pk{font-size:13.5px;fill:var(--fig-muted)}</style>
+<rect class="pb" x="70" y="4" width="180" height="42" rx="21"/><text class="pt" x="160" y="30">family is referred</text>
+<rect class="pb" x="70" y="74" width="180" height="42"/><text class="pt" x="160" y="100">clinic faxes a form</text>
+<path d="M160 142L208 206H112Z" fill="var(--ok-orange)" fill-opacity=".3" stroke="var(--ok-orange)" stroke-width="2"/><text class="pt" x="160" y="184">waits</text><text class="pt" x="160" y="200">9 days</text>
+<path class="pb" d="M160 232L250 276L160 320L70 276Z"/><text class="pt" x="160" y="273">form</text><text class="pt" x="160" y="290">complete?</text>
+<rect class="pb" x="70" y="346" width="180" height="40"/><text class="pt" x="160" y="371">worker calls the family</text>
+<rect class="pb" x="70" y="410" width="180" height="28" rx="14"/><text class="pt" x="160" y="430">first visit</text>
+<g fill="none" stroke="currentColor" stroke-width="2"><path d="M160 46V71" marker-end="url(#pfm)"/><path d="M160 116V139" marker-end="url(#pfm)"/><path d="M160 206V229" marker-end="url(#pfm)"/><path d="M160 320V343" marker-end="url(#pfm)"/><path d="M160 386V407" marker-end="url(#pfm)"/><path d="M70 276H30V95H67" stroke="var(--ok-vermil)" marker-end="url(#pfm)"/></g>
+<text class="pt" x="46" y="268">no</text><text class="pt" x="178" y="338">yes</text>
+<g class="pk"><text x="270" y="30">start or end</text><text x="270" y="100">a step</text><text x="270" y="184">a wait</text><text x="270" y="281">a decision</text></g>
+</svg>
+```
+
+Five marks: start and end, step, wait, decision, and the arrows between. The referral is an example drawn for this page.
+:::
+
+Use sticky notes so that you can move things. Then add what you measured. How long does each step take? How long
+is the wait? How many people touch it? What can go wrong?
+
+Waits deserve their own shape. In most services, the time is in the gaps between steps and not in the steps.
+
+## What to look for
+
+HPM 797 gives this list. Errors. Waiting. Work done twice. People or tools that sit unused. Places where
+messages get lost. Places where what is known to work is not being done.
+
+Then draw the process as you want it, and lay the two side by side. Try one change at a time, small, and see what
+it does.
+
+## Zoom in where people know
+
+In Minnesota, staff mapped what happens after a family is referred to a service, to make sure the loop gets
+closed. The wide view showed that regions did it very differently. Local teams found it easier to work on a
+close-up of the part they knew, and those could be joined up later. The map kept changing over years, along with
+the system.
+
+That is a useful order. Wide first, to agree on the shape. Then close, where the knowledge is.
+
+## Where it breaks
+
+Not all work is a sequence. Building trust with a teenager is not a flow. If you find yourself drawing arrows
+from every box to every other box, you are looking at a [loop](../system/04-draw-the-loop.qmd) and need another tool.
+
+People also hear "process mapping" and wonder whose job is about to go. Say early what the map is for. Mean it.
+
+::: {.prompts}
+## To write or talk about
+
+- Pick one thing people wait for from you. Where does the time go?
+- When did you last watch a process you are responsible for, start to finish? What would you expect to be wrong?
+- Which rule in your process exists because of something that happened once?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 8, UNC Chapel Hill, 2024, slides 46 to 63.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The maps 1: Journey map](../maps/01-journey-map.qmd). The same thing, as the person lives it.
+- [The maps 10: Read a map for action](../maps/10-read-a-map-for-action.qmd). Deciding which wait to work on.
+- [Trying things 6: Act, then listen again](../trying/06-act-then-listen.qmd). Trying one change and watching.
+:::

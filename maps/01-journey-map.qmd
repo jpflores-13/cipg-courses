@@ -1,0 +1,102 @@
+---
+title: "Journey map"
+subtitle: "The maps 1"
+description: >-
+  One person's experience from start to finish, including the parts you never see.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- The rows that make a journey map useful.
+- How to fill one in without guessing.
+- What it shows that a program description leaves out.
+:::
+
+## The clinic said it took twenty minutes
+
+The visit took twenty minutes. For the person who came, it took most of a day. She found the number, waited on
+hold, asked her sister to watch the baby, took two buses, filled in a form that asked for something she had left
+at home, and saw the nurse for twenty minutes. Then she did not hear back.
+
+Every step was reasonable to whoever designed it. No one had looked at them in a row.
+
+That is what a journey map is for. IDEO.org's *Field Guide* describes it as a way to picture one person's
+experience from beginning to end. How do they first hear about you? How do they decide to try? What is the first
+contact like? Do they come back? Do they tell anyone?
+
+## The rows
+
+HBEH 748 used a version from the Rural Opportunity Institute. The steps run across the top, and there are five
+rows.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 390 330" role="img" aria-labelledby="jm-t jm-d">
+<title id="jm-t">A journey map with five rows</title>
+<desc id="jm-d">Four steps run across: finds out, gets there, the visit, afterward. Rows underneath are step, what happens, how it feels drawn as a line that dips at getting there and afterward, pain points, and ideas.</desc>
+<style>.jt{font-size:14px}.jh{font-size:14px;font-weight:700}</style>
+<g stroke="var(--fig-rule)" fill="none"><rect x="2" y="2" width="386" height="326" rx="6"/><path d="M80 2V328M157 2V328M234 2V328M311 2V328M2 46H388M2 112H388M2 200H388M2 266H388"/></g>
+<g class="jh"><text x="8" y="29">Step</text><text x="8" y="74">What</text><text x="8" y="91">happens</text><text x="8" y="150">How it</text><text x="8" y="167">feels</text><text x="8" y="228">Pain</text><text x="8" y="245">points</text><text x="8" y="302">Ideas</text></g>
+<g class="jt" text-anchor="middle"><text x="118" y="29">finds out</text><text x="195" y="29">gets there</text><text x="272" y="29">the visit</text><text x="349" y="29">afterward</text><text x="118" y="74">calls, on</text><text x="118" y="91">hold</text><text x="195" y="74">two</text><text x="195" y="91">buses</text><text x="272" y="74">sees the</text><text x="272" y="91">nurse</text><text x="349" y="74">no word</text><text x="349" y="91">back</text></g>
+<path d="M118 158C150 160 165 186 195 186C230 186 240 128 272 128C305 128 320 178 349 184" fill="none" stroke="var(--ok-blue)" stroke-width="3"/><g fill="var(--ok-blue)"><circle cx="118" cy="158" r="5"/><circle cx="195" cy="186" r="5"/><circle cx="272" cy="128" r="5"/><circle cx="349" cy="184" r="5"/></g>
+<g fill="var(--ok-vermil)"><circle cx="118" cy="232" r="7"/><circle cx="195" cy="232" r="7"/><circle cx="188" cy="250" r="0"/><circle cx="349" cy="232" r="7"/></g><g fill="none" stroke="var(--ok-green)" stroke-width="2.5"><circle cx="195" cy="298" r="8"/><circle cx="349" cy="298" r="8"/></g>
+</svg>
+```
+
+An example drawn for this page. The rows follow a template from the Rural Opportunity Institute, as used in HBEH 748.
+:::
+
+The third row is the one people skip. Draw it as a line that goes up and down. The low points tell you where to
+look, and they are often in places your organization does not think of as part of the service.
+
+## How to make one
+
+1. Choose one real person, or a few very alike. A map of "our clients" is a map of nobody.
+2. Start before they meet you and end after they leave.
+3. Fill in what happens first. Then feelings, then pain points.
+4. Leave ideas until the end. If you write them early, you will bend the map to fit.
+5. Take it to someone who has made the journey and ask what is wrong.
+
+Use what people told you or what you [saw](../people/06-learning-from-people.qmd). If you are filling a box from imagination, put a question
+mark in it.
+
+## What to look for
+
+Look for the handoffs. Pain points gather where one organization stops and another begins, since no one owns
+that part.
+
+Look for work you have given to the person. Repeating their story. Carrying papers. Chasing results. In
+[Minnesota](../cases/minnesota.qmd), parents turned out to be coordinating their own coordinators.
+
+## Where it breaks
+
+A journey map sees through one pair of eyes. It will show you that no one called back. It will not show that the
+person who should have called has 140 other files. For that, draw her [support map](../maps/02-system-support-map.qmd), and then the
+[process](../maps/04-process-flow.qmd).
+
+Three maps, one service. The person served, the person serving, and the work itself.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of the last time you used a service as a stranger. Where was the lowest point, and did anyone there know?
+- Where does your organization think its service begins? Where does it begin for the person?
+- What work do you hand to the people you serve? Would you accept it?
+:::
+
+::: {.sources}
+## Sources
+
+- IDEO.org (2015), *The Field Guide to Human-Centered Design*.
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 7, UNC Chapel Hill, 2023, slides 32 to 36, with a template from the Rural Opportunity Institute.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The maps 2: System support map](../maps/02-system-support-map.qmd). The same service from the other side of the desk.
+- [The maps 4: Process flow diagram](../maps/04-process-flow.qmd). The same service as a sequence of work.
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). Getting the material a journey map needs.
+- [The people 8: The design methods table](../people/08-design-methods.qmd). Where this fits among the design methods.
+:::

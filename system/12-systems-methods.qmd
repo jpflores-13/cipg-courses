@@ -1,0 +1,118 @@
+---
+title: "The systems methods table"
+subtitle: "The system 12"
+description: >-
+  Thirty-three ways to see and work on a system, with what each is for and where it comes from.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Every systems method on this site in one place.
+- Which come from my coursework and which I added from outside.
+- A short way to choose.
+:::
+
+## How to choose
+
+Say what you cannot see. If it is how things changed, draw a [trend](../system/03-draw-the-trend.qmd). If it is why they keep
+changing, draw a [loop](../system/04-draw-the-loop.qmd). If it is who does what, draw a [support map](../maps/02-system-support-map.qmd). If it is where
+people get stuck, draw the [process](../maps/04-process-flow.qmd).
+
+Two rough maps of different kinds will usually tell you more than one careful one.
+
+## Explained in my coursework
+
+These 17 are from HPM 797, or from the readings that came with it. S is a session.
+
+| Method | Kind | Use it to | Source |
+|---|---|---|---|
+| [Cynefin](../problem/03-match-the-response.qmd) | Framing | Match your first move to the kind of problem | S4, 47–53 |
+| [Iceberg](../system/02-the-iceberg.qmd) | Framing | Move from an event to what produces it | S3, S5; Bahri 2020 |
+| [Five Rs](../system/05-the-five-rs.qmd) | Framing | Describe a system through results, roles, relationships, rules and resources | USAID 2016 |
+| [Behavior over time graph](../system/03-draw-the-trend.qmd) | Dynamics | Draw the trend you want to change | S5, 25–37 |
+| [Causal loop diagram](../system/04-draw-the-loop.qmd) | Dynamics | Show what feeds back on what | S5, 39–51 |
+| [Archetypes](../system/06-fixes-that-fail.qmd) | Dynamics | Recognize a story you have seen before | isee systems module 6 |
+| [System support map](../maps/02-system-support-map.qmd) | Mapping | See one person's role, needs and supports | S9, 11–19 |
+| [Whole system map](../maps/03-whole-system-map.qmd) | Mapping | List every program for one population | S4, 65–73 |
+| [Process flow diagram](../maps/04-process-flow.qmd) | Mapping | Find the waits and branches in the work | S8, 31–33, 46–63 |
+| [Network map](../maps/06-network-map.qmd) | Mapping | See who is connected and who bridges groups | S11, 40–73 |
+| [Community asset map](../maps/05-asset-map.qmd) | Mapping | Start from what is already there | C4 Innovations toolkit |
+| [AcciMap](../maps/07-which-map-when.qmd) | Mapping | Trace one failure up through each level | S8, 11–17 |
+| [Group model building](../together/07-group-model-building.qmd) | Working with people | Draw the system with the people in it | Chavez-Ugalde 2022; Naumann 2020 |
+| [Balance of petals](../together/05-balance-of-petals.qmd) | Working with people | Compare what partners give and get | S11, 34, 75–76 |
+| [Goal and action alignment](../together/06-goal-and-action-alignment.qmd) | Working with people | Connect your goal to a partner's own | S12, 37–45 |
+| [As it is, as it should be](../trying/05-as-it-is.qmd) | Acting | Compare two versions of the system | USAID 2016, 10–16 |
+| [Five levels of leverage points](../system/11-where-to-push.qmd) | Acting | Decide how deep a change to try | S5, 56–61 |
+
+## Added from outside
+
+These 16 come from three places. Kim is Daniel Kim's
+[palette of systems thinking tools](https://thesystemsthinker.com/palette-of-systems-thinking-tools/). GO is the
+UK Government Office for Science's
+[toolkit for civil servants](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1079384/GO-Science_Systems_Thinking_Toolkit_2022_v1.0.pdf)
+(2022), with its tool number. The rest are linked.
+
+| Method | Kind | Use it to | Source |
+|---|---|---|---|
+| Rich picture | Framing | Sketch the system and the people in it, before any rules | GO 1 |
+| Pig model | Framing | Show how each stakeholder sees the same system | GO 2 |
+| Context diagram | Framing | Sort what you control, what you influence and what you cannot | GO 3 |
+| Ladder of inference | Framing | Trace a conclusion back to the data you noticed | [The Systems Thinker](https://thesystemsthinker.com/the-ladder-of-inference); developed by Chris Argyris |
+| Double-Q diagram | Brainstorming | Sort causes into things you can count and things you cannot | Kim |
+| Enablers and inhibitors | Brainstorming | List what helps the goal and what holds it back | GO 5 |
+| Loop narrative | Dynamics | Tell a loop diagram as a story | GO 7 |
+| Archetype templates | Dynamics | Fill the blanks in a known loop with your own case | [Lannon, pocket guide](https://thesystemsthinker.com/the-vocabulary-of-systems-thinking-a-pocket-guide/) |
+| Stock and flow diagram | Structure | Separate what piles up from what moves | [Aronson and Angelakis](https://thesystemsthinker.com/?p=2345); GO 9 |
+| Graphical function diagram | Structure | Draw how one variable affects another when it is not a straight line | Kim |
+| Structure-behavior pair | Structure | Match a common shape to the structure that makes it | Kim |
+| Policy structure diagram | Structure | Map how a decision gets made and what it weighs | Kim |
+| Computer model | Simulation | Test a policy before you try it on people | Kim |
+| Management flight simulator | Simulation | Let a team play out a decision over years | Kim |
+| Learning laboratory | Simulation | Practice, reflect and talk, away from the real thing | Kim |
+| Theory of change map | Acting | Show the steps and assumptions from action to result | GO 10 |
+
+The UK toolkit's reading list goes further, with soft systems methodology, the viable system model, critical
+systems heuristics and participatory systems mapping. I have not covered them here.
+
+## The ten archetypes
+
+Kim's guide describes ten recurring stories. This is where each one lives on this site.
+
+| Archetype | Page |
+|---|---|
+| Fixes that fail | [The system 6: Fixes that fail](../system/06-fixes-that-fail.qmd) |
+| Shifting the burden, and addiction | [The system 7: Shifting the burden](../system/07-shifting-the-burden.qmd) |
+| Limits to success, and success to the successful | [The system 8: Limits to growth, and success to the successful](../system/08-limits-to-growth.qmd) |
+| Drifting goals, and escalation | [The system 9: Drifting goals, and escalation](../system/09-drifting-goals.qmd) |
+| Tragedy of the commons, and growth and underinvestment | [The system 10: Tragedy of the commons, and growth and underinvestment](../system/10-tragedy-of-the-commons.qmd) |
+| Balancing loop with delay | [The system 4: Draw the loop](../system/04-draw-the-loop.qmd) |
+
+## Where it breaks
+
+Every one of these leaves something out. That is how it helps. If your map shows everything, it has stopped
+being a map.
+
+::: {.prompts}
+## To write or talk about
+
+- Which of these has your team used without calling it a systems method? What did it leave out?
+- What is the one thing you cannot see about your problem? Find the row that comes closest.
+- Who in your organization would enjoy making one of these? Who would need to be in the room for it to matter?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 sessions 3 to 12, UNC Chapel Hill, 2024.
+- Kim DH, [Palette of systems thinking tools](https://thesystemsthinker.com/palette-of-systems-thinking-tools/), and *Systems Archetypes I* (2000).
+- Government Office for Science (2022), [*Systems thinking: an introductory toolkit for civil servants*](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1079384/GO-Science_Systems_Thinking_Toolkit_2022_v1.0.pdf).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 8: The design methods table](../people/08-design-methods.qmd). The matching table for design.
+- [The maps 7: Which map, when](../maps/07-which-map-when.qmd). A closer look at choosing a map.
+- [The maps 8: Build a causal loop diagram, step by step](../maps/08-build-a-loop-diagram.qmd). A good first one to try.
+:::

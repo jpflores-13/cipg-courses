@@ -1,0 +1,120 @@
+---
+title: "Advocacy and lobbying"
+subtitle: "The organization 15"
+description: >-
+  A charity may lobby, within limits. It may not take sides in an election. Advocacy is much wider than either.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- The difference between advocacy and lobbying.
+- How much lobbying a 501(c)(3) can do, in numbers.
+- The line you may not cross.
+:::
+
+::: {.callout-important appearance="simple"}
+## Checked in December 2026
+
+The rules below are federal, for 501(c)(3) public charities. I compared them with IRS pages updated in June and
+October 2026, and with the tax code. This is not legal advice. States have rules of their own, and churches and
+private foundations are treated differently. Ask a lawyer before you rely on any of it.
+:::
+
+## "We can't do that. We're a nonprofit."
+
+A director says it to a parent who wants help speaking at the state house. She is being careful, and she is wrong.
+The parent goes alone. Three companies that disagree with him each send two people.
+
+Charities can lobby. Many boards think they cannot, and so the people who know most about a problem are missing
+when the rules are written.
+
+## Three words
+
+**Advocacy** is speaking up for an idea or for people. It has no limit. Teaching the public, publishing research,
+helping one family with an agency, talking to an official about how a program is run: all of it counts.
+
+**Lobbying** is trying to influence legislation. The IRS says that means contacting lawmakers, or urging the public
+to contact them, to propose, support or oppose a law. It covers Congress, state legislatures, local councils and
+ballot measures. It does not cover decisions by agencies, courts or executives.
+
+**Campaigning** is helping or hurting a candidate for office. A 501(c)(3) may not do it at all.
+
+## How much lobbying?
+
+There are two tests, and you may be able to choose.
+
+**The default.** Lobbying may not be a "substantial part" of what you do. Nobody can tell you the exact number, and
+that is why people get nervous.
+
+**The expenditure test.** Most public charities can file a short form, IRS Form 5768, and be measured by dollars.
+This is also called the 501(h) election. Churches and private foundations cannot use it.
+
+| You spend this much a year on your mission | You may spend this much on lobbying |
+|---|---|
+| Up to $500,000 | 20% |
+| $500,000 to $1 million | $100,000, plus 15% of the part above $500,000 |
+| $1 million to $1.5 million | $175,000, plus 10% of the part above $1 million |
+| $1.5 million to $17 million | $225,000, plus 5% of the part above $1.5 million |
+| Above $17 million | $1 million |
+
+So an organization that spends $400,000 a year could spend up to $80,000 on lobbying. Most small charities will
+never get near it.
+
+Within that total, only a quarter can go to **grassroots** lobbying, which is asking the general public to contact
+lawmakers about a bill. Going to lawmakers yourself is **direct** lobbying.
+
+If you go over in one year, there is a tax of 25% on the extra. Going well over for four years can cost you your
+exemption.
+
+Because the test counts dollars, volunteers' unpaid time does not use it up. That is one of the class's tips.
+Whichever test you use, keep records and report it on Schedule C of your Form 990.
+
+## The line
+
+Do not endorse. Do not give money to a campaign. Do not publish a voter guide that leans. Nonpartisan voter
+registration and candidate forums are allowed if they favor nobody.
+
+The IRS has said that this is not meant to stop a charity's leaders from speaking for themselves, as private
+people. They may not do it in the organization's publications or at its events. If you do speak for yourself, say
+that you are.
+
+## Start small
+
+Invite a council member to see the work on an ordinary day. Ask for nothing. Next time there is a vote, you are not
+a stranger, and neither are the people you serve. Bring them, and let them speak.
+
+[Rules sit deeper in a system than amounts do](../system/11-where-to-push.qmd). An hour spent on a rule can outlast a year of services.
+
+## Where it breaks
+
+Speaking for people is not the same as helping them speak. If your organization is always at the microphone, ask who
+is not.
+
+Power notices. Some of your funders may be the government you are criticizing. The law will protect your exemption
+and will not protect your contract. Decide as a board, before the hearing, what you are willing to risk.
+
+::: {.prompts}
+## To write or talk about
+
+- What rule makes your work harder than it needs to be? Who can change it, and when do they next meet?
+- What does your board believe about lobbying? Where did they learn it?
+- When did someone you serve last speak for themselves in a room where something was decided? What did you do to make that possible?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 11, UNC Chapel Hill, 2025, slides 21 to 33, and week 2, slide 21.
+- Internal Revenue Service, [Lobbying](https://www.irs.gov/charities-non-profits/lobbying), [Expenditure test](https://www.irs.gov/charities-non-profits/measuring-lobbying-activity-expenditure-test) and [Political campaign restriction](https://www.irs.gov/charities-non-profits/charitable-organizations/restriction-of-political-campaign-intervention-by-section-501c3-tax-exempt-organizations), and [Revenue Ruling 2007-41](https://www.irs.gov/pub/irs-tege/rr2007-41.pdf). From outside the coursework.
+- [26 U.S.C. 4911](https://uscode.house.gov/us/usc/119-118/t26/s4911/), on the 25% tax and the grassroots limit. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The system 11: Where to push](../system/11-where-to-push.qmd). Why rules are worth the trouble.
+- [The organization 1: What makes it a nonprofit](../organization/01-what-makes-it-a-nonprofit.qmd). What a 501(c)(3) is.
+- [The organization 14: Say it to someone](../organization/14-say-it-to-someone.qmd). What to say when you get there.
+- [Trying things 4: Support or strengthen](../trying/04-support-or-strengthen.qmd). Working on the rule instead of around it.
+:::

@@ -1,0 +1,95 @@
+---
+title: "Lead a change"
+subtitle: "The organization 4"
+description: >-
+  Managing keeps things steady. Leading moves them. Most change fails for want of the second.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- The difference between managing and leading, without the posters.
+- Kotter's eight steps, in order.
+- Where nonprofits usually skip.
+:::
+
+## The new database
+
+It was chosen in January and bought in March. There was a training in April. By August, half the staff were still
+using their own spreadsheets, and by December everyone was, including the person who bought it.
+
+The project was well managed. There was a budget, a timeline and a contract. What it did not have was anybody who
+wanted it.
+
+John Kotter draws the difference this way. Managing brings order. You plan, staff, budget, and solve problems.
+Leading brings movement. You set a direction, bring people along, and keep them going when it is hard.
+
+Neither is better. An organization that is all leading has a vision and no payroll. But when something has to
+change, most of the work is leading. Kotter puts it at 70% to 90%. We tend to put our effort into the other part,
+because it fits on a chart.
+
+## Eight steps
+
+1. Make people feel it cannot wait.
+2. Gather a group with enough standing to carry it.
+3. Say where you are going, and how.
+4. Say it again, everywhere, far more than feels necessary.
+5. Clear away what stops people from acting.
+6. Get some early wins, and let people see them.
+7. Use the wins to change more. Do not declare victory.
+8. Make it how things are done here.
+
+The order matters. The database began at step three.
+
+## Where it goes wrong
+
+The class names three failures.
+
+**No urgency.** People are comfortable, or too tired to care. You will be tempted to frighten them. It is better
+to let them see what you saw. Read out three calls from last week.
+
+**No real coalition.** Leaders act alone, or gather the people who already agree. You need the one who runs the
+front desk, and whom everyone asks. You also need one respected doubter.
+
+**No early win.** If nothing good happens for a year, people decide that nothing will. Choose something small that
+staff themselves will notice by month two.
+
+## Leading from where you are
+
+There are many theories about who leaders are. Some look at traits, some at skills, some at style. For change in
+nonprofits, Dr. Williams's slides make a useful point. Change led from the top down does not suit them well. People
+who work for a mission want to have shaped the plan. So let them, while it can still be shaped.
+
+This is good news if you are not in charge. Steps one, two and six do not need a title.
+
+## Where it breaks
+
+The eight steps were drawn from companies, where someone can order a thing to be done. A coalition of twelve
+organizations has no such person. Use [the collaboration pages](../together/03-what-a-collaboration-has.qmd) for that.
+
+They also assume that the change is a good one. If people resist, find out what they know. The staff with the
+spreadsheets had a column in them that the database left out.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of a change that faded. Which step was skipped?
+- Who in your organization does everybody ask before they decide what they think? Is that person in your group?
+- What could staff notice within two months that would tell them this time is different?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 2, slides 49 to 50, and week 4, slides 27 to 38, UNC Chapel Hill, 2025, on Kotter.
+- Kotter JP (1995), Leading change: why transformation efforts fail. *Harvard Business Review* 73(2), 59–67. From outside the coursework.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The organization 3: Who governs and who manages](../organization/03-who-governs.qmd). Who has to agree.
+- [The system 2: The iceberg](../system/02-the-iceberg.qmd). What lies under "how things are done here".
+- [Trying things 1: Prototype early](../trying/01-prototype-early.qmd). A way to have an early win.
+- [The people 7: From what you heard to a principle](../people/07-from-what-you-heard.qmd). Finding out what the spreadsheets were for.
+:::

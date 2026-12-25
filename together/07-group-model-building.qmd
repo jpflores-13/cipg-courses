@@ -1,0 +1,101 @@
+---
+title: "Group model building"
+subtitle: "Working together 7"
+description: >-
+  A way for people who see different parts of a problem to draw the whole of it together.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What happens in a session, step by step.
+- The jobs you need people to do.
+- What changes when you do it online.
+:::
+
+## Forty-one people and one graph
+
+In April 2018, in Chapel Hill, North Carolina, people who seldom meet sat down with the same graph. Pedestrian
+deaths in the United States had been rising for years. There were police officers, city planners, doctors, a
+person from the car industry, transit staff, researchers and social workers.
+
+Each had an explanation. By the end, they had a diagram in which all the explanations were connected.
+
+That is group model building. It uses [loop diagrams](../system/04-draw-the-loop.qmd), and the group makes the diagram, not the
+expert.
+
+## What happens
+
+The activities are often taken from Scriptapedia, a free collection of short, tested exercises called scripts.
+The usual run is
+
+1. Hopes and fears. What do people want from this, and what worries them about it?
+2. Graphs over time. Everyone draws the trend as they see it.
+3. Variables. What is behind it? One idea to a note.
+4. Connections. Which affects which? Some groups put the variables in a circle and draw lines across.
+5. Loops. Turn the lines into a loop diagram.
+6. Review. Someone tells the diagram back as a story. People correct it.
+7. Action ideas. Where could we step in? How hard is it, and how much would it matter?
+
+In Chapel Hill, people drew alone first, then shared with a partner, then worked in groups of four or five. That
+order matters. If you begin with the big group, you get one person's diagram.
+
+## Jobs
+
+One person cannot do this. At a minimum you need someone to lead the room and someone to take notes. It is
+better if a third person draws, so that the one leading can watch faces. A team in England had one person doing
+both, and said another would have helped.
+
+## Online
+
+That English team worked with eleven teenagers during the pandemic, and wrote down what they learned.
+
+Split it up. They used three short sessions of 30 to 90 minutes in place of one long day, and people came back
+with new thoughts.
+
+Meet people alone first. It built trust, and it meant nobody's first try at a loop was in front of the group.
+
+Practice. They ran it twice with volunteers and gave the mapping more time as a result.
+
+Do not mix. If some are in a room and others are on a screen, the ones on the screen lose.
+
+It saved around £650 in rooms, food and travel. They were clear that it does not replace meeting in person. It
+leaves out people with no good connection or no private place to talk. [The full case is here](../cases/england.qmd).
+
+## What you get
+
+You get a diagram. You also get a group that understands the problem in roughly the same way, which may be worth
+more. In Chapel Hill, several people spoke of enforcement as the obvious lever. The police officers explained how
+hard it is to detect and prove distracted driving. That conversation does not happen in a report.
+
+## Where it breaks
+
+It gives you what this group believes. The Chapel Hill authors call their loops hypotheses, and say that the next
+step is to compare them with data.
+
+It also carries in whatever power is in the room. An [empty chair](../people/04-who-is-at-the-table.qmd) becomes a missing part of the
+diagram. If no one who walks to work was there, look for what the diagram leaves out about walking.
+
+::: {.prompts}
+## To write or talk about
+
+- Who sees a part of your problem that you never see? When were you last in a room together?
+- Which explanation do people in your field reach for first? Who would be able to question it?
+- If you had only 90 minutes, which of the seven steps would you keep?
+:::
+
+::: {.sources}
+## Sources
+
+- Chavez-Ugalde Y, Toumpakari Z, White M, De Vocht F, Jago R (2022), *BMC Medical Research Methodology* 22:84, [doi 10.1186/s12874-022-01576-y](https://doi.org/10.1186/s12874-022-01576-y).
+- Naumann RB, and others (2020), part 2, *Injury Prevention* 26, 424–431, [doi 10.1136/injuryprev-2019-043316](https://doi.org/10.1136/injuryprev-2019-043316).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Pedestrian deaths in the United States](../cases/pedestrians.qmd). The workshops in Chapel Hill.
+- [Food marketing and teenagers in England](../cases/england.qmd). The sessions with teenagers.
+- [The maps 8: Build a causal loop diagram, step by step](../maps/08-build-a-loop-diagram.qmd). The steps if you are working alone.
+- [The Five Rs 3: Run it with a group](../five-rs/03-run-it-with-a-group.qmd). A simpler exercise for a first meeting.
+:::

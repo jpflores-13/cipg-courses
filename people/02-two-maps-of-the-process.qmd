@@ -1,0 +1,108 @@
+---
+title: "Two maps of the process"
+subtitle: "The people 2"
+description: >-
+  IDEO.org draws three phases and Vijay Kumar draws seven modes. Laid side by side, they agree about the shape.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What happens in each phase, in one line apiece.
+- Why opening up and narrowing down should not happen in the same meeting.
+- How the seven modes fit inside the three phases, and what each picture is good for.
+:::
+
+## Opening up and narrowing down
+
+Someone offers an idea. Someone else says what is wrong with it. The first person stops offering ideas.
+
+That meeting mixed two kinds of thinking. One is divergent, which means making more options. The other is
+convergent, which means choosing among them. Both are needed, and they get in each other's way. Most
+design processes are built to keep them apart.
+
+## Three phases
+
+IDEO.org's process has three phases. In inspiration, you learn from the people you are designing for. In
+ideation, you make sense of what you heard, find openings, and try out possible answers. In
+implementation, you bring one to life and plan how it lasts.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 400 250" role="img" aria-labelledby="ph-t ph-d">
+<title id="ph-t">Three phases, opening and closing twice</title>
+<desc id="ph-d">A curve rises through inspiration as options open, falls as they are narrowed in ideation, rises again in ideation, and falls through implementation. Two peaks, the second smaller.</desc>
+<path d="M20 180C60 60 100 40 140 90C170 130 180 160 205 160C235 160 245 95 280 95C320 95 340 160 385 172" fill="none" stroke="var(--ok-blue)" stroke-width="3"/>
+<path d="M20 190H385" stroke="var(--fig-rule)"/><path d="M137 30V190M262 60V190" stroke="var(--fig-rule)" stroke-dasharray="4 4"/>
+<g style="font-size:15px;font-weight:700" text-anchor="middle"><text x="76" y="214">Inspiration</text><text x="200" y="214">Ideation</text><text x="326" y="214">Implementation</text></g>
+<g style="font-size:13.5px" text-anchor="middle"><text x="76" y="236">learn from people</text><text x="200" y="236">make sense, try</text><text x="326" y="236">make it real</text><text x="44" y="74">open</text><text x="172" y="82">narrow</text><text x="238" y="84">open</text><text x="350" y="118">narrow</text></g>
+</svg>
+```
+
+Options open and narrow twice. Redrawn after IDEO.org (2015).
+:::
+
+The curve is the useful part. It opens and narrows twice. The first narrowing settles what the problem
+is. The second settles what to do about it. Teams that go through it once have usually skipped the first
+one.
+
+## Seven modes
+
+Vijay Kumar divides the same ground into seven modes, in *101 Design Methods*. Hassmiller Lich teaches
+from it in HPM 797.
+
+| Kumar's mode | What you do | Roughly where it sits |
+|---|---|---|
+| Sense intent | Look at what is changing and say where you might act | Before the phases begin |
+| Know context | Study the setting and what has been tried | Inspiration |
+| Know people | Watch, ask and take part | Inspiration |
+| Frame insights | Sort what you learned until a structure shows | Ideation, narrowing |
+| Explore concepts | Turn insights into principles, then many ideas | Ideation, opening |
+| Frame solutions | Combine ideas into something whole | Ideation, narrowing again |
+| Realize offerings | Prototype, plan, launch and learn | Implementation |
+
+He also arranges the work in four quarters. You go from research about what is real, to analysis that
+turns it into a model, to synthesis that makes something new from the model, to making it real again.
+Half of the work happens on paper, at some distance from the real thing.
+
+## Which one to use
+
+Use three phases to explain the work to a board or a partner. They are easy to remember, and they set the
+expectation that you will listen first.
+
+Use seven modes to plan it. They separate knowing the setting from knowing the people, which busy teams
+like to merge. They also give the first step a name. Hassmiller Lich puts the
+[iceberg](../system/02-the-iceberg.qmd) there, so that the group asks what is driving the problem before it picks a target.
+
+## Where it breaks
+
+Both pictures run left to right, and the work does not. Kumar and IDEO.org both say so. You will learn
+something in a test that sends you back to people you thought you understood. Plan time for that, and
+tell your funder early that you will go back.
+
+The match between the two in the table is mine. Kumar does not map his modes to IDEO.org's phases, and
+the edges are soft.
+
+::: {.prompts}
+## To write or talk about
+
+- Remember the last meeting where ideas dried up. Was someone choosing while others were still adding?
+- Look at a project you are in the middle of. Which phase are you in, and which one did you leave before it was finished?
+- What did your last project learn too late? In which of the seven modes could you have learned it?
+:::
+
+::: {.sources}
+## Sources
+
+- IDEO.org (2015), *The Field Guide to Human-Centered Design*, as taught in HBEH 748 classes 2 and 7.
+- Kumar V, *101 Design Methods*, introduction, and Kristen Hassmiller Lich and Isabella Guynn, HPM 797 session 2, UNC Chapel Hill, 2024, slides 8 to 17.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). The inspiration phase in practice.
+- [The people 7: From what you heard to a principle](../people/07-from-what-you-heard.qmd). The first narrowing.
+- [Trying things 1: Prototype early](../trying/01-prototype-early.qmd). The second opening, with things you can hold.
+- [The people 8: The design methods table](../people/08-design-methods.qmd). Which tool belongs in which phase.
+:::

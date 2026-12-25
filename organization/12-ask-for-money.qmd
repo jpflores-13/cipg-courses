@@ -1,0 +1,100 @@
+---
+title: "Ask for money"
+subtitle: "The organization 12"
+description: >-
+  The ask takes a minute. The months on either side of it are the work.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Three stages of fundraising, and which one people skip.
+- A way to ask that is specific and kind.
+- Why people give.
+:::
+
+## The email in December
+
+Everyone gets it. "As the year ends, please consider a gift." You have not heard from them since last December.
+
+It is not a bad email. It is the second step of three, and the other two are missing.
+
+PUBA 756 teaches fundraising as three stages.
+
+**Cultivation.** Find people who might care, and let them see the work. Bring them in. Tell them something true.
+You are not asking yet.
+
+**Solicitation.** Ask.
+
+**Stewardship.** Thank them. Show what their gift did. Stay in touch, and mean it.
+
+Then it goes round. Good stewardship is the start of the next gift, and it costs less than finding a stranger.
+
+## The ask
+
+Dr. Williams breaks it into three sentences.
+
+1. Something true about what they have already done.
+2. What they care about, and what a gift would do there.
+3. "Would you consider a gift of $___ to help us ___?"
+
+Then stop talking.
+
+Two things make it hard. We leave out the number, because it feels rude. But a vague request makes the other
+person do your work. And we ask for too little, without having looked into what someone gives or cares about. The
+class warns that this can offend people.
+
+Use a real thing in the second blank. "To help more families" is fog. "To keep the Saturday clinic open through
+June" is a door somebody can walk through.
+
+## Why people give
+
+The class sets out a range, from pure generosity to pure self-interest. In between are the warm feeling it brings,
+the wish to be seen to do it, faith, family habit, and care for something they may need one day, like a hospital.
+
+Almost everyone is a mix, and that is fine. Your job is to find out which mix you are talking to. That means
+asking and listening, just as you would in [any other interview](../people/06-learning-from-people.qmd). What got you interested in this? What
+is the best gift you ever made?
+
+There are also styles. Some people give as an investment and want to see a return. Some want to work beside you.
+Some only want results that can be counted. None of them wants to be treated as a wallet.
+
+## If you hate this
+
+Most people do. It helps to remember that you are not asking for yourself. You are offering someone a way to act
+on a thing they already care about. If they say no, you have learned something, and you can ask what would have made
+it a yes.
+
+Practice aloud, with a colleague, and with the number in it. The first time you say "five thousand dollars", your
+voice will go up at the end.
+
+## Where it breaks
+
+Relationships with donors take time, and donors have time and money that the people you serve do not. Look at your
+calendar. If you had nine lunches with donors last month and none with clients, that will show in what you do.
+
+Do not use people's pain to raise money. If you would not read the story aloud with the person in the room, do not
+send it. Ask them. Let them change it, and let them say no.
+
+::: {.prompts}
+## To write or talk about
+
+- When did your last donor hear from you when you were not asking for anything?
+- Write the ask for your most important need, with the number. Read it aloud. What did you want to soften?
+- Whose story do you tell in your appeals? Have they read it?
+:::
+
+::: {.sources}
+## Sources
+
+- Teshanee Williams, PUBA 756 week 13, UNC Chapel Hill, 2025, slides 5 to 18. The range of motives is based on Paton (2007), as cited there.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). Listening, which is most of it.
+- [The organization 14: Say it to someone](../organization/14-say-it-to-someone.qmd). Saying it to the right person.
+- [The organization 5: Accountable to whom](../organization/05-accountable-to-whom.qmd). Keeping donors from being the only ones you answer to.
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). Describing need without describing people as broken.
+:::

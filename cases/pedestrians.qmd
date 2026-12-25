@@ -1,0 +1,112 @@
+---
+title: "Pedestrian deaths in the United States"
+subtitle: "The case atlas"
+description: >-
+  Why were more people being killed while walking? Forty-one people from different fields drew the answer together.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- What happens when a police officer and a city planner draw the same problem.
+- Why the fastest response to a death fades first.
+- How a diagram showed what each field could not see alone.
+:::
+
+::: {.card-section}
+## The situation
+
+In 2009, 4,109 people were killed while walking in the United States. In 2017, it was 5,977. That is a rise of 45%
+in eight years, at a time when deaths on the road as a whole had been falling for much of the decade before.
+
+People offered explanations. Phones. Alcohol and drugs. Bigger vehicles. More driving as the economy improved. Each
+was offered by itself.
+:::
+
+::: {.card-section}
+## Who was in the room
+
+Forty-one people came to one of two workshops in Chapel Hill, North Carolina, in April 2018. One was for
+researchers from five universities. The other was for people who work on it, or ought to: police, planners, transit
+and health staff, doctors, walking and cycling advocates, the car industry, and social services.
+
+Rebecca Naumann and her colleagues went looking for people from fields that are seldom asked about road safety.
+:::
+
+::: {.card-section}
+## The tool
+
+[Group model building](../together/07-group-model-building.qmd). People learned the basics of [loop diagrams](../system/04-draw-the-loop.qmd) and drew one alone.
+They explained it to a partner. Then they drew another in groups of four or five.
+
+That gave 41 individual diagrams and 10 group ones. Two researchers each combined a set, compared their versions,
+and made one.
+:::
+
+::: {.card-section .card-results}
+## What it showed
+
+Four things sat closest to a death: a crash, the speed of the car, its size, and how long help took to come. Behind
+those were loops. A few stand out.
+
+**Quick fixes fade.** After a death, police step up enforcement. It works for a short time. Nobody has the staff to
+keep it up.
+
+**Slow answers last, and are not shared evenly.** A death can also bring support for sidewalks and crossings. That
+takes longer and does more. But people in the workshops said the deaths of people who were poor or homeless were
+less likely to set it going.
+
+**Getting used to it.** As deaths stay high, what seems acceptable goes up, and the pressure to act goes down. That
+is [a drifting goal](../system/09-drifting-goals.qmd).
+
+**Sprawl.** Wider roads ease traffic for a while. Then places spread out, people drive farther, and fewer things
+are close enough to walk to.
+
+**Safer cars, less attention.** Drivers may lean on the technology.
+:::
+
+::: {.card-section .card-results}
+## What changed
+
+People's understanding did. Several had seen enforcement as the obvious lever against distracted driving. The police
+in the room explained how hard it is to detect and prove. Planners could show how two good goals, moving cars and
+keeping walkers safe, pull against each other.
+
+The authors offer the diagram as a start for work in particular places.
+:::
+
+::: {.card-section .card-limits}
+## What it cannot tell you
+
+It does not say how much any loop matters. The authors call them hypotheses, to be compared with data.
+
+It is not a map of any one town. People drew on many places, and the authors warn that not all of it will hold in
+one.
+
+The death counts and the diagram are also separate things. The rise is measured. The reasons are what 41
+well-informed people believed.
+:::
+
+::: {.prompts}
+## To write or talk about
+
+- After the last bad event in your field, what was done in the first month? Is it still being done?
+- Whose losses bring change where you live, and whose do not?
+- What number in your work have people stopped being shocked by?
+:::
+
+::: {.sources}
+## Sources
+
+- Naumann RB, Kuhlberg J, Sandt L, and others (2020), Integrating complex systems science into road safety research and practice, part 2: applying systems tools to the problem of increasing pedestrian death rates. *Injury Prevention* 26, 424–431, [doi 10.1136/injuryprev-2019-043316](https://doi.org/10.1136/injuryprev-2019-043316).
+- Part 1 of the same work, *Injury Prevention* 26, 177–183, [doi 10.1136/injuryprev-2019-043315](https://doi.org/10.1136/injuryprev-2019-043315).
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 7: Group model building](../together/07-group-model-building.qmd). How to run a session like this.
+- [The system 6: Fixes that fail](../system/06-fixes-that-fail.qmd). Quick answers that wear off.
+- [The maps 11: Check the map with people](../maps/11-check-the-map.qmd). What to do after the diagram.
+- [The problem 1: What makes a problem hard](../problem/01-what-makes-a-problem-hard.qmd). Why single causes were not enough.
+:::

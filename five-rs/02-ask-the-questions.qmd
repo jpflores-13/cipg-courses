@@ -1,0 +1,116 @@
+---
+title: "Ask the questions"
+subtitle: "The Five Rs 2"
+description: >-
+  A short set of questions for each R, written for people who do not work at an aid agency.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Questions you can take into an interview tomorrow.
+- Who you need to hear from.
+- How to know when to stop asking.
+:::
+
+## Listening with something to listen for
+
+USAID calls this stage listening. The Five Rs tell you what to listen for, so that ten conversations add up to
+something.
+
+These questions follow the guide's own list. I have shortened them and put them in plainer words.
+
+**Results**
+
+- What is this system producing, and is it getting better or worse?
+- Who values the result? How do they show it?
+- What else does the system produce, good or bad?
+
+**Roles**
+
+- Who does what? Is anyone doing several jobs?
+- Which jobs are done well, and which are not?
+- Which job is nobody doing?
+- Is a funder or an outsider doing a job that someone local should have?
+
+**Relationships**
+
+- Who deals with whom? By contract, by habit, or by order?
+- Which of these are strong? Which are strained or one-sided?
+- Which ones ought to exist and do not?
+
+**Rules**
+
+- Which rules matter, written or not?
+- Are they enforced, and enforced on everyone?
+- Can the people affected by a rule change it?
+
+**Resources**
+
+- What goes in, and where does it come from?
+- Can you count on it?
+- When the results are good, does more come in?
+
+The last one is about whether the system can keep itself going. [The system 5: The Five Rs](../system/05-the-five-rs.qmd) explains why.
+
+## One grant, three Rs
+
+A grant looks like a resource. It is also a relationship, with a person at the other end who has a boss. And it
+is a set of rules about who you may serve and what you must count. If you write it only under resources, you
+will miss the two parts that shape your week.
+
+[What each dollar asks for](../organization/11-what-each-dollar-asks.qmd) takes this further.
+
+## Who to ask
+
+The guide is firm that the listeners should be varied as well as the people they listen to. People with
+different backgrounds notice different things. Look especially for groups who are usually left out of the
+conversation, because interviews may be the only way their view gets in.
+
+Not all of it has to be interviews. Surveys, budgets, past reports and a [network map](../maps/06-network-map.qmd) can answer some
+questions. Use people's time for what only they can tell you.
+
+## Go round twice
+
+The first time, use what you already know. You will fill in a good part of the page, and you will find holes.
+The holes are your research plan. Go and ask. Then go round again.
+
+Most teams find it easiest to start with who is in the system, then what they do, then how they deal with one
+another.
+
+## Know when to stop
+
+The guide warns about analysis paralysis. A social system is never fully understood, and some of what you want
+to know will show up only after you do something and watch what happens.
+
+A fair place to stop is when you can explain, to someone who lives in it, why the system produces the result it
+does, and they say "yes, and".
+
+## Where it breaks
+
+A list of questions makes it easy to collect answers and hard to see links. After each conversation, write one
+sentence that joins two of the Rs. "Nobody does intake on weekends because the grant only pays for weekday
+staff." Those sentences are the findings.
+
+::: {.prompts}
+## To write or talk about
+
+- Take one grant you hold. What does it ask of you as a relationship? As a set of rules?
+- Which of these questions would be awkward to ask in your organization? What does that tell you?
+- Name a role in your system that nobody holds. Who is covering for it, and what does it cost them?
+:::
+
+::: {.sources}
+## Sources
+
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, pp. 6 to 10, with table 1 on p. 7.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The Five Rs 3: Run it with a group](../five-rs/03-run-it-with-a-group.qmd). The same questions, with a room full of people.
+- [The people 6: Learning from people](../people/06-learning-from-people.qmd). How to listen so that people tell you things.
+- [The organization 11: What each dollar asks for](../organization/11-what-each-dollar-asks.qmd). A grant is three Rs at once.
+- [Trying things 5: As it is, as it should be](../trying/05-as-it-is.qmd). The same five questions, asked about the future.
+:::

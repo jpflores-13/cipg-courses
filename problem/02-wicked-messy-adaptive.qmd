@@ -1,0 +1,102 @@
+---
+title: "Wicked, messy, adaptive"
+subtitle: "The problem 2"
+description: >-
+  Three words people use loosely, what each one means, and what each one asks of you.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- The difference between a wicked, a messy and an adaptive problem.
+- A quick test for whether an expert can solve this one for you.
+- Six kinds of work an adaptive challenge asks for.
+:::
+
+## Three meetings
+
+In the first meeting, half the room thinks the problem is housing costs, and the other half thinks
+there is no problem. In the second, everyone agrees on the problem, but it turns out to be five
+problems tied together. In the third, everyone agrees on one clear problem, and nobody has any idea
+what to do.
+
+These are three different kinds of hard. People use the same few words for all of them. The words are
+worth keeping apart, because each kind stops a group in a different place.
+
+## Wicked: we do not agree what it is
+
+Jac Vennix describes a wicked problem as one where the people involved do not agree on what the problem
+is, or even on whether there is one. Hassmiller Lich adds that this is what threatens a joint effort.
+You cannot pull in the same direction if you are looking at different things.
+
+So the first job is agreement on the problem. More data about your version of it will not help. Ask each
+group to say what they see, in their own words, and put the answers side by side.
+
+## Messy: it is several problems
+
+Gray and Gill use "messy" for a problem that is made of smaller problems which cannot be solved one at a
+time. They add that social, political or moral questions often run through it.
+
+So the first job is to see how the pieces connect. If you hand out the pieces to separate committees,
+each one can succeed and the whole thing can stay where it was.
+
+## Adaptive: nobody has the answer
+
+A routine problem is easy to define and has a proven answer. There is often an expert you can call. An
+adaptive challenge is hard to define, people hold different views of where it comes from, and no expert
+can solve it for you.
+
+The test is short. If you had the money today, would you know whom to pay? If yes, it is routine, even
+if it is expensive. If no, the people with the problem will have to change something about how they work
+or think.
+
+| | What is hard | Where groups get stuck | First job |
+|---|---|---|---|
+| Wicked | People disagree on the problem | Arguing over answers too early | Compare what each group sees |
+| Messy | Several problems are tied together | Handing out the pieces | See how the pieces connect |
+| Adaptive | No one knows the answer | Waiting for an expert | Learn by doing, together |
+
+One problem can be all three.
+
+## What adaptive work looks like
+
+Hassmiller Lich lists the actions an adaptive challenge asks for. Influence decisions. Educate others.
+Plan under uncertainty. Keep up with new information as it comes in. Create new partnerships. Build
+capacity in your people, your information systems and the way care is coordinated.
+
+Notice that none of these is "deliver the service". That is part of why adaptive work is hard to fund.
+It is also why it is easy to skip. The routine part of the job is always there, and it always feels more
+like progress.
+
+## Where it breaks
+
+These words come from different writers who were not trying to build one set. They overlap, and you will
+find sources that use them differently. Use them to work out where your group is stuck. Do not spend a
+meeting deciding which label is correct.
+
+Watch for the flattering version too. Calling a problem adaptive can hide the fact that part of it is
+routine and has simply not been paid for.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of a group you are in that keeps having the same argument. Are you arguing about answers, or about what the problem is?
+- Name one thing on your list this month that you are treating as routine. If you had the money today, would you know whom to pay?
+- Which of the six adaptive actions did you last do, and who in your organization would have counted it as work?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 1, UNC Chapel Hill, 2024, slides 33 to 36.
+- Vennix (1999), on wicked problems, and Gray and Gill (2009), on messy problems, as cited on those slides.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The problem 3: Match the response to the problem](../problem/03-match-the-response.qmd). A framework that turns "what kind of problem is this" into "what do we do first".
+- [The problem 5: Write the problem down](../problem/05-write-the-problem-down.qmd). How to get what each group sees onto one page.
+- [Working together 4: Ground rules](../together/04-ground-rules.qmd). Rules that keep a disagreement about the problem useful.
+- [The people 4: Who is at the table](../people/04-who-is-at-the-table.qmd). Who has to be there before you can say you agree.
+:::

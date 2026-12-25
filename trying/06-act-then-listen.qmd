@@ -1,0 +1,108 @@
+---
+title: "Act, then listen again"
+subtitle: "Trying things 6"
+description: >-
+  Four time frames for action, and a habit of checking what the system did back.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- A way to end a meeting with things that will happen.
+- What to look for after you act.
+- How to change course without calling it failure.
+:::
+
+## The last fifteen minutes
+
+Most workshops end with a list on a flip chart and a promise to circulate it. The list has 30 items. They are all
+for "we".
+
+Kristen Hassmiller Lich ends hers with four questions, and she has used them in at least two states. Each has a
+different owner and a different clock.
+
+| | Who | By when |
+|---|---|---|
+| What can I do right away? | Me | A week to a month |
+| What can I take back? | My organization | 3 to 12 months |
+| What can I do with one or two people here? | A pair | 6 to 12 months |
+| What should all of us work on? | The whole group | 1 to 2 years |
+
+The times are from the Minnesota meetings. North Carolina used shorter ones. Set your own.
+
+Ask the first question first, and ask people to write their answer down with a day on it. It is the smallest, and
+it is the only one that does not need permission. In Minnesota, someone met a care coordinator from another
+clinic, and about a week later the two teams were holding a call together about a child they both cared for.
+Nobody had put that on a chart.
+
+## Then listen again
+
+USAID's note describes work in a system as four stages that repeat. You listen, you engage, you discover, and you
+adapt.
+
+Discovery means that the system will answer you, and you should be paying attention when it does. Did it respond
+as you thought? What happened that you did not plan? Go round the [five Rs](../five-rs/04-watch-for-change.qmd) and see which moved.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 380 270" role="img" aria-labelledby="la-t la-d">
+<title id="la-t">Listen, engage, discover, adapt</title>
+<desc id="la-d">Four boxes in a circle joined by arrows: listen, engage, discover, adapt, and back to listen.</desc>
+<defs><marker id="lam" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ok-blue)"/></marker></defs>
+<g fill="var(--fig-panel)" stroke="currentColor" stroke-width="1.4"><rect x="115" y="6" width="150" height="54" rx="6"/><rect x="230" y="106" width="146" height="54" rx="6"/><rect x="115" y="208" width="150" height="54" rx="6"/><rect x="4" y="106" width="146" height="54" rx="6"/></g>
+<g fill="none" stroke="var(--ok-blue)" stroke-width="2.6"><path d="M268 36C294 44 304 70 304 102" marker-end="url(#lam)"/><path d="M304 163C304 200 294 226 269 234" marker-end="url(#lam)"/><path d="M112 234C86 226 76 200 76 164" marker-end="url(#lam)"/><path d="M76 103C76 70 86 44 111 36" marker-end="url(#lam)"/></g>
+<g text-anchor="middle"><g style="font-size:16px;font-weight:700"><text x="190" y="28">Listen</text><text x="303" y="128">Engage</text><text x="190" y="230">Discover</text><text x="77" y="128">Adapt</text></g><g style="font-size:14px"><text x="190" y="48">what is it doing?</text><text x="303" y="148">change something</text><text x="190" y="250">what did it do back?</text><text x="77" y="148">do less, more, other</text></g></g>
+</svg>
+```
+
+The four stages of systems practice, after USAID (2016). The words under each are mine.
+:::
+
+## Adapting is a decision
+
+When you learn something, you can scale back, wait, stop, expand, or add something new. All of these are listed
+in the note as normal. Stopping is on the list.
+
+It does not happen by itself. Put dates in the calendar before you begin, and call them what they are, times to
+decide whether to go on. Bring people from the system and not just your team. Ask three things. What did we
+expect? What happened? What will we do about it?
+
+For small changes, HPM 797 points to Plan-Do-Study-Act. Plan a small change, do it, study what happened, and act
+on what you learned. Then go round again. Weeks, not years.
+
+## Tell your funder early
+
+Changing course halfway looks like failure in a report and like competence in a conversation. Have the
+conversation first. Say when you will check, what you might learn, and what you would do. Many program officers
+would like you to ask.
+
+## Where it breaks
+
+Constant adjusting can wear people out. Staff who have been through four versions of a form in a year have
+stopped reading the forms. Leave a change alone long enough to learn from it, and remember the [delays](../system/04-draw-the-loop.qmd).
+
+And "we are adapting" can cover for never having had an aim. Keep the result fixed. Change how you get there.
+
+::: {.prompts}
+## To write or talk about
+
+- What did you say you would do at the end of the last workshop you went to? Did you?
+- When did your organization last stop something because of what it learned? How did people talk about it?
+- What is your next date for deciding whether to go on? If there is none, who could set one?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 9, slides 39 and 42, session 11, slides 29 and 37, and session 8, slide 63, UNC Chapel Hill, 2024. Session 9 includes work with Sarah Cox, Minnesota Department of Health.
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, pp. 16 to 19.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Care coordination in Minnesota](../cases/minnesota.qmd). Where the four questions were used.
+- [The Five Rs 4: Use it to watch for change](../five-rs/04-watch-for-change.qmd). What to watch for.
+- [The system 9: Drifting goals, and escalation](../system/09-drifting-goals.qmd). How to keep the result from drifting.
+- [The organization 16: When to innovate, and when not to](../organization/16-when-to-innovate.qmd). Making room for this in an organization.
+:::

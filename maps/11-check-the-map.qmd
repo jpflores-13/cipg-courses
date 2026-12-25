@@ -1,0 +1,94 @@
+---
+title: "Check the map with people"
+subtitle: "The maps 11"
+description: >-
+  A map is a guess until the people in it have argued with it.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Why agreement in the room is not enough.
+- Four ways to check a map.
+- What to do when someone tells you it is wrong.
+:::
+
+## Everyone nodded
+
+You put the diagram up. You talked it through. You asked if it looked right, and everyone nodded.
+
+They may have agreed. They may have been tired, or polite, or unsure how to read it. People who are not used to
+being asked will rarely tell a person with a slide deck that she has the arrow backward.
+
+Checking a map takes a bit of design.
+
+## Four ways
+
+**Ask one at a time.** Researchers in England built a map of food marketing with eleven teenagers. After the
+group session, they met each one alone and went through it again, asking whether it said what they had meant.
+Somebody who will not object in a group may do so alone. [That case](../cases/england.qmd) has the details.
+
+**Ask people who were not there.** The same team then showed the map to policy and public health staff. They
+added things. They did not remove any of the young people's arrows.
+
+**Ask the written record.** Is there research behind this arrow? Is there data? Naumann and her colleagues
+describe this as the next step after a group builds a diagram: compare what people believe with what has been
+measured. An arrow with no evidence may still be right. Mark it, so you know.
+
+**Ask the future.** If the map is right, what should happen next? Write it down with a date. This is the
+strictest check and the one people forget.
+
+## Make it easy to disagree
+
+- Print it large and hand out red pens.
+- Leave one thing on it that you know is wrong, and see if anyone tells you.
+- Ask "what is missing?" and never "is this right?"
+- Tell the story aloud and stop halfway. Let someone else finish it.
+- Pay people for their time, as you would any other reviewer.
+
+This list is mine and not from the sources.
+
+## When someone says it is wrong
+
+Thank them, and change it while they watch. The English team changed their map live, in the session, until
+people agreed. It does more for trust than any promise about feedback.
+
+If two people disagree about an arrow, draw both, in different colors. You have found something worth learning
+about. Do not vote.
+
+## Keep the versions
+
+Date every version and note what changed and who asked for it. The final map matters less than you think. The
+history shows how the group's understanding moved, and it will help whoever joins next year.
+
+## Where it breaks
+
+Agreement is not proof. Eleven people can share a mistake. USAID's advice is to check with a range of people in
+the system, and range is the word to notice.
+
+There is a point where you have to stop. If the last three people changed only the wording, you are done for
+now. Act, and [let the system answer](../trying/06-act-then-listen.qmd).
+
+::: {.prompts}
+## To write or talk about
+
+- Who nodded in your last meeting and disagreed in the parking lot? What would have let them say it?
+- What on your map has no evidence behind it except that everyone believes it?
+- If your map is right, what will you see in six months? Who will check?
+:::
+
+::: {.sources}
+## Sources
+
+- Chavez-Ugalde Y, Toumpakari Z, White M, De Vocht F, Jago R (2022), Using group model building to frame the commercial determinants of dietary behaviour in adolescence. *BMC Medical Research Methodology* 22:84, [doi 10.1186/s12874-022-01576-y](https://doi.org/10.1186/s12874-022-01576-y).
+- Naumann RB, and others (2020), part 2, *Injury Prevention* 26, 424–431, [doi 10.1136/injuryprev-2019-043316](https://doi.org/10.1136/injuryprev-2019-043316).
+- USAID (2016), *The 5Rs Framework in the Program Cycle*, technical note, version 2.1, p. 9.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 7: Group model building](../together/07-group-model-building.qmd). Building it together in the first place.
+- [Food marketing and teenagers in England](../cases/england.qmd). Checking a map three times.
+- [Trying things 3: From assumption to evidence](../trying/03-assumption-to-evidence.qmd). Turning a belief into something you can test.
+:::

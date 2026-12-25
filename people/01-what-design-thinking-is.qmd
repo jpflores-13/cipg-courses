@@ -1,0 +1,108 @@
+---
+title: "What design thinking is"
+subtitle: "The people 1"
+description: >-
+  A process, a set of tools and a set of habits, with three tests for an idea worth keeping.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Three meanings of "design thinking", and why people talk past each other about it.
+- Three tests every idea has to pass, and what failing one looks like.
+- Seven habits, and the one that is hardest at work.
+:::
+
+## Three things under one name
+
+Ask three people what design thinking is. One will describe steps. One will describe sticky notes. One
+will say it is an attitude. They are all right.
+
+HBEH 748 defines it as a human-centered approach to solving problems, and then says it is three things at
+once. It is a process, with phases you move through. It is a set of tools, such as a journey map or a
+storyboard. And it is a set of mindsets, which are habits you bring to the work.
+
+You can borrow the tools without the habits. That is how a team ends up with a wall of sticky notes and
+the plan it started with.
+
+## Three tests
+
+IDEO.org, whose field guide the course uses, looks for ideas that pass three tests together.
+
+::: {.fig-svg}
+```{=html}
+<svg viewBox="0 0 360 330" role="img" aria-labelledby="dv-t dv-d">
+<title id="dv-t">Desirable, feasible and viable</title>
+<desc id="dv-d">Three overlapping circles. Desirable: do people want it? Feasible: can we build it? Viable: can it keep going? The area where all three overlap is marked.</desc>
+<style>.vc{fill:none;stroke-width:2.5}.vh{font-size:17px;font-weight:700;text-anchor:middle}.vq{font-size:14.5px;text-anchor:middle}</style>
+<circle class="vc" cx="125" cy="118" r="108" stroke="var(--ok-blue)"/><circle class="vc" cx="235" cy="118" r="108" stroke="var(--ok-green)"/><circle class="vc" cx="180" cy="212" r="108" stroke="var(--ok-vermil)"/>
+<text class="vh" x="80" y="88">Desirable</text><text class="vq" x="80" y="108">Do people</text><text class="vq" x="80" y="126">want it?</text>
+<text class="vh" x="282" y="88">Feasible</text><text class="vq" x="282" y="108">Can we</text><text class="vq" x="282" y="126">build it?</text>
+<text class="vh" x="180" y="258">Viable</text><text class="vq" x="180" y="278">Can it keep</text><text class="vq" x="180" y="296">going?</text>
+<circle cx="180" cy="150" r="9" fill="currentColor"/>
+</svg>
+```
+
+The three tests. The dot marks an idea that passes all of them. After IDEO.org (2015).
+:::
+
+A ride service that patients want and drivers can run, with no one to pay for it after the grant ends, is
+desirable and feasible. It is not viable. A cheap, simple website that nobody asked for fails the first
+test, and no amount of advertising fixes that.
+
+Design thinking starts with the first test, because it is the one organizations most often skip. It is
+easier to ask whether you can afford something than whether anyone wants it.
+
+## Seven habits
+
+IDEO.org names seven mindsets.
+
+1. Trust that you can come up with something, whatever your job title.
+2. Make things, because a rough version teaches you more than a discussion.
+3. Learn from what fails.
+4. Try to see the situation as the other person sees it.
+5. Stay with not knowing for a while.
+6. Expect that there is an answer to find.
+7. Go around again, and again after that.
+
+The fifth is usually the hardest in an organization. Grant applications ask for the answer first. A team
+that says "we do not know yet" can look unprepared, when it is doing the work properly.
+
+## How it differs from planning as usual
+
+An ordinary plan starts with what your organization can offer. Design thinking starts with a person and
+works back. It also builds something early, before the plan is finished, so that people can react to a
+thing and not to a description. The rest of this part follows that order.
+
+## Where it breaks
+
+Being wanted, possible and affordable does not make an idea good. People can want something that hurts
+someone else. The course adds a fourth test, which is [whether it is ethical](../people/03-whose-design.qmd), and that page
+explains why the first three are not enough.
+
+A process built around a user can also miss the system the user lives in. A better form is still a form.
+If the rule behind it is the problem, no redesign of the form will help.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of a program your organization stopped. Which of the three tests did it fail, and when could you have known?
+- Which of the seven habits does your workplace reward, and which does it quietly punish? Name the last time you saw it.
+- When did you last show someone an unfinished version of your work? What did you say while you handed it over?
+:::
+
+::: {.sources}
+## Sources
+
+- Lauren Fidelak, Liz Chen and Cristina Leos, HBEH 748 class 2, UNC Chapel Hill, 2023, slides 5 to 9.
+- IDEO.org (2015), *The Field Guide to Human-Centered Design*.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [The people 2: Two maps of the process](../people/02-two-maps-of-the-process.qmd). The steps, and why they are drawn as a curve.
+- [The people 3: Whose design](../people/03-whose-design.qmd). The fourth test.
+- [Trying things 3: From assumption to evidence](../trying/03-assumption-to-evidence.qmd). How to check desirable, feasible and viable with evidence.
+- [The people 8: The design methods table](../people/08-design-methods.qmd). Every tool in one place.
+:::

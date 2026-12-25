@@ -1,0 +1,95 @@
+---
+title: "Why collaborate"
+subtitle: "Working together 1"
+description: >-
+  Collaboration is expensive. Name what you want from it before you book the room.
+---
+
+::: {.callout-note}
+## What you'll get out of this
+
+- Nine reasons to work together, and how to tell which is yours.
+- What partnership synergy means and how to check for it.
+- When not to collaborate.
+:::
+
+## The meeting that would not die
+
+It was set up four years ago after a grant. It meets on the second Tuesday. People go round the table and say
+what they have been doing. Nobody is sure what it is for, and nobody wants to be the one who ends it.
+
+Working together costs time, and time is the thing nonprofits have least of. HPM 797 puts the question first.
+What are you hoping to get from this that you cannot get alone?
+
+## Which one are you?
+
+The class offers a list of common reasons. In plainer words, a partnership may exist to
+
+- put a proven practice in place
+- change the conditions around people, and not just serve them
+- fix the handoff where one of you stops and another begins
+- build something many of you need, like a shared database or a training
+- learn from each other, and then change things at home
+- push for a new practice or policy
+- make people aware of an issue
+- understand what a community needs
+- do something else, which you should be able to describe
+
+Ask everyone at the table to pick one, on paper, before anyone speaks. If you get five answers, you have found
+out why the meetings feel strange.
+
+The answer changes what you need. Fixing a handoff takes two agencies and six weeks. Changing a policy takes a
+coalition and some years. If you use the big structure for the small job, people will drift away.
+
+## More than adding up
+
+Lasker, Weiss and Miller called the thing you are after partnership synergy. It is more than swapping
+resources. When people combine what they know and what they can do, they make something new that none of them
+could have made.
+
+HPM 797 turns their idea into questions. Because we are together, are we better at
+
+1. thinking about the problem as a whole?
+2. setting goals that are realistic and widely backed?
+3. doing work that joins up across programs and sectors?
+4. showing what we have changed?
+5. bringing in the people we serve?
+6. explaining ourselves to the community, and getting its support?
+
+If you can honestly say yes to two or three, keep going. If the best you can say is that it is nice to know what
+others are doing, a monthly email would do.
+
+## When not to
+
+Do not collaborate because a funder likes the word. Do not do it when one organization could act alone by
+Friday. And be careful when partners need the result very unequally. The one who needs it most will end up
+doing the work.
+
+## Where it breaks
+
+Early on, there is no synergy to see. New groups spend months learning to talk to each other, and a hard look
+at month three will close down things that would have worked. Agree at the start on when you will ask the
+question.
+
+::: {.prompts}
+## To write or talk about
+
+- Think of a standing meeting you attend. What could that group do that no one in it could do alone?
+- Ask two partners why the partnership exists. How different are the answers from yours?
+- Which collaboration should you leave? What would you need to say, and to whom?
+:::
+
+::: {.sources}
+## Sources
+
+- Kristen Hassmiller Lich, HPM 797 session 9, UNC Chapel Hill, 2024, slides 59 to 64.
+- Lasker RD, Weiss ES, Miller R (2001), Partnership synergy: a practical framework for studying and strengthening the collaborative advantage. *Milbank Quarterly* 79(2), 179–205, as cited in session 9.
+:::
+
+::: {.where-this-shows-up}
+## Where this shows up
+
+- [Working together 2: Collective impact](../together/02-collective-impact.qmd). One demanding way to do it.
+- [Working together 8: Agree, contract, partner or merge](../together/08-agree-contract-partner-merge.qmd). How closely you need to be tied.
+- [The problem 4: Why good programs do not add up](../problem/04-why-good-programs-do-not-add-up.qmd). Why good programs do not add up by themselves.
+:::
