@@ -164,8 +164,17 @@ Backbone
 Balance of petals
 : A drawing of what you need from each partner and what each one gets. Also called the flower diagram. [Balance of petals](together/05-balance-of-petals.qmd)
 
+Collaboration
+: Working so closely that you share decisions, resources and risk. Many people use the word for any kind of working together. [Agree, contract, partner or merge](together/08-agree-contract-partner-merge.qmd)
+
 Collective impact
 : Many organizations working on one result, with a common agenda, shared measures, activities that fit, constant communication and a backbone. [Collective impact](together/02-collective-impact.qmd)
+
+Cooperation
+: Sharing information and helping when it is easy, while each organization keeps its own plans. [Agree, contract, partner or merge](together/08-agree-contract-partner-merge.qmd)
+
+Coordination
+: Fitting your plans and timing to each other, while each organization still runs its own work. [Agree, contract, partner or merge](together/08-agree-contract-partner-merge.qmd)
 
 Fiscal sponsorship
 : One organization holding money for another that is not set up to do it. [Agree, contract, partner or merge](together/08-agree-contract-partner-merge.qmd)

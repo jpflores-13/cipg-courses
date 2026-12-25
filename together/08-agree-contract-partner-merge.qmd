@@ -8,6 +8,7 @@ description: >-
 ::: {.callout-note}
 ## What you'll get out of this
 
+- What sets cooperation, coordination and collaboration apart.
 - Four broad ways to be tied to another organization.
 - What pushes organizations together.
 - What to settle before you sign.
@@ -18,8 +19,34 @@ description: >-
 It can mean that you will mention each other in a newsletter. It can mean that one of you will stop existing. The
 word covers both, and people often find out which one they agreed to after the fact.
 
-PUBA 756 collects several definitions, and they line up along a scale. Each step takes more commitment than the
-one before.
+## Cooperate, coordinate, collaborate
+
+These three get used as if they were one word. Simonin and others (2016), cited in PUBA 756, put them in order.
+Organizations often start by cooperating informally. Then they coordinate what they do. In time, some of them
+collaborate. Each step takes more commitment than the one before.
+
+The slides give the order and leave the details open. The descriptions and examples in this table are mine.
+
+| | What you share | Two food pantries |
+|---|---|---|
+| Cooperate | Information, when it is handy | Each tells families about the other |
+| Coordinate | Plans and timing | One opens on Tuesday and the other on Saturday |
+| Collaborate | Decisions, money and risk | They run one delivery route, and both pay if it fails |
+
+To find out where you are, ask what would happen if the other organization stopped tomorrow. If you would be sorry,
+you cooperate. If your schedule would have a hole in it, you coordinate. If the work could not go on, you
+collaborate.
+
+The authors do not agree on the words. Worth uses "partnership" for something more formal than a collaboration.
+McLaughlin calls the simplest kind of collaboration an "affiliation", and a more complex kind an "alliance". So when a
+partner uses one of these words, ask what they expect to share.
+
+[Collective impact](../together/02-collective-impact.qmd) is something else again. It is organized around one shared outcome.
+
+## Four ways to be tied
+
+Those three words describe how closely you work. The steps below describe what holds you together, up to the point
+where there is only one organization left.
 
 ::: {.fig-svg}
 ```{=html}
@@ -36,14 +63,16 @@ one before.
 A simplified scale, after the definitions gathered in PUBA 756, week 9.
 :::
 
-**Cooperate.** You share information and stay out of each other's way. No paper needed.
+**Cooperate.** You share information and stay out of each other's way. No paper needed. A good deal of coordination
+happens here too, on a handshake.
 
-**Agree or contract.** You put something in writing. It might be a memorandum of understanding, a service
+**Agree or contract.** You put something in writing, often because you now depend on each other's timing. It might be a memorandum of understanding, a service
 agreement, or a deal to share a building or a bookkeeper. One organization can also hold money for another that
 is not yet set up, which is called fiscal sponsorship.
 
-**Partner.** You share decisions, resources and risk to reach a result that would be hard for either alone.
-Forrer, Kee and Boyer's definition includes all three, and the risk is what people leave out.
+**Partner.** You share decisions, resources and risk to reach a result that would be hard for either alone. This is
+collaboration in the full sense. Forrer, Kee and Boyer's definition of collaboration includes all three, and the risk
+is what people leave out.
 
 **Merge.** Two organizations become one.
 
@@ -94,7 +123,7 @@ partners.
 ::: {.prompts}
 ## To write or talk about
 
-- Take a partnership you are proud of. Which step is it really on? Would your partner say the same?
+- Take a partnership you are proud of. Do you cooperate, coordinate or collaborate? Would your partner use the same word?
 - What would you lose if your organization merged with the one most like it? What would the people you serve lose?
 - Which of the five questions did you skip in your last agreement?
 :::
@@ -102,7 +131,7 @@ partners.
 ::: {.sources}
 ## Sources
 
-- Teshanee Williams, PUBA 756 week 9, UNC Chapel Hill, 2025, slides 4 to 14. The slides cite Forrer, Kee and Boyer (2014), Yankey and Willen (2005), McCormick (2001), Mendel (2016) and Worth (2021).
+- Teshanee Williams, PUBA 756 week 9, UNC Chapel Hill, 2025, slides 4 to 14. The slides cite Forrer, Kee and Boyer (2014), Simonin and others (2016), McLaughlin (2010), Yankey and Willen (2005), McCormick (2001), Mendel (2016) and Worth (2021).
 :::
 
 ::: {.where-this-shows-up}

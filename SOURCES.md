@@ -598,6 +598,8 @@ does not go on a page. "Outside" means it is not in the course files.
 
 | Claim | Source | Note |
 |---|---|---|
+| Cooperate, coordinate, collaborate; authors differ | PUBA 756 W9, slide 5 (Simonin 2016; Worth 2021; McLaughlin 2010) | Cited from the slide; the works were not opened |
+| Table of three words; pantry examples; "stopped tomorrow" test | Written for this site | Table labeled as mine on the page |
 | Definitions and scale | PUBA 756 W9, slides 4–5, 12, 14 | Simplified to four steps |
 | Drivers; McCormick's three | PUBA 756 W9, slide 7 | Cited from the slides |
 | Benefits, obstacles, framework | PUBA 756 W9, slides 9–13 | |  |
